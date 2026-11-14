@@ -9,7 +9,9 @@ BRIEFS = {
         description=("Printed (EOS M290) fluid cavity, fluid volume anywhere in 100-500 mL "
                      "(a design choice), usable modes 2-6 GHz with the cavity full of mineral "
                      "oil. Goal: localize heptane along the cavity axis."),
-        volume_range_mL=(100.0, 500.0),
+        # User allows 100-500 mL.  Capped at 250 mL for the 2026-11-13 overnight runs: a solve
+        # takes ~25 min at 500 mL vs ~2.7 min at 300 mL on this 2-vCPU machine (see HANDOFF.md).
+        volume_range_mL=(100.0, 250.0),
         zones="axial",
         max_length_mm=None,
         forbidden_features=[],

@@ -65,4 +65,4 @@ def instantiate(template, bounds, x):
 
 # Baseline families (the fixed-family optimizer arms)
 FRUSTUM = ({"family": "frustum", "volume_mL": "$vol", "params": {"r_bot": "$r_bot", "r_top": "$r_top"}},
-           {"vol": [100.0, 500.0], "r_bot": [12.0, 70.0], "r_top": [12.0, 70.0]})
+           {"vol": [100.0, 250.0], "r_bot": [12.0, 70.0], "r_top": [12.0, 70.0]})

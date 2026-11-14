@@ -27,7 +27,7 @@ Write each free number as a "$name" string and give bounds for every name:
 
 ```json
 template: {"family": "wall", "volume_mL": "$vol", "params": {"knots": ["$a", "$b", "$c", "$d"]}}
-bounds:   {"vol": [100, 500], "a": [12, 70], "b": [12, 70], "c": [12, 70], "d": [12, 70]}
+bounds:   {"vol": [100, 250], "a": [12, 70], "b": [12, 70], "c": [12, 70], "d": [12, 70]}
 ```
 
 Fixed numbers stay numbers. Fewer free numbers make the optimizer's budget go further.

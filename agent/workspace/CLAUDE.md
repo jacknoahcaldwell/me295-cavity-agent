@@ -47,7 +47,7 @@ family + numbers (see the skill for the exact spec format):
 - feature `coax_post`: a tube post on the axis, from the bottom or hanging from the top.
 
 Every design gets 45° floor and ceiling cones and 3 mm axial ports at both ends; the barrel
-length is solved automatically to hit the requested `volume_mL` (100–500 mL for this brief).
+length is solved automatically to hit the requested `volume_mL` (100–250 mL for this brief).
 
 ## Manufacturing (EOS M290 metal print, print axis vertical) — checked by `./dk check`
 
