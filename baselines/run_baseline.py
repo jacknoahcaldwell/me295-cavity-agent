@@ -52,7 +52,7 @@ def make_sampler(template, bounds, brief):
     def sample_feasible(n, rng, max_tries=80):
         out = []
         for _ in range(max_tries):
-            C = rng.random((n, d))
+            C = rng.random((max(n, 64), d))
             out += [c for c in C if feasible(tpl.instantiate(template, bounds, c), brief)]
             if len(out) >= n:
                 break

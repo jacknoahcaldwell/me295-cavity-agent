@@ -93,6 +93,14 @@ def apply_features(v, features):
     return v
 
 
+def _buildable(make, L):
+    try:
+        make(L)
+        return True
+    except ValueError:
+        return False
+
+
 def build(spec, volume_mL):
     """spec -> (profile, info).  Solves the barrel length for the target volume.
     Raises ValueError with a human-readable reason if the spec cannot be built."""
@@ -102,10 +110,24 @@ def build(spec, volume_mL):
         return apply_features(base_profile(fam, params, L), feats)
 
     lo, hi = BARREL_RANGE_MM
+    make(hi)                                    # raises with the reason if never buildable
+    # features (e.g. a long coaxial post) need a minimum barrel length: find the shortest
+    # buildable barrel by a geometric scan, then refine by bisection
     try:
-        make(lo); make(hi)
+        make(lo)
     except ValueError:
-        raise
+        grid = np.geomspace(lo, hi, 40)
+        ok = [L for L in grid if _buildable(make, L)]
+        if not ok:
+            raise
+        a, b = grid[max(0, int(np.searchsorted(grid, ok[0])) - 1)], ok[0]
+        for _ in range(40):
+            m = 0.5 * (a + b)
+            if _buildable(make, m):
+                b = m
+            else:
+                a = m
+        lo = b
     L = g.solve_for_volume(make, volume_mL * 1e3, lo, hi)
     if L is None:
         vlo, vhi = g.volume_mm3(make(lo)) / 1e3, g.volume_mm3(make(hi)) / 1e3
