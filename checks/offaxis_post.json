@@ -1,0 +1,195 @@
+{
+ "axisymmetric": {
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 27.0,
+    "r_top": 27.0
+   }
+  },
+  "build": {
+   "barrel_len_mm": 47.3724,
+   "length_mm": 107.372,
+   "max_radius_mm": 27.0,
+   "volume_mL": 150.0
+  },
+  "print_issues": [],
+  "solve_s": 89.7,
+  "n_modes": 26,
+  "n_pairs_within_1MHz": 10,
+  "smallest_gaps_MHz": [
+   0.026,
+   0.034,
+   0.055,
+   0.072,
+   0.076,
+   0.092,
+   0.101,
+   0.104
+  ],
+  "axial": {
+   "n_res": 5,
+   "dof": 4.98
+  },
+  "zones3d": {
+   "n_res": 8,
+   "dof": 7.76,
+   "trackable": 12,
+   "windows": 16,
+   "az1": 0.0064
+  }
+ },
+ "offaxis_post_r2.5": {
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 27.0,
+    "r_top": 27.0
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_center": 14.0,
+     "angle_deg": 0.0,
+     "post_r": 2.5,
+     "post_len": 35.0
+    }
+   ]
+  },
+  "build": {
+   "barrel_len_mm": 47.6725,
+   "length_mm": 107.672,
+   "max_radius_mm": 27.0,
+   "volume_mL": 150.0,
+   "posts_metal_mL": 0.6872
+  },
+  "print_issues": [],
+  "solve_s": 249.9,
+  "n_modes": 28,
+  "n_pairs_within_1MHz": 0,
+  "smallest_gaps_MHz": [
+   2.342,
+   6.697,
+   10.206,
+   19.989,
+   21.648,
+   24.538,
+   25.892,
+   27.872
+  ],
+  "axial": {
+   "n_res": 11,
+   "dof": 11.483
+  },
+  "zones3d": {
+   "n_res": 21,
+   "dof": 20.796,
+   "trackable": 22,
+   "windows": 28,
+   "az1": 0.5063
+  }
+ },
+ "offaxis_post_r5.0": {
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 27.0,
+    "r_top": 27.0
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_center": 14.0,
+     "angle_deg": 0.0,
+     "post_r": 5.0,
+     "post_len": 35.0
+    }
+   ]
+  },
+  "build": {
+   "barrel_len_mm": 48.5727,
+   "length_mm": 108.573,
+   "max_radius_mm": 27.0,
+   "volume_mL": 150.0,
+   "posts_metal_mL": 2.7489
+  },
+  "print_issues": [],
+  "solve_s": 111.5,
+  "n_modes": 28,
+  "n_pairs_within_1MHz": 0,
+  "smallest_gaps_MHz": [
+   6.593,
+   6.987,
+   11.658,
+   20.534,
+   29.18,
+   31.428,
+   32.364,
+   40.977
+  ],
+  "axial": {
+   "n_res": 12,
+   "dof": 11.398
+  },
+  "zones3d": {
+   "n_res": 22,
+   "dof": 21.893,
+   "trackable": 23,
+   "windows": 27,
+   "az1": 0.4826
+  }
+ },
+ "hanging_offaxis_post_r5.0": {
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 27.0,
+    "r_top": 27.0
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_center": 14.0,
+     "angle_deg": 0.0,
+     "post_r": 5.0,
+     "post_len": 35.0
+    }
+   ]
+  },
+  "build": {
+   "barrel_len_mm": 48.4584,
+   "length_mm": 108.458,
+   "max_radius_mm": 27.0,
+   "volume_mL": 150.0,
+   "posts_metal_mL": 2.4871
+  },
+  "print_issues": [],
+  "solve_s": 161.8,
+  "n_modes": 27,
+  "n_pairs_within_1MHz": 0,
+  "smallest_gaps_MHz": [
+   1.511,
+   3.966,
+   16.455,
+   16.52,
+   32.336,
+   35.673,
+   39.727,
+   42.819
+  ],
+  "axial": {
+   "n_res": 12,
+   "dof": 11.989
+  },
+  "zones3d": {
+   "n_res": 24,
+   "dof": 23.87,
+   "trackable": 25,
+   "windows": 25,
+   "az1": 0.3048
+  }
+ }
+}

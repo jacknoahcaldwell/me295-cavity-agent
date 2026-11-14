@@ -76,7 +76,7 @@ def _post_metal_volume_mm3(pg):
 
 
 def _occ_post(pg):
-    from netgen.occ import Cylinder, Cone, Pnt, Dir
+    from netgen.occ import Cylinder, Cone, Pnt, Dir, Axes
     s = 1e-3
     anchor = 30.0                                       # extend into the metal beyond the barrel end
     if pg["end"] == "bottom":
@@ -86,8 +86,8 @@ def _occ_post(pg):
     y1 = pg["y_top"] + anchor
     body_len = pg["L"] + anchor - pg["tip"]
     cyl = Cylinder(Pnt(pg["cx"] * s, y1 * s, pg["cz"] * s), Dir(0, -1, 0), pg["r"] * s, body_len * s)
-    tip = Cone(Pnt(pg["cx"] * s, (y1 - body_len) * s, pg["cz"] * s), Dir(0, -1, 0), pg["r"] * s,
-               0.0, pg["tip"] * s)
+    tip = Cone(Axes((pg["cx"] * s, (y1 - body_len) * s, pg["cz"] * s), n=Dir(0, -1, 0)),
+               pg["r"] * s, 0.0, pg["tip"] * s, 2 * np.pi)
     return cyl + tip
 
 
