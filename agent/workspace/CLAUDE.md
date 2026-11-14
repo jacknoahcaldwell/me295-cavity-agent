@@ -39,12 +39,16 @@ and the axial zones the modes barely sense.
 
 ## Geometry
 
-The fluid void is a body of revolution about the vertical print axis, described by a
-family + numbers (see the skill for the exact spec format):
+The fluid void is a revolved base about the vertical print axis (optionally with off-axis
+features), described by a family + numbers (see the skill for the exact spec format):
 
 - `frustum`: straight taper, wall radius r_bot at the bottom to r_top at the top;
 - `wall`: piecewise-linear wall through 2–8 radii ("knots") at equally spaced heights;
-- feature `coax_post`: a tube post on the axis, from the bottom or hanging from the top.
+- feature `coax_post`: a tube post on the axis, from the bottom or hanging from the top;
+- 3D feature `offaxis_post` (up to 3): a solid metal pin parallel to the axis at radius
+  `r_center` and azimuth `angle_deg`, standing on the floor or hanging from the ceiling.
+  An off-axis feature breaks the rotational symmetry (designs without one are bodies of
+  revolution; their m>=1 modes come in degenerate doublet pairs).
 
 Every design gets 45° floor and ceiling cones and 3 mm axial ports at both ends; the barrel
 length is solved automatically to hit the requested `volume_mL` (100–250 mL for this brief).

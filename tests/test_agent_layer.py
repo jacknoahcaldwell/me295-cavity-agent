@@ -71,3 +71,35 @@ def test_agent_workspace_is_clean_room():
             if p.name == "test_agent_layer.py":
                 continue
             assert b not in text, "%s mentions %r" % (p, b)
+
+
+def test_offaxis_post_audit_keeps_fluid_volume_and_flags_bad_posts():
+    base = {"family": "frustum", "volume_mL": 150.0, "params": {"r_bot": 27.0, "r_top": 27.0}}
+    good = dict(base, features3d=[{"type": "offaxis_post", "end": "top", "r_center": 14.0,
+                                   "angle_deg": 30.0, "post_r": 4.0, "post_len": 35.0}])
+    prof, posts, info, issues = solid3d.audit(good, 150.0)
+    assert issues == [] and len(posts) == 1 and info["volume_mL"] == 150.0
+    assert info["posts_metal_mL"] > 0
+    bad = dict(base, features3d=[{"type": "offaxis_post", "end": "bottom", "r_center": 25.0,
+                                  "angle_deg": 0.0, "post_r": 4.0, "post_len": 35.0}])
+    assert any("wall" in s for s in solid3d.audit(bad, 150.0)[3])
+    thin = dict(base, features3d=[{"type": "offaxis_post", "end": "bottom", "r_center": 14.0,
+                                   "angle_deg": 0.0, "post_r": 1.0, "post_len": 35.0}])
+    assert any("minimum" in s for s in solid3d.audit(thin, 150.0)[3])
+
+
+def test_feasibility_filter_accepts_tier2_templates():
+    from baselines.run_baseline import feasible
+    t = {"family": "frustum", "volume_mL": "$v", "params": {"r_bot": "$a", "r_top": "$a"},
+         "features3d": [{"type": "offaxis_post", "end": "bottom", "r_center": "$rc",
+                         "angle_deg": 0.0, "post_r": 3.0, "post_len": 30.0}]}
+    b = {"v": [140, 160], "a": [26, 28], "rc": [12, 16]}
+    assert feasible(tpl.instantiate(t, b, [0.5, 0.5, 0.5]), "D0")
+
+
+def test_structural_decision_with_offaxis_feature_passes():
+    t = {"family": "frustum", "volume_mL": "$v", "params": {"r_bot": "$a", "r_top": "$b"},
+         "features3d": [{"type": "offaxis_post", "end": "top", "r_center": "$rc",
+                         "angle_deg": 0, "post_r": 4, "post_len": "$pl"}]}
+    b = {"v": [100, 250], "a": [15, 50], "b": [15, 50], "rc": [8, 20], "pl": [10, 60]}
+    assert validate_decision(_decision(template=t, bounds=b))["verdict"] == "PASS"

@@ -23,7 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 
-from cavity import design, geometry, template as tpl          # noqa: E402
+from cavity import solid3d, template as tpl                   # noqa: E402
 from cavity.evaluate import evaluate                          # noqa: E402
 from agent.schema import validate_decision                    # noqa: E402
 
@@ -64,11 +64,18 @@ def cmd_check(a):
     led = _ledger()
     spec = _parse(a.spec, "--spec")
     try:
-        prof, info = design.build(spec, float(_brief_volume(led, spec)))
+        vol = _brief_volume(led, spec)
+        if not isinstance(vol, (int, float)):
+            raise ValueError("spec needs a numeric volume_mL")
+        prof, posts, info, issues = solid3d.audit(spec, float(vol))
     except (ValueError, KeyError, TypeError) as e:
         return _out(dict(ok=False, stage="build", reason=str(e), charged=0))
-    issues = geometry.printability(prof)
+    from cavity.briefs import BRIEFS
+    lo, hi = BRIEFS[led["brief"]].get("volume_range_mL", (vol, vol))
+    if not lo <= vol <= hi:
+        issues = issues + ["volume_mL %g outside the brief range %g..%g" % (vol, lo, hi)]
     _out(dict(ok=not issues, stage="audit", printable=not issues, print_issues=issues, build=info,
+              n_offaxis_posts=len(posts),
               profile=[[round(float(r), 3), round(float(y), 3)] for r, y in prof], charged=0))
 
 

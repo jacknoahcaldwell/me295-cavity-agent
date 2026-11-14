@@ -21,7 +21,7 @@ from pathlib import Path
 
 import numpy as np
 
-from cavity import design, geometry, template as tpl
+from cavity import solid3d, template as tpl
 from cavity.briefs import BRIEFS
 from cavity.evaluate import evaluate
 from baselines.gp_bo import propose
@@ -38,12 +38,12 @@ def feasible(spec, brief):
         if not isinstance(vol, (int, float)) or not lo <= vol <= hi:
             return False
     try:
-        prof, info = design.build(spec, float(vol))
+        prof, posts, info, issues = solid3d.audit(spec, float(vol))
     except (ValueError, KeyError, TypeError):
         return False
     if b.get("max_length_mm") and info["length_mm"] > b["max_length_mm"]:
         return False
-    return not geometry.printability(prof)
+    return not issues
 
 
 def make_sampler(template, bounds, brief):

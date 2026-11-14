@@ -56,10 +56,11 @@ def validate_decision(d):
             errs.append("%s decision needs a template object and a bounds object" % dec)
         else:
             errs += ["template: " + p for p in tpl.check(t, b)]
-            if dec == "structural" and t.get("family") == "frustum" and not t.get("features"):
+            if dec == "structural" and t.get("family") == "frustum" and not t.get("features") \
+                    and not t.get("features3d"):
                 errs.append("a structural decision must change the family or add a feature "
                             "(plain frustum is the baseline family)")
-            if dec == "parameter" and (t.get("family") != "frustum" or t.get("features")):
+            if dec == "parameter" and (t.get("family") != "frustum" or t.get("features") or t.get("features3d")):
                 errs.append("a parameter decision keeps the baseline family (frustum, no features)")
     if dec == "escalate":
         if not (isinstance(d.get("binding_constraint"), str) and d["binding_constraint"].strip()):

@@ -91,28 +91,52 @@ def _occ_post(pg):
     return cyl + tip
 
 
-def build(spec, volume_mL):
-    """spec -> (solid, profile, posts, info, issues).  The solid is the fluid void (metres)."""
-    from .fem import build_revolved_solid
-    feats = spec.get("features3d", [])
+def audit(spec, volume_mL):
+    """Cheap (no OCC, no solver): spec -> (profile, posts, info, issues).  Raises ValueError
+    if the base cannot be built; post problems are returned as issues."""
+    feats = spec.get("features3d", []) or []
+    if not isinstance(feats, list) or len(feats) > 3:
+        raise ValueError("features3d must be a list of at most 3 features")
     base = {k: v for k, v in spec.items() if k != "features3d"}
     prof, info = design.build(base, volume_mL)
     posts, issues = [], []
     for ft in feats:
         if ft.get("type") != "offaxis_post":
             raise ValueError("unknown 3D feature %r (known: offaxis_post)" % ft.get("type"))
+        for k in ("r_center", "post_r", "post_len"):
+            if not isinstance(ft.get(k), (int, float)):
+                raise ValueError("offaxis_post needs numeric %s" % k)
         pg, iss = _post_geometry(ft, prof)
         posts.append(pg); issues += iss
     if posts and not issues:
         removed = sum(_post_metal_volume_mm3(pg) for pg in posts) / 1e3
         prof, info = design.build(base, volume_mL + removed)     # re-solve: fluid volume matches
-        posts = [_post_geometry(ft, prof)[0] for ft in feats]
+        posts, issues = [], []
+        for ft in feats:
+            pg, iss = _post_geometry(ft, prof)
+            posts.append(pg); issues += iss
         info = dict(info, posts_metal_mL=round(removed, 4), volume_mL=round(volume_mL, 4))
+    for i, p in enumerate(posts):                                 # posts must not overlap
+        for q in posts[i + 1:]:
+            if np.hypot(p["cx"] - q["cx"], p["cz"] - q["cz"]) < p["r"] + q["r"] + CLEAR_MM and \
+                    (p["end"] == q["end"] or p["L"] + q["L"] > p["y_top"] - p["y_bot"] - 2.0):
+                issues.append("offaxis_posts overlap or nearly touch")
+    issues = geometry.printability(prof) + issues
+    return prof, posts, info, issues
+
+
+def solid_from(prof, posts):
+    from .fem import build_revolved_solid
     solid = build_revolved_solid(prof)
     for pg in posts:
         solid = solid - _occ_post(pg)
-    issues = geometry.printability(prof) + issues
-    return solid, prof, posts, info, issues
+    return solid
+
+
+def build(spec, volume_mL):
+    """spec -> (solid, profile, posts, info, issues).  The solid is the fluid void (metres)."""
+    prof, posts, info, issues = audit(spec, volume_mL)
+    return solid_from(prof, posts), prof, posts, info, issues
 
 
 def inside_posts(pts, posts, clearance=0.5):

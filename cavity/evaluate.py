@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import design, fem, forecast, geometry
+from . import fem, forecast, solid3d
 from .briefs import BRIEFS
 
 CODE_VERSION = "eval-v2"   # v2: brief volume is a range; spec carries volume_mL
@@ -71,14 +71,13 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
                                  % (vmin, vmax, brief_name))
         else:
             vol = brief["volume_mL"]
-        prof, info = design.build(spec, float(vol))
+        prof, posts, info, issues = solid3d.audit(spec, float(vol))
     except (ValueError, KeyError, TypeError) as e:
         res.update(ok=False, reason="build: %s" % e, seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
-    issues = geometry.printability(prof)
     res.update(build=info, profile=[[round(float(r), 4), round(float(y), 4)] for r, y in prof],
-               printable=not issues, print_issues=issues)
+               printable=not issues, print_issues=issues, tier=2 if posts else 1)
     if brief.get("max_length_mm") and info["length_mm"] > brief["max_length_mm"]:
         issues = issues + ["length %.1f mm exceeds brief limit %.1f mm"
                            % (info["length_mm"], brief["max_length_mm"])]
@@ -89,7 +88,12 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         return res
 
     try:
-        basis = fem.solve_profile(prof, **SOLVER)
+        if posts:
+            pts, dV = solid3d.sample_points(prof, posts, pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
+            basis = fem.solve_solid(solid3d.solid_from(prof, posts), pts, dV,
+                                    maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"])
+        else:
+            basis = fem.solve_profile(prof, **SOLVER)
     except Exception as e:                                  # solver failure is a result, not a crash
         res.update(ok=False, solver_called=True, reason="solver: %r" % e,
                    seconds=round(time.time() - t0, 3))
