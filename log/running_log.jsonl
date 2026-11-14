@@ -1,2 +1,3 @@
 {"t":"2026-11-13T17:01:39","event":"repo created","detail":"clean-room tool layer: geometry, fem (general-solid entry point), trackability, forecast score, design specs, cached evaluator"}
 {"t":"2026-11-13T17:50:28","event":"tier-2 validated","detail":"box vs closed form median 0.028% max 0.055% (16/16 modes); off-axis post splits all doublets, 3D-zone n_resolvable 8 -> 21-24 at 150 mL"}
+{"t":"2026-11-13T18:31:48","event":"agent round r1","detail":"structural (4-knot wall, 249 mL): dof 20.44 vs equal-budget control 20.64 (both n_res 21), baseline 18.62; validator PASS; 0.50 USD; agent flagged brief text 100-500 vs tool cap 250 (fixed for r2/r3); agent dismissed off-axis pins by untested reasoning"}

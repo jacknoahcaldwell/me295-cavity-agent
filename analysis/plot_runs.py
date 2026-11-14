@@ -22,6 +22,8 @@ OUT = REPO / "results"
 def load_baselines():
     out = {}
     for p in sorted(RUNS.glob("D0_*_frustum_s*/summary.json")):
+        if "_agent_" in p.parent.name:
+            continue                                  # agent rounds and their controls
         s = json.loads(p.read_text())
         out.setdefault(s["mode"], []).append(s)
     return out
@@ -57,7 +59,7 @@ def main():
         n0 = len(json.loads((RUNS / rd["baseline"] / "summary.json").read_text())["history"])
         if rd.get("control_best_dof") is not None:
             ax.plot([n0, n0 + rd["extra"]], [b0, max(b0, rd["control_best_dof"])], "s--", color="tab:blue",
-                    ms=5, lw=1)
+                    ms=5, lw=1, label="optimizer continues (control) %s" % rd["run_id"].split("_agent_")[-1])
         if rd.get("agent_best"):
             ax.plot([n0, n0 + rd["extra"]], [b0, max(b0, rd["agent_best"]["dof"] or 0)], "o-", color="tab:red",
                     ms=6, lw=1.5, label="agent round %s" % rd["run_id"].split("_agent_")[-1])

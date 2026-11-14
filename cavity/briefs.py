@@ -6,7 +6,7 @@ docs/briefs_draft.md and are NOT used during development (evaluation hygiene).
 BRIEFS = {
     "D0": dict(
         name="D0",
-        description=("Printed (EOS M290) fluid cavity, fluid volume anywhere in 100-500 mL "
+        description=("Printed (EOS M290) fluid cavity, fluid volume anywhere in 100-250 mL "
                      "(a design choice), usable modes 2-6 GHz with the cavity full of mineral "
                      "oil. Goal: localize heptane along the cavity axis."),
         # User allows 100-500 mL.  Capped at 250 mL for the 2026-11-13 overnight runs: a solve
