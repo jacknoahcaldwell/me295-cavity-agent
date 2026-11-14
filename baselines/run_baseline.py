@@ -1,13 +1,14 @@
-r"""run_baseline.py -- no-agent baselines at a fixed solver budget.
+r"""run_baseline.py -- the optimizer (shared by every arm) and the no-agent baselines.
 
-Arms:
-  bo      Bayesian optimization (GP + expected improvement) inside ONE family
-  random  uniform random search inside the same family (sanity floor)
+`optimize()` searches one parameterised family (a spec template + bounds, see
+cavity/template.py) with a fixed number of SOLVER CALLS:
+  * mode "bo": Gaussian-process Bayesian optimization (expected improvement);
+  * mode "random": uniform random search (sanity floor).
+Candidates are pre-filtered by the cheap build + print audit (no solver call), so an
+unbuildable or unprintable design is never charged.  A design repeated within a run is not
+charged.  The agent arm calls the same `optimize()` through its tools.
 
-Budget = solver calls.  A design that fails the cheap build/print audit costs nothing and is
-never proposed (candidates are pre-filtered); a design repeated within a run is not charged.
-
-    python -m baselines.run_baseline --arm bo --family frustum --brief D0 --budget 20 --seed 0
+    python -m baselines.run_baseline --arm bo --brief D0 --budget 20 --seeds 0,1,2,3,4
 
 Writes runs/<run_id>/evals.jsonl (one line per evaluation) and runs/<run_id>/summary.json.
 """
@@ -20,93 +21,96 @@ from pathlib import Path
 
 import numpy as np
 
-from cavity import design, geometry
+from cavity import design, geometry, template as tpl
 from cavity.briefs import BRIEFS
 from cavity.evaluate import evaluate
 from baselines.gp_bo import propose
 
 REPO = Path(__file__).resolve().parents[1]
 
-# Search spaces: name -> list of (param, lo, hi).  Volume is a design variable on D0.
-SPACES = {
-    "frustum": [("volume_mL", 100.0, 500.0), ("r_bot", 12.0, 70.0), ("r_top", 12.0, 70.0)],
-    "wall4": [("volume_mL", 100.0, 500.0), ("k0", 12.0, 70.0), ("k1", 12.0, 70.0),
-              ("k2", 12.0, 70.0), ("k3", 12.0, 70.0)],
-}
 
-
-def to_spec(family, x):
-    space = SPACES[family]
-    p = {name: lo + xi * (hi - lo) for (name, lo, hi), xi in zip(space, x)}
-    vol = round(p.pop("volume_mL"), 3)
-    if family == "frustum":
-        return {"family": "frustum", "volume_mL": vol,
-                "params": {"r_bot": round(p["r_bot"], 4), "r_top": round(p["r_top"], 4)}}
-    if family == "wall4":
-        return {"family": "wall", "volume_mL": vol,
-                "params": {"knots": [round(p["k%d" % i], 4) for i in range(4)]}}
-    raise ValueError(family)
-
-
-def feasible(spec):
+def feasible(spec, brief):
     """Cheap check, no solver: builds at the requested volume and passes the print audit."""
+    b = BRIEFS[brief]
+    vol = spec.get("volume_mL", b.get("volume_mL"))
+    if "volume_range_mL" in b:
+        lo, hi = b["volume_range_mL"]
+        if not isinstance(vol, (int, float)) or not lo <= vol <= hi:
+            return False
     try:
-        prof, _ = design.build(spec, spec["volume_mL"])
-    except (ValueError, KeyError):
+        prof, info = design.build(spec, float(vol))
+    except (ValueError, KeyError, TypeError):
+        return False
+    if b.get("max_length_mm") and info["length_mm"] > b["max_length_mm"]:
         return False
     return not geometry.printability(prof)
 
 
-def make_sampler(family):
-    d = len(SPACES[family])
+def make_sampler(template, bounds, brief):
+    d = len(tpl.free_names(template))
 
-    def sample_feasible(n, rng, max_tries=60):
+    def sample_feasible(n, rng, max_tries=80):
         out = []
         for _ in range(max_tries):
             C = rng.random((n, d))
-            out += [c for c in C if feasible(to_spec(family, c))]
+            out += [c for c in C if feasible(tpl.instantiate(template, bounds, c), brief)]
             if len(out) >= n:
                 break
         if not out:
-            raise RuntimeError("no feasible candidates found for family %s" % family)
+            raise RuntimeError("no feasible design found in this family/bounds (cheap audit)")
         return np.array(out[:n])
     return sample_feasible
 
 
-def run(arm, family, brief, budget, seed, n_init=6, tag=None):
+def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=None,
+             out_dir=None, warm=None, verbose=True):
+    """Spend `budget` solver calls on one family.  warm: optional list of (x_unit, objective)
+    from earlier evaluations of the SAME template (not charged again).
+    Returns a summary dict with the full history."""
+    probs = tpl.check(template, bounds)
+    if probs:
+        raise ValueError("; ".join(probs))
     rng = np.random.default_rng(seed)
-    run_id = tag or "%s_%s_%s_s%d_%s" % (brief, arm, family, seed, time.strftime("%Y%m%d_%H%M%S"))
-    out = REPO / "runs" / run_id
+    run_id = run_id or "%s_%s_s%d_%s" % (brief, mode, seed, time.strftime("%Y%m%d_%H%M%S"))
+    out = Path(out_dir) if out_dir else REPO / "runs" / run_id
     out.mkdir(parents=True, exist_ok=True)
     log = out / "evals.jsonl"
-    sample = make_sampler(family)
-    X, y, seen, history = [], [], set(), []
+    sample = make_sampler(template, bounds, brief)
+    X = [np.asarray(w[0], float) for w in (warm or [])]
+    y = [float(w[1]) for w in (warm or [])]
+    n_warm = len(X)
+    seen, history, charged = set(), [], 0
     t0 = time.time()
-    while len(X) < budget:
-        if arm == "random" or len(X) < n_init:
+    while charged < budget:
+        if mode == "random" or len(X) < n_init:
             x = sample(1, rng)[0]; meta = {"mode": "random"}
         else:
             x, meta = propose(np.array(X), np.array(y), sample, rng, n_cand=600)
             meta["mode"] = "ei"
-        spec = to_spec(family, x)
+        spec = tpl.instantiate(template, bounds, x)
         key = json.dumps(spec, sort_keys=True)
         if key in seen:
-            continue                                  # repeat within run: not charged, skip
+            continue
         seen.add(key)
         res = evaluate(spec, brief, log_path=log, run_tag=run_id)
+        charged += 1
         sc = res.get("score") or {}
         obj = float(sc.get("dof", 0.0)) if res.get("ok") else 0.0
         X.append(x); y.append(obj)
-        history.append(dict(i=len(X), spec=spec, ok=res.get("ok"), reason=res.get("reason"),
+        history.append(dict(i=charged, spec=spec, ok=res.get("ok"), reason=res.get("reason"),
                             dof=sc.get("dof"), n_resolvable=sc.get("n_resolvable"),
-                            n_trackable=sc.get("n_trackable_windows"),
+                            n_trackable=sc.get("n_trackable_windows"), eval_id=res.get("eval_id"),
                             seconds=res.get("seconds"), cached=res.get("cached"), **meta))
-        print("[%s] %2d/%d dof=%.3f n_res=%s best=%.3f  %s"
-              % (run_id, len(X), budget, obj, sc.get("n_resolvable"), max(y), json.dumps(spec)), flush=True)
-    ib = int(np.argmax(y))
-    summary = dict(run_id=run_id, arm=arm, family=family, brief=brief, budget=budget, seed=seed,
-                   best=history[ib], best_dof=y[ib], best_so_far=[float(np.max(y[:i + 1])) for i in range(len(y))],
-                   history=history, wall_s=round(time.time() - t0, 1))
+        if verbose:
+            print("[%s] %2d/%d dof=%.3f n_res=%s best=%.3f  %s" % (run_id, charged, budget, obj,
+                  sc.get("n_resolvable"), max(y[n_warm:]), json.dumps(spec)), flush=True)
+    ys = [h["dof"] or 0.0 for h in history]
+    ib = int(np.argmax(ys))
+    summary = dict(run_id=run_id, mode=mode, brief=brief, budget=budget, seed=seed,
+                   template=template, bounds=bounds, best=history[ib], best_dof=ys[ib],
+                   best_so_far=[float(np.max(ys[:i + 1])) for i in range(len(ys))],
+                   history=history, x_unit=[list(map(float, x)) for x in X[n_warm:]],
+                   wall_s=round(time.time() - t0, 1))
     (out / "summary.json").write_text(json.dumps(summary, indent=1))
     return summary
 
@@ -114,13 +118,15 @@ def run(arm, family, brief, budget, seed, n_init=6, tag=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", choices=["bo", "random"], required=True)
-    ap.add_argument("--family", choices=sorted(SPACES), default="frustum")
+    ap.add_argument("--family", choices=["frustum"], default="frustum")
     ap.add_argument("--brief", default="D0", choices=sorted(BRIEFS))
     ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--seeds", default="0")
     a = ap.parse_args()
+    template, bounds = {"frustum": tpl.FRUSTUM}[a.family]
     for s in [int(v) for v in a.seeds.split(",")]:
-        run(a.arm, a.family, a.brief, a.budget, s)
+        optimize(template, bounds, a.brief, a.budget, s, mode=a.arm,
+                 run_id="%s_%s_%s_s%d" % (a.brief, a.arm, a.family, s))
 
 
 if __name__ == "__main__":

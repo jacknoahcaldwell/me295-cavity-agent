@@ -1,0 +1,61 @@
+---
+name: design-kit
+description: Evaluate, audit and optimize fluid-cavity designs for heptane-in-oil localization. Deterministic; every frequency and score comes from the script. Use for any design evaluation, print check, optimizer run or decision validation.
+allowed-tools: Bash(./dk *)
+---
+
+# design-kit
+
+Every command prints one JSON object. Quote JSON arguments with single quotes.
+
+## Design spec (JSON)
+
+```json
+{"family": "frustum", "volume_mL": 180, "params": {"r_bot": 30, "r_top": 20}}
+{"family": "wall", "volume_mL": 180, "params": {"knots": [30, 34, 26, 18]}}
+{"family": "frustum", "volume_mL": 180, "params": {"r_bot": 30, "r_top": 20},
+ "features": [{"type": "coax_post", "end": "top", "post_r": 6, "post_len": 40}]}
+```
+
+Radii in mm. `knots`: 2–8 wall radii at equally spaced heights, bottom to top.
+`coax_post`: `end` is "bottom" or "top", `post_r` between 3 mm and the first wall radius,
+`post_len` measured from the end's cone apex. At most one post.
+
+## A parameterised family = a template + bounds
+
+Write each free number as a "$name" string and give bounds for every name:
+
+```json
+template: {"family": "wall", "volume_mL": "$vol", "params": {"knots": ["$a", "$b", "$c", "$d"]}}
+bounds:   {"vol": [100, 500], "a": [12, 70], "b": [12, 70], "c": [12, 70], "d": [12, 70]}
+```
+
+Fixed numbers stay numbers. Fewer free numbers make the optimizer's budget go further.
+
+## Commands
+
+```bash
+./dk status                                   # budget used/remaining, best design so far
+./dk check --spec '<spec>'                    # FREE: build + print audit, returns the polygon
+./dk evaluate --spec '<spec>'                 # 1 solver call: modes, score, diagnostics
+./dk optimize --template '<t>' --bounds '<b>' --budget N [--seed S]
+                                              # N solver calls of Bayesian optimization
+./dk validate --decision '<decision JSON>'    # FREE: checks your final decision
+```
+
+A solver call takes about 30 s or more. `optimize` with N calls takes N times that.
+
+## How to work
+
+1. Read the baseline history and the best design's diagnostics in the prompt.
+2. Diagnose: which deficiency limits the score? Cite diagnostic numbers.
+3. Decide parameter / structural / escalate.
+4. For parameter or structural: write the template and bounds, `./dk check` a few points
+   of it (free), then `./dk optimize` with the remaining budget (keep 0 unspent if you can).
+5. Validate and return the decision JSON, with `best_eval_id` from the tool output.
+
+## May not
+
+- Report any number that a command did not return.
+- Run anything other than `./dk`.
+- Exceed the budget (the tool refuses).

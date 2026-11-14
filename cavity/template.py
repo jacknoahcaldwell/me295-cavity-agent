@@ -1,0 +1,68 @@
+r"""template.py -- parameterised design families as spec templates.
+
+A template is a design spec in which free numbers are written as "$name" strings, plus
+bounds {name: [lo, hi]}.  The optimizer searches the unit cube over the free names.
+
+    template = {"family": "wall", "volume_mL": "$vol",
+                "params": {"knots": ["$k0", "$k1", 25.0, "$k1"]},
+                "features": [{"type": "coax_post", "end": "bottom", "post_r": 6.0, "post_len": "$pl"}]}
+    bounds = {"vol": [100, 500], "k0": [12, 60], "k1": [12, 60], "pl": [10, 80]}
+"""
+from __future__ import annotations
+
+import copy
+
+
+def free_names(template):
+    names = []
+
+    def walk(x):
+        if isinstance(x, str) and x.startswith("$"):
+            if x[1:] not in names:
+                names.append(x[1:])
+        elif isinstance(x, dict):
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    walk(template)
+    return names
+
+
+def check(template, bounds):
+    """Return a list of problems (empty = usable)."""
+    probs = []
+    names = free_names(template)
+    if not names:
+        probs.append("template has no free parameters ($name strings)")
+    for n in names:
+        b = bounds.get(n)
+        if not (isinstance(b, (list, tuple)) and len(b) == 2 and all(isinstance(v, (int, float)) for v in b)
+                and b[0] < b[1]):
+            probs.append("bounds for $%s must be [lo, hi] numbers with lo < hi" % n)
+    extra = sorted(set(bounds) - set(names))
+    if extra:
+        probs.append("bounds given for names not in the template: %s" % ", ".join(extra))
+    return probs
+
+
+def instantiate(template, bounds, x):
+    """x: values in [0, 1] for free_names(template), in that order."""
+    names = free_names(template)
+    val = {n: bounds[n][0] + float(xi) * (bounds[n][1] - bounds[n][0]) for n, xi in zip(names, x)}
+
+    def sub(t):
+        if isinstance(t, str) and t.startswith("$"):
+            return round(val[t[1:]], 4)
+        if isinstance(t, dict):
+            return {k: sub(v) for k, v in t.items()}
+        if isinstance(t, list):
+            return [sub(v) for v in t]
+        return t
+    return sub(copy.deepcopy(template))
+
+
+# Baseline families (the fixed-family optimizer arms)
+FRUSTUM = ({"family": "frustum", "volume_mL": "$vol", "params": {"r_bot": "$r_bot", "r_top": "$r_top"}},
+           {"vol": [100.0, 500.0], "r_bot": [12.0, 70.0], "r_top": [12.0, 70.0]})

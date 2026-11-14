@@ -1,0 +1,194 @@
+r"""run_round.py -- one agent round at equal solver budget, plus its no-agent control.
+
+Protocol (brief D0):
+  1. A baseline run has spent B solver calls on the frustum family (runs/<baseline>/summary.json).
+  2. AGENT: the design diagnostician sees that history and the best design's diagnostics,
+     decides parameter / structural / escalate, and spends N more solver calls through
+     ./dk (the same evaluator and optimizer).
+  3. CONTROL: the same optimizer continues on the frustum family, warm-started from the same
+     B evaluations, for the same N calls.  Agent vs control is the equal-budget comparison.
+
+The agent runs headless in a workspace OUTSIDE the SweepProject tree (Claude Code loads
+CLAUDE.md from parent folders, and SweepProject/CLAUDE.md describes the earlier hand-found
+reference design, which the agent must never see: clean room).  Locked down: built-in tools limited to Bash + Skill, Bash allowed only for ./dk,
+--permission-mode dontAsk, project settings only, no MCP servers.
+
+    python -m agent.run_round --baseline D0_bo_frustum_s0 --extra 12 --tag r1
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+
+from agent.schema import DECISION_SCHEMA, validate_decision        # noqa: E402
+from baselines.run_baseline import optimize                         # noqa: E402
+from cavity import template as tpl                                  # noqa: E402
+from cavity.briefs import BRIEFS                                    # noqa: E402
+from cavity.evaluate import evaluate                                # noqa: E402
+
+WS_ROOT = Path(os.environ.get("ME295_AGENT_WS", r"D:\Users\jcaldwel\me295_agent_ws"))
+MODEL = "claude-opus-5-5"
+EFFORT = "high"
+PY = Path(sys.executable)
+
+
+def _fwd(p):
+    return str(p).replace("\\", "/")
+
+
+def make_workspace(tag, round_dir):
+    ws = WS_ROOT / tag
+    if ws.exists():
+        shutil.rmtree(ws)
+    shutil.copytree(REPO / "agent" / "workspace", ws)
+    (ws / "dk").write_text("#!/bin/sh\nDK_ROUND='%s' exec '%s' '%s' \"$@\"\n"
+                           % (_fwd(round_dir), _fwd(PY), _fwd(REPO / "agent" / "dk.py")), newline="\n")
+    os.chmod(ws / "dk", 0o755)
+    settings = {
+        "$schema": "https://json.schemastore.org/claude-code-settings.json",
+        "model": MODEL,
+        "permissions": {
+            "allow": ["Bash(./dk *)", "Skill(design-kit)"],
+            "deny": ["Bash(curl *)", "Bash(wget *)", "Bash(cat *)", "Bash(ls *)", "Bash(find *)",
+                     "Bash(python *)", "Bash(git *)", "Read", "Edit", "Write", "WebFetch", "WebSearch"],
+            "disableBypassPermissionsMode": "disable",
+        },
+    }
+    (ws / ".claude" / "settings.json").write_text(json.dumps(settings, indent=2))
+    return ws
+
+
+def compact_history(summary):
+    rows = []
+    for h in summary["history"]:
+        rows.append(dict(i=h["i"], spec=h["spec"], ok=h["ok"],
+                         dof=None if h["dof"] is None else round(h["dof"], 3),
+                         n_resolvable=h["n_resolvable"], reason=h.get("reason")))
+    return rows
+
+
+def build_prompt(brief, base, best, extra):
+    b = BRIEFS[brief]
+    return "\n".join([
+        "# Task: one diagnostician round on brief %s" % brief,
+        "",
+        "Brief: " + b["description"],
+        "",
+        "## What has been done (the no-agent baseline)",
+        "Bayesian optimization over the plain frustum family, %d solver calls." % base["budget"],
+        "Template: " + json.dumps(base["template"]),
+        "Bounds: " + json.dumps(base["bounds"]),
+        "",
+        "Every evaluation (dof = objective, higher is better):",
+        "```json",
+        json.dumps(compact_history(base), indent=0),
+        "```",
+        "",
+        "## Best design so far: full tool output (eval_id %s)" % best["eval_id"],
+        "```json",
+        json.dumps({k: best.get(k) for k in ("spec", "build", "freq_GHz", "score", "diagnostics")}, indent=1),
+        "```",
+        "",
+        "## Your budget",
+        "%d more solver calls (./dk evaluate costs 1, ./dk optimize --budget N costs N; ./dk check "
+        "and ./dk validate are free). The ledger is already set up: run ./dk status first." % extra,
+        "",
+        "## Deliverable",
+        "Diagnose, decide (parameter / structural / escalate), act with the tools, then return",
+        "the decision object. It must pass ./dk validate. best_eval_id is the eval_id of the best",
+        "design found in THIS round (null if you escalate without evaluating).",
+    ])
+
+
+def run_agent(ws, prompt, max_usd, log_path):
+    cmd = [shutil.which("claude") or "claude", "-p",
+           "--model", MODEL, "--effort", EFFORT,
+           "--permission-mode", "dontAsk",
+           "--tools", "Bash,Skill",
+           "--allowedTools", "Bash(./dk *)", "Skill(design-kit)",
+           "--setting-sources", "project",
+           "--strict-mcp-config",
+           "--max-budget-usd", str(max_usd),
+           "--output-format", "stream-json", "--verbose",
+           "--json-schema", json.dumps(DECISION_SCHEMA)]
+    env = dict(os.environ)
+    env.pop("ANTHROPIC_API_KEY", None)                   # subscription login (course setup)
+    env["ENABLE_CLAUDEAI_MCP_SERVERS"] = "false"
+    t0 = time.time()
+    with open(log_path, "w", encoding="utf-8") as fh:
+        p = subprocess.run(cmd, input=prompt, text=True, encoding="utf-8", cwd=ws, env=env,
+                           stdout=fh, stderr=subprocess.STDOUT, timeout=3 * 3600)
+    result = None
+    for line in Path(log_path).read_text(encoding="utf-8").splitlines():
+        try:
+            ev = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if ev.get("type") == "result":
+            result = ev
+    return p.returncode, result, round(time.time() - t0, 1)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--baseline", required=True, help="run id under runs/ with summary.json")
+    ap.add_argument("--extra", type=int, default=12, help="solver calls for the agent and the control")
+    ap.add_argument("--tag", required=True)
+    ap.add_argument("--max-usd", type=float, default=8.0)
+    ap.add_argument("--seed", type=int, default=100)
+    ap.add_argument("--skip-control", action="store_true")
+    ap.add_argument("--prompt-only", action="store_true", help="write the prompt and stop")
+    a = ap.parse_args()
+
+    base = json.loads((REPO / "runs" / a.baseline / "summary.json").read_text())
+    brief = base["brief"]
+    best = evaluate(base["best"]["spec"], brief)                 # cached: no solver call
+    rid = "%s_agent_%s" % (a.baseline, a.tag)
+    rdir = REPO / "runs" / rid
+    rdir.mkdir(parents=True, exist_ok=True)
+    (rdir / "ledger.json").write_text(json.dumps(dict(brief=brief, budget=a.extra, used=0, evals=[]), indent=1))
+    prompt = build_prompt(brief, base, best, a.extra)
+    (rdir / "prompt.md").write_text(prompt, encoding="utf-8")
+    if a.prompt_only:
+        print(prompt); return
+
+    ws = make_workspace(rid, rdir)
+    rc, result, wall = run_agent(ws, prompt, a.max_usd, rdir / "transcript.jsonl")
+    decision = (result or {}).get("structured_output")
+    check = validate_decision(decision) if decision else dict(verdict="FAIL", errors=["no structured output"])
+    led = json.loads((rdir / "ledger.json").read_text())
+    ok = [e for e in led["evals"] if e.get("ok")]
+    agent_best = max(ok, key=lambda e: e["dof"] or 0) if ok else None
+    out = dict(run_id=rid, baseline=a.baseline, extra=a.extra, returncode=rc, wall_s=wall,
+               model=MODEL, effort=EFFORT,
+               cost_usd=(result or {}).get("total_cost_usd"), usage=(result or {}).get("usage"),
+               num_turns=(result or {}).get("num_turns"), result_subtype=(result or {}).get("subtype"),
+               decision=decision, validator=check, solver_calls_used=led["used"],
+               agent_best=agent_best, baseline_best_dof=base["best_dof"])
+
+    if not a.skip_control:
+        t, bnd = base["template"], base["bounds"]
+        warm = list(zip(base["x_unit"], [h["dof"] or 0.0 for h in base["history"]]))
+        ctl = optimize(t, bnd, brief, a.extra, a.seed, mode="bo", run_id=rid + "_control",
+                       out_dir=REPO / "runs" / (rid + "_control"), warm=warm)
+        out["control_best_dof"] = ctl["best_dof"]
+        out["control_best"] = ctl["best"]
+    (rdir / "round_summary.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps({k: out.get(k) for k in ("run_id", "returncode", "cost_usd", "solver_calls_used",
+                                              "baseline_best_dof", "control_best_dof", "validator")}, indent=1))
+    if agent_best:
+        print("agent best dof:", agent_best["dof"], "n_res:", agent_best["n_resolvable"])
+    print("decision:", json.dumps(decision, indent=1) if decision else None)
+
+
+if __name__ == "__main__":
+    main()
