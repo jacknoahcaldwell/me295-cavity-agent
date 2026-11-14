@@ -1,0 +1,16 @@
+#!/bin/sh
+# Secret scan: block commits that add API keys, tokens or private keys.
+# Enabled with: git config core.hooksPath tools/githooks
+pattern='(sk-ant-[A-Za-z0-9_-]{10,}|ANTHROPIC_API_KEY *= *["'"'"']?[A-Za-z0-9_-]{8,}|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)'
+hits=$(git diff --cached -U0 --no-color | grep '^+' | grep -v '^+++' | grep -E "$pattern")
+if [ -n "$hits" ]; then
+  echo "pre-commit: possible secret in staged changes; commit blocked:" >&2
+  echo "$hits" | cut -c1-120 >&2
+  exit 1
+fi
+for f in $(git diff --cached --name-only); do
+  case "$f" in
+    .env|.env.*|*.pem|*.key) echo "pre-commit: refusing to commit $f" >&2; exit 1;;
+  esac
+done
+exit 0
