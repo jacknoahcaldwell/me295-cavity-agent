@@ -85,6 +85,29 @@ def main():
                 "%.3f" % ab if ab is not None else "-",
                 "%.3f" % rd["control_best_dof"] if rd.get("control_best_dof") is not None else "-",
                 rd["baseline_best_dof"], rd.get("cost_usd")))
+    # paired comparison per baseline seed: every follow-on arm spends the same extra calls
+    arms = {}
+    for p in sorted(RUNS.glob("D0_bo_frustum_s*_*/arm_summary.json")):
+        s = json.loads(p.read_text())
+        arms.setdefault(s["baseline"], {})[s["arm"]] = s
+    for rd in rounds:
+        arms.setdefault(rd["baseline"], {})["agent"] = rd
+    if arms:
+        md += ["", "## Paired follow-on comparison (same baseline, same extra solver calls)", "",
+               "| baseline | baseline dof | control (frustum BO) | agent | multi-family BO | random family switch |",
+               "|---|---|---|---|---|---|"]
+        for bl, d in sorted(arms.items()):
+            ag = d.get("agent", {})
+            bdof = (ag.get("baseline_best_dof") or (d.get("multi") or d.get("switch") or {}).get("baseline_best_dof"))
+            def cell(x):
+                return "-" if x is None else "%.2f" % x
+            sw = d.get("switch")
+            md.append("| %s | %s | %s | %s | %s | %s |" % (
+                bl, cell(bdof), cell(ag.get("control_best_dof")),
+                cell((ag.get("agent_best") or {}).get("dof")) + (" (%s)" % (ag.get("decision") or {}).get("decision") if ag else ""),
+                cell((d.get("multi") or {}).get("best_dof")) +
+                (" (%s)" % (d["multi"]["best"].get("family")) if d.get("multi") else ""),
+                cell((sw or {}).get("best_dof")) + (" (%s)" % sw["family"] if sw else "")))
     (OUT / "results.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
