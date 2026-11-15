@@ -86,10 +86,18 @@ def _charge(led, n):
         sys.exit(0)
 
 
+SCALAR = os.environ.get("DK_SCALAR") == "1"     # ablation: the agent sees only the scalar score
+
+
 def _brief_summary(res):
     keep = ("ok", "reason", "eval_id", "spec", "build", "printable", "print_issues", "freq_GHz",
             "score", "diagnostics", "seconds", "cached")
-    return {k: res.get(k) for k in keep if k in res}
+    out = {k: res.get(k) for k in keep if k in res}
+    if SCALAR:
+        out.pop("diagnostics", None); out.pop("freq_GHz", None)
+        if isinstance(out.get("score"), dict):
+            out["score"] = {k: out["score"].get(k) for k in ("dof", "n_resolvable")}
+    return out
 
 
 def cmd_evaluate(a):

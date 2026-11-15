@@ -40,18 +40,45 @@ MODEL = "claude-opus-5-5"
 EFFORT = "high"
 PY = Path(sys.executable)
 
+# Prompt v2 = v1 + process lessons from rounds r1-r3 (generic: no design answers).
+LESSONS_V2 = """
+## Lessons from earlier rounds (process, not answers)
+
+- Do not rule out a family or feature by reasoning alone. If you suspect an option will not
+  help, test it: `./dk check` a few points, then spend 1-2 solver calls on a probe before
+  you exclude it. Put the evidence (eval_ids, scores) in your rationale.
+- When `./dk check` fails, read the reason and try other numbers (different radii, lengths,
+  positions) before concluding the option cannot be built.
+- Plan the budget as explore-then-exploit: small probes across the candidate options first,
+  then give most of the remaining calls to `./dk optimize` on the most promising one.
+- Compare like with like: a design's score depends on its volume as well as its shape;
+  note the volume_mL of anything you compare.
+"""
+
+SCALAR_NOTE = """
+## This round: scalar feedback only
+
+In this round the tools report only `score.dof` and `score.n_resolvable` for each design;
+mode frequencies and the diagnostics are withheld. Decide from the scores and the specs.
+"""
+
 
 def _fwd(p):
     return str(p).replace("\\", "/")
 
 
-def make_workspace(tag, round_dir):
+def make_workspace(tag, round_dir, variant="full", prompt_ver="v1"):
     ws = WS_ROOT / tag
     if ws.exists():
         shutil.rmtree(ws)
     shutil.copytree(REPO / "agent" / "workspace", ws)
-    (ws / "dk").write_text("#!/bin/sh\nDK_ROUND='%s' exec '%s' '%s' \"$@\"\n"
-                           % (_fwd(round_dir), _fwd(PY), _fwd(REPO / "agent" / "dk.py")), newline="\n")
+    extra = (LESSONS_V2 if prompt_ver == "v2" else "") + (SCALAR_NOTE if variant == "scalar" else "")
+    if extra:
+        md = ws / "CLAUDE.md"
+        md.write_text(md.read_text(encoding="utf-8") + extra, encoding="utf-8")
+    env = "DK_SCALAR=1 " if variant == "scalar" else ""
+    (ws / "dk").write_text("#!/bin/sh\n%sDK_ROUND='%s' exec '%s' '%s' \"$@\"\n"
+                           % (env, _fwd(round_dir), _fwd(PY), _fwd(REPO / "agent" / "dk.py")), newline="\n")
     os.chmod(ws / "dk", 0o755)
     settings = {
         "$schema": "https://json.schemastore.org/claude-code-settings.json",
@@ -76,8 +103,12 @@ def compact_history(summary):
     return rows
 
 
-def build_prompt(brief, base, best, extra):
+def build_prompt(brief, base, best, extra, variant="full"):
     b = BRIEFS[brief]
+    shown = ("spec", "build", "freq_GHz", "score", "diagnostics")
+    if variant == "scalar":
+        best = dict(best, score={k: (best.get("score") or {}).get(k) for k in ("dof", "n_resolvable")})
+        shown = ("spec", "build", "score")
     return "\n".join([
         "# Task: one diagnostician round on brief %s" % brief,
         "",
@@ -95,7 +126,7 @@ def build_prompt(brief, base, best, extra):
         "",
         "## Best design so far: full tool output (eval_id %s)" % best["eval_id"],
         "```json",
-        json.dumps({k: best.get(k) for k in ("spec", "build", "freq_GHz", "score", "diagnostics")}, indent=1),
+        json.dumps({k: best.get(k) for k in shown}, indent=1),
         "```",
         "",
         "## Your budget",
@@ -147,6 +178,9 @@ def main():
     ap.add_argument("--seed", type=int, default=100)
     ap.add_argument("--skip-control", action="store_true")
     ap.add_argument("--prompt-only", action="store_true", help="write the prompt and stop")
+    ap.add_argument("--variant", choices=["full", "scalar"], default="full",
+                    help="scalar = ablation: the agent sees only dof / n_resolvable")
+    ap.add_argument("--prompt", choices=["v1", "v2"], default="v1", help="v2 adds process lessons")
     a = ap.parse_args()
 
     base = json.loads((REPO / "runs" / a.baseline / "summary.json").read_text())
@@ -156,12 +190,13 @@ def main():
     rdir = REPO / "runs" / rid
     rdir.mkdir(parents=True, exist_ok=True)
     (rdir / "ledger.json").write_text(json.dumps(dict(brief=brief, budget=a.extra, used=0, evals=[]), indent=1))
-    prompt = build_prompt(brief, base, best, a.extra)
+    prompt = build_prompt(brief, base, best, a.extra, a.variant)
     (rdir / "prompt.md").write_text(prompt, encoding="utf-8")
     if a.prompt_only:
         print(prompt); return
 
-    ws = make_workspace(rid, rdir)
+    ws = make_workspace(rid, rdir, a.variant, a.prompt)
+    (rdir / "workspace_CLAUDE.md").write_text((ws / "CLAUDE.md").read_text(encoding="utf-8"), encoding="utf-8")
     rc, result, wall = run_agent(ws, prompt, a.max_usd, rdir / "transcript.jsonl")
     decision = (result or {}).get("structured_output")
     check = validate_decision(decision) if decision else dict(verdict="FAIL", errors=["no structured output"])
@@ -169,7 +204,7 @@ def main():
     ok = [e for e in led["evals"] if e.get("ok")]
     agent_best = max(ok, key=lambda e: e["dof"] or 0) if ok else None
     out = dict(run_id=rid, baseline=a.baseline, extra=a.extra, returncode=rc, wall_s=wall,
-               model=MODEL, effort=EFFORT,
+               model=MODEL, effort=EFFORT, variant=a.variant, prompt_version=a.prompt,
                cost_usd=(result or {}).get("total_cost_usd"), usage=(result or {}).get("usage"),
                num_turns=(result or {}).get("num_turns"), result_subtype=(result or {}).get("subtype"),
                decision=decision, validator=check, solver_calls_used=led["used"],
