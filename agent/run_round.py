@@ -132,6 +132,9 @@ def build_prompt(brief, base, best, extra, variant="full"):
         "## Your budget",
         "%d more solver calls (./dk evaluate costs 1, ./dk optimize --budget N costs N; ./dk check "
         "and ./dk validate are free). The ledger is already set up: run ./dk status first." % extra,
+        "Timing: one solver call takes about 1-2 minutes, so `./dk optimize --budget N` takes about",
+        "N x 1.5 minutes. Run it in the foreground with a Bash timeout of up to 10800000 ms (3 h);",
+        "do not run it in the background, and do not finish your turn while it is still running.",
         "",
         "## Deliverable",
         "Diagnose, decide (parameter / structural / escalate), act with the tools, then return",
@@ -154,6 +157,10 @@ def run_agent(ws, prompt, max_usd, log_path):
     env = dict(os.environ)
     env.pop("ANTHROPIC_API_KEY", None)                   # subscription login (course setup)
     env["ENABLE_CLAUDEAI_MCP_SERVERS"] = "false"
+    # ./dk optimize takes ~1-2 min per solver call; the default Bash cap (10 min) cut off r2's
+    # optimizer (it was backgrounded, then killed when the agent ended its turn)
+    env["BASH_DEFAULT_TIMEOUT_MS"] = str(3 * 3600 * 1000)
+    env["BASH_MAX_TIMEOUT_MS"] = str(3 * 3600 * 1000)
     t0 = time.time()
     with open(log_path, "w", encoding="utf-8") as fh:
         p = subprocess.run(cmd, input=prompt, text=True, encoding="utf-8", cwd=ws, env=env,

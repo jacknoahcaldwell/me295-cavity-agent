@@ -103,7 +103,10 @@ while "runs_tonight.py FINISHED" not in PHASE1_LOG.read_text(encoding="utf-8", e
     time.sleep(60)
 log("######## phase 2 starting %s, %.0f min to deadline" % (time.strftime("%H:%M:%S"), minutes_left()))
 
-queue = [(s, "v2a", "full", "v2") for s in (0, 1, 2)]
+# v1 reruns first: r2 lost 11 of its 12 calls and r3 was stopped, because the agent's Bash
+# tool capped ./dk optimize at 10 min (fixed in run_round 11-14 18:00). r1 was not affected.
+queue = [(2, "r3", "full", "v1"), (1, "r2b", "full", "v1")]
+queue += [(s, "v2a", "full", "v2") for s in (0, 1, 2)]
 queue += [(s, "v2sa", "scalar", "v2") for s in (0, 1, 2)]
 queue += [(s, t, "full", p) for s in (3, 4) for t, p in (("v2a", "v2"), ("v1a", "v1"))]
 for rep in "bcdefgh":
