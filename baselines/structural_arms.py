@@ -97,7 +97,7 @@ def run_multi(base, extra, seed, run_id, out_dir, menu=None):
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate_isolated(spec, brief, log, run_id)
+        res = evaluate_isolated(spec, brief, log, run_id, fn=evaluate)
         charged += 1
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0
