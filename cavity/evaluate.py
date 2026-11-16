@@ -87,8 +87,16 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     if use_probes:
         ppts, paxes, plabels = probes.candidates(prof)
         kw["extra_pts_mm"] = ppts
+    basis = _reuse_basis(spec, brief, cache_dir, ppts if use_probes else None)
+    if isinstance(basis, dict) and basis.get("_failed"):              # the same solve already failed
+        res.update(ok=False, solver_called=False, reason=basis["reason"], reused_from=basis["eval_id"],
+                   seconds=round(time.time() - t0, 3))
+        _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
+        return res
     try:
-        if hasattr(prof, "solid"):                                   # loft (tier 3)
+        if basis is not None:
+            pass
+        elif hasattr(prof, "solid"):                                   # loft (tier 3)
             pts, dV = prof.sample_grid(pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(prof.solid(), pts, dV, maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
                                     max_dofs=MAX_DOFS_3D, **kw)
@@ -105,6 +113,9 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
     ymid = prof.ymid if hasattr(prof, "ymid") else 0.5 * (prof[:, 1].min() + prof[:, 1].max())
+    reused = basis.pop("_reused_from", None)
+    if brief.get("track_model"):
+        basis["track_model"] = brief["track_model"]
     if use_probes:
         basis.update(probe_axes=paxes, probe_labels=plabels)
         sc = probes.score_with_probes(basis, ymid, zones=brief["zones"], n_rel=brief.get("n_rel", forecast.N_REL))
@@ -124,7 +135,7 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     if "probes" in sc:
         diag["probes"] = sc.pop("probes")
     f = np.sort(np.asarray(basis["freq_GHz"], float))
-    res.update(ok=True, solver_called=True,
+    res.update(ok=True, solver_called=reused is None, reused_from=reused,
                freq_GHz=[round(float(x), 5) for x in f if forecast.F_BAND_GHZ[0] <= x <= forecast.F_BAND_GHZ[1]],
                freq_below_band_GHz=[round(float(x), 5) for x in f if x < forecast.F_BAND_GHZ[0]],
                score=sc, diagnostics=diag,
@@ -132,6 +143,9 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
                            eigen_residual_max=basis["eigen_residual_max"]),
                seconds=round(time.time() - t0, 2))
     _save(cpath, res)
+    if reused:                                    # the basis file already exists under its D2 key
+        _log(log_path, run_tag, res, res["seconds"])
+        return res
     np.savez_compressed(cache_dir / (key + "_w.npz"), pts_mm=basis["pts_mm"].astype(np.float32),
                         w=np.sum(basis["E"].astype(float) ** 2, axis=2).astype(np.float32),
                         freq_GHz=basis["freq_GHz"], ymid=ymid,
@@ -139,6 +153,37 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
                             "probe_axes": paxes} if use_probes else {}))
     _log(log_path, run_tag, res, res["seconds"])
     return res
+
+
+def _reuse_basis(spec, brief, cache_dir, probe_pts):
+    """The basis of the SAME geometry solved under another brief (brief['reuse_basis_from']):
+    a dict with pts_mm, w, freq_GHz (+ probe fields), {'_failed': ...} if that solve failed,
+    or None (solve it).  Only the scoring differs between those briefs, never the solve."""
+    src = brief.get("reuse_basis_from")
+    if not src:
+        return None
+    k = eval_key(spec, src)
+    js, nz = cache_dir / (k + ".json"), cache_dir / (k + "_w.npz")
+    if not js.exists():
+        return None
+    old = json.loads(js.read_text())
+    if not old.get("ok"):
+        if old.get("solver_called") or str(old.get("reason", "")).startswith("solver"):
+            return dict(_failed=True, reason=old.get("reason"), eval_id=k)
+        return None
+    if not nz.exists():
+        return None
+    z = np.load(nz)
+    if probe_pts is not None and ("E_extra" not in z or z["probe_pts_mm"].shape != np.shape(probe_pts)
+                                  or not np.allclose(z["probe_pts_mm"], probe_pts, atol=1e-6)):
+        return None
+    sv = old.get("solver", {})
+    b = dict(pts_mm=z["pts_mm"].astype(float), w=z["w"].astype(float), freq_GHz=z["freq_GHz"],
+             n_tets=sv.get("n_tets"), n_dofs=sv.get("n_dofs"), eigen_residual_max=sv.get("eigen_residual_max"),
+             _reused_from=k)
+    if probe_pts is not None:
+        b.update(E_extra=z["E_extra"], extra_pts_mm=z["probe_pts_mm"])
+    return b
 
 
 def _save(path, res):

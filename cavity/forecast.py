@@ -91,12 +91,15 @@ def localization_score(basis, ymid, zones="axial", sigma_MHz=SIGMA_MHZ, iso_MHz=
     f_all = np.asarray(basis["freq_GHz"], float)
     inb = (f_all >= band_GHz[0]) & (f_all <= band_GHz[1])
     f = f_all[inb]
-    w = trk.energy_weights(np.asarray(basis["E"])[inb])
+    w = trk.basis_weights(basis, inb)
     kinds = trk.azimuthal_kind(pts, w)
-    wins = trk.windows(f, kinds)
+    tm = basis.get("track_model")
+    wins = trk.make_windows(f, kinds, tm)
     iso = trk.window_isolation_MHz(f, wins)
     track = iso >= iso_MHz
-    if window_mask is not None:                 # e.g. windows a probe pair cannot see
+    if tm == "linewidth" and window_mask is not None:   # D4: the probe-pair mask IS the trackability
+        track = np.asarray(window_mask, bool)
+    elif window_mask is not None:               # e.g. windows a probe pair cannot see
         track = track & np.asarray(window_mask, bool)
     zid, z3 = zone_index(pts, ymid, zones, zones_3d=zones_3d, n_rel=n_rel)
 

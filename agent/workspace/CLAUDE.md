@@ -30,7 +30,8 @@ modes whose energy sits in different places carry independent information.
 `score.dof` (the objective, higher is better) and `score.n_resolvable` count the independent
 localization components above 0.3 MHz line noise, using only modes that are:
 - in the 2–6 GHz instrument band (oil-filled), and
-- trackable: at least 15 MHz from any other mode (an m>=1 doublet counts as one line), and
+- trackable: at least 15 MHz from any other mode (an m>=1 doublet counts as one line; brief D4
+  uses linewidths instead, see below), and
 - (briefs with probes) observable: the probe pair couples to it within the receiver's
   dynamic range. Coupling = the squared field along the probe at its tip; the best of ~100
   candidate probe pairs (wall holes at 16 heights x 6 angles, plus both end ports) is chosen
@@ -46,6 +47,19 @@ cavity creates such "twins" (mirror images, rings around an axis), so a body of 
 scores 0. `diagnostics.blob` shows where the cavity is blind (by height fifth and 60° sector),
 and what the twins look like (`twin_share_by_symmetry`: top/bottom mirror, same-height ring,
 left/right mirror, other).
+
+Brief D4 has the same objective as D2 but a stricter, bench-calibrated rule for which modes
+count (`diagnostics.probes.windows` lists every window with its status):
+- visible: the chosen probe pair must actually see the line, peak transmission
+  2*sqrt(beta_a*beta_b)/(1+beta_a+beta_b) >= -20 dB, where each probe's coupling
+  beta = 0.05 x 1e6 x (E . probe axis)^2 at its tip (unit-energy field, mm). A mode with a
+  field node or the wrong field direction at both probes is `dark` and carries nothing;
+- isolated in LINEWIDTHS: printed metal in oil has loaded Q ~300, so each line is
+  f x (1+beta_a+beta_b)/600 wide (about 8-20 MHz). A visible line must sit at least 2 of its
+  own linewidths from every other VISIBLE line, or it is `crowded`. Dark modes do not crowd;
+- m>=1 partners closer than f/330 are one line.
+So in D4 spreading the modes apart and making sure the probes see them matters as much as
+breaking symmetry.
 
 The brief says how localization is zoned: absolute 6 mm slabs, or a fixed number of
 equal-height slabs RELATIVE to the cavity (then the score is about shape, not size).

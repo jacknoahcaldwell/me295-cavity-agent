@@ -44,11 +44,14 @@ def signatures(basis, window_mask=None, band_GHz=forecast.F_BAND_GHZ, iso_MHz=tr
     f_all = np.asarray(basis["freq_GHz"], float)
     inb = (f_all >= band_GHz[0]) & (f_all <= band_GHz[1])
     f = f_all[inb]
-    w = trk.energy_weights(np.asarray(basis["E"])[inb])
+    w = trk.basis_weights(basis, inb)
     kinds = trk.azimuthal_kind(np.asarray(basis["pts_mm"], float), w)
-    wins = trk.windows(f, kinds)
+    tm = basis.get("track_model")
+    wins = trk.make_windows(f, kinds, tm)
     keep = trk.window_isolation_MHz(f, wins) >= iso_MHz
-    if window_mask is not None:
+    if tm == "linewidth" and window_mask is not None:    # D4: the probe-pair mask IS the trackability
+        keep = np.asarray(window_mask, bool).copy()
+    elif window_mask is not None:
         keep &= np.asarray(window_mask, bool)
     rows = np.array([w[idx].mean(axis=0) for (idx, _), k in zip(wins, keep) if k])
     fw = np.array([f[idx].mean() for (idx, _), k in zip(wins, keep) if k])

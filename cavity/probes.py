@@ -77,10 +77,13 @@ def _windows(basis, band_GHz=forecast.F_BAND_GHZ, iso_MHz=trk.ISO_MHZ):
     f_all = np.asarray(basis["freq_GHz"], float)
     inb = (f_all >= band_GHz[0]) & (f_all <= band_GHz[1])
     f = f_all[inb]
-    w = trk.energy_weights(np.asarray(basis["E"])[inb])
+    w = trk.basis_weights(basis, inb)
     kinds = trk.azimuthal_kind(np.asarray(basis["pts_mm"], float), w)
-    wins = trk.windows(f, kinds)
-    track = trk.window_isolation_MHz(f, wins) >= iso_MHz
+    wins = trk.make_windows(f, kinds, basis.get("track_model"))
+    if basis.get("track_model") == "linewidth":             # decided per probe pair (best_pair)
+        track = np.ones(len(wins), bool)
+    else:
+        track = trk.window_isolation_MHz(f, wins) >= iso_MHz
     return inb, f, w, wins, track
 
 
@@ -123,11 +126,21 @@ def best_pair(basis, ymid, axes, zones, n_rel=forecast.N_REL, sigma=forecast.SIG
         return float(np.sum(sv ** 2 / (sv ** 2 + sigma ** 2)))
 
     best = (None, -1.0, None)
+    lw_mode = basis.get("track_model") == "linewidth"
+    if lw_mode:
+        beta = trk.LW["c_probe"] * 1e6 * cw                         # (W, N) coupling per probe
+        any_vis = np.zeros(len(wins), bool)
     for a, b in itertools.combinations(valid, 2):
-        m = track & observable(cw[:, a], cw[:, b], track, dr_db)
+        if lw_mode:
+            vis, m, _, _, _ = trk.lw_trackable(f, wins, beta[:, a], beta[:, b])
+            any_vis |= vis
+        else:
+            m = track & observable(cw[:, a], cw[:, b], track, dr_db)
         d = dof(m)
         if d > best[1] + 1e-9:
             best = ((a, b), d, m)
+    if lw_mode:                     # "track" = windows that SOME probe pair makes visible
+        track = any_vis
     return best[0], best[1], best[2], cw, track, dof(track)
 
 
@@ -142,6 +155,8 @@ def score_with_probes(basis, ymid, zones="axial_rel", n_rel=forecast.N_REL, dr_d
         return sc
     sc = forecast.localization_score(basis, ymid, zones=zones, n_rel=n_rel, window_mask=mask)
     a, b = pair
+    if basis.get("track_model") == "linewidth":
+        return _lw_report(sc, basis, labels, a, b, cw, mask, track)
     # which trackable windows NO pair could see well: best pairwise coupling over all candidates
     valid = np.all(np.isfinite(cw), axis=0)
     cwv = np.where(valid[None, :], cw, 0.0)
@@ -161,6 +176,32 @@ def score_with_probes(basis, ymid, zones="axial_rel", n_rel=forecast.N_REL, dr_d
         windows_no_probe_pair_reaches_GHz=[round(float(np.mean(fq)), 4) for fq, u in
                                            zip(_window_freqs(basis), unreach) if u],
     )
+    return sc
+
+
+def _lw_report(sc, basis, labels, a, b, cw, mask, any_vis):
+    """D4 diagnostics: why each window is (not) tracked by the chosen pair."""
+    inb, f, w, wins, _ = _windows(basis)
+    beta = trk.LW["c_probe"] * 1e6 * cw
+    vis, trk_ok, s21_db, lw, iso = trk.lw_trackable(f, wins, beta[:, a], beta[:, b])
+    rows = []
+    for k, (idxs, kind) in enumerate(wins):
+        status = "tracked" if trk_ok[k] else ("dark" if not vis[k] else "crowded")
+        rows.append(dict(f_GHz=round(float(np.mean([f[j] for j in idxs])), 4), kind=kind, status=status,
+                         beta_a=round(float(beta[k, a]), 3), beta_b=round(float(beta[k, b]), 3),
+                         s21_peak_dB=round(float(s21_db[k]), 1), linewidth_MHz=round(float(lw[k]), 1),
+                         isolation_linewidths=round(float(iso[k]), 2) if np.isfinite(iso[k]) else None,
+                         visible_to_some_pair=bool(any_vis[k])))
+    sc["n_observable_windows"] = int(mask.sum())
+    sc["_mask"] = mask
+    sc["probes"] = dict(pair=[labels[a], labels[b]], depth_mm=DEPTH_MM, track_model="linewidth",
+                        rule=("visible: peak S21 >= %g dB with beta = %g x 1e6 x (E.n)^2; tracked: visible and >= %g "
+                              "linewidths (Q0 %g / (1 + beta_a + beta_b)) from every other visible window"
+                              % (trk.LW["s21_min_db"], trk.LW["c_probe"], trk.LW["iso_lw"], trk.LW["q0"])),
+                        n_windows=len(wins), n_tracked=int(trk_ok.sum()), n_dark=int((~vis).sum()),
+                        n_crowded=int((vis & ~trk_ok).sum()),
+                        n_windows_dark_to_every_pair=int((~any_vis).sum()),
+                        windows=rows)
     return sc
 
 

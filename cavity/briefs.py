@@ -66,6 +66,21 @@ BRIEFS["D2"] = dict(
 )
 
 
+# D4 (2026-11-16): D2 with a bench-calibrated trackability model (cavity/trackability.py, LW).
+# A sim-vs-measurement comparison on a printed cavity found that about half of the modes the
+# 15 MHz rule calls trackable never gave a usable line: some are dark to the probes, and printed
+# metal in oil has loaded Q ~250-450, so lines are 8-20 MHz wide and crowd each other.  D4 counts
+# a window only if the probe pair sees it (peak transmission >= -20 dB) AND it sits >= 2 of its
+# own linewidths from every other visible window.  Same geometry, solver and blob objective as
+# D2, so every D2 solve is reused (rescored, not re-solved).
+BRIEFS["D4"] = dict(BRIEFS["D2"], name="D4", track_model="linewidth", reuse_basis_from="D2",
+                    description=BRIEFS["D2"]["description"] + (
+                        " Trackability follows measured printed-cavity behaviour: a mode counts only if the "
+                        "chosen probe pair actually sees it (peak transmission >= -20 dB, from the field "
+                        "along each probe at its tip) and its line, about 10-20 MHz wide (loaded Q ~300), "
+                        "is at least 2 linewidths from every other visible line."))
+
+
 def brief_volume(spec, brief_name):
     """The fluid volume a spec is evaluated at.  Raises ValueError if it conflicts with the brief."""
     b = BRIEFS[brief_name]
