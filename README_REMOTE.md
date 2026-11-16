@@ -15,12 +15,13 @@ searched with the same optimizer, the same seeds and 20 solver calls per run:
 
 **Order of the runs:**
 1. A smoke test: one design of each new family must solve, or that family is skipped.
-2. Bayesian optimization, seeds 0â€“2.
-3. Random search, seeds 0â€“2.
-4. Bayesian optimization, seeds 3â€“4.
+2. Bayesian optimization, seeds 0-2.
+3. Random search, seeds 0-2.
+4. Bayesian optimization, seeds 3-4.
 
-That makes 21 runs of 20 solves each, minus any already done. One solve takes 1â€“9 minutes, so the
-whole set takes about 15â€“25 h with one solve at a time, and proportionally less with several.
+That makes 24 runs of 20 solves each, minus any already done (finished loft runs are included).
+One solve takes 1-9 minutes, so the whole set takes about 20-30 h with one solve at a time, and
+proportionally less with several.
 
 ## 1. Set up (once)
 
