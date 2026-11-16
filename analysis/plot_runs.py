@@ -7,6 +7,7 @@ Writes results/best_so_far.png, results/best_profiles.png and results/results.md
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -22,8 +23,8 @@ OUT = REPO / "results"
 def load_baselines():
     out = {}
     for p in sorted(RUNS.glob("D0_*_frustum_s*/summary.json")):
-        if "_agent_" in p.parent.name:
-            continue                                  # agent rounds and their controls
+        if not re.fullmatch(r"D0_(bo|random)_frustum_s\d+", p.parent.name):
+            continue                                  # agent rounds, controls, structural arms
         s = json.loads(p.read_text())
         out.setdefault(s["mode"], []).append(s)
     return out
