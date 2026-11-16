@@ -87,7 +87,7 @@ def main():
         bests = [r["best_dof"] for r in runs]
         nres = [r["best"]["n_resolvable"] for r in runs]
         fails = sum(1 for r in runs for h in r["history"] if not h["ok"])
-        md.append("| %s (" + runs[0].get("template", {}).get("family", "?") + ") | %d | %.2f (%.2f-%.2f) | %s | %d |" % (mode, len(runs), np.median(bests),
+        md.append(("| %s (" + runs[0].get("template", {}).get("family", "?") + ") | %d | %.2f (%.2f-%.2f) | %s | %d |") % (mode, len(runs), np.median(bests),
                   min(bests), max(bests), np.median(nres), fails))
     labelled = set()
     for rd in rounds:
