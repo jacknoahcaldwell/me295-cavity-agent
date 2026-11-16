@@ -87,14 +87,11 @@ def arm(seed, which):
         return
     t = time.time()
     with open(LOG, "a", encoding="utf-8") as fh:
-        fh.write("
-==== %s  START %s  %.1f GB free
-" % (rid, time.strftime("%m-%d %H:%M:%S"), free_gb())); fh.flush()
+        fh.write("\n==== %s  START %s  %.1f GB free\n" % (rid, time.strftime("%m-%d %H:%M:%S"), free_gb())); fh.flush()
         rc = subprocess.run([PY, "-u", "-m", "baselines.structural_arms", "--arm", which, "--baseline",
                              "D0_bo_frustum_s%d" % seed, "--extra", "12"], cwd=REPO, stdout=fh,
                             stderr=subprocess.STDOUT).returncode
-        fh.write("==== %s  END rc=%d  %.1f min
-" % (rid, rc, (time.time() - t) / 60)); fh.flush()
+        fh.write("==== %s  END rc=%d  %.1f min\n" % (rid, rc, (time.time() - t) / 60)); fh.flush()
 
 
 RUNS.mkdir(exist_ok=True)
