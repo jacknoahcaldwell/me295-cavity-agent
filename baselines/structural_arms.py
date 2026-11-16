@@ -1,4 +1,4 @@
-r"""structural_arms.py -- no-agent arms that CAN change structure (the agent's real competitors).
+﻿r"""structural_arms.py -- no-agent arms that CAN change structure (the agent's real competitors).
 
 Same protocol as an agent round: start from a baseline run (B frustum evaluations), then
 spend E more solver calls.
@@ -26,7 +26,7 @@ from pathlib import Path
 import numpy as np
 
 from baselines.gp_bo import GP, expected_improvement
-from baselines.run_baseline import REPO, make_sampler, optimize
+from baselines.run_baseline import REPO, evaluate_isolated, make_sampler, optimize
 from cavity import template as tpl
 from cavity.evaluate import evaluate
 from cavity.forecast import objective
@@ -97,7 +97,7 @@ def run_multi(base, extra, seed, run_id, out_dir, menu=None):
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate(spec, brief, log_path=log, run_tag=run_id)
+        res = evaluate_isolated(spec, brief, log, run_id)
         charged += 1
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0

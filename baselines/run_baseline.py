@@ -59,6 +59,28 @@ def make_sampler(template, bounds, brief):
     return sample_feasible
 
 
+_CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate import evaluate; "
+          "a=json.loads(sys.argv[1]); r=evaluate(a['spec'], a['brief'], log_path=Path(a['log']), run_tag=a['tag']); "
+          "print('@@RESULT@@'+json.dumps(r, default=str))")
+
+
+def evaluate_isolated(spec, brief, log, run_id):
+    """evaluate() in a child process: a native mesher crash (e.g. Netgen heap corruption, 0xC0000374,
+    which killed D1's multi-family arm on s1 twice) kills only the child and is scored as a failed
+    evaluation instead of killing the whole run.  Cached designs return in about a second."""
+    import subprocess, sys
+    arg = json.dumps(dict(spec=spec, brief=brief, log=str(log), tag=run_id))
+    p = subprocess.run([sys.executable, "-c", _CHILD, arg], cwd=REPO, capture_output=True, text=True)
+    for line in reversed(p.stdout.splitlines()):
+        if line.startswith("@@RESULT@@"):
+            return json.loads(line[len("@@RESULT@@"):])
+    reason = "solver process crashed (exit %d)" % p.returncode
+    with open(log, "a", encoding="utf-8") as fh:
+        fh.write(json.dumps(dict(ok=False, reason=reason, spec=spec, brief=brief, run_tag=run_id)) + "\n")
+    print("   " + reason, flush=True)
+    return dict(ok=False, reason=reason)
+
+
 def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=None,
              out_dir=None, warm=None, verbose=True):
     """Spend `budget` solver calls on one family.  warm: optional list of (x_unit, objective)
@@ -89,7 +111,7 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate(spec, brief, log_path=log, run_tag=run_id)
+        res = evaluate_isolated(spec, brief, log, run_id)
         charged += 1
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0          # history "dof" = the brief's objective
