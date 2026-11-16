@@ -69,8 +69,14 @@ features), described by a family + numbers (see the skill for the exact spec for
   line rises at >= 45° (with a 10 % margin), so consecutive sections may differ by at most
   ~0.9 x the height step; the axis must stay inside each section (offset <= half the smaller
   semi-axis). Off-axis posts cannot be combined with a loft.
+- `harmonic` (fully non-symmetric, smooth): a cylinder whose wall radius is
+  r0 x (1 + taper P1 + bulge P2 + sum over m = 1..3 of (a0 + a1 P1) cos(m phi) + (b0 + b1 P1) sin(m phi)),
+  P1 = 2t - 1 and P2 = (3 P1^2 - 1)/2 over the normalised barrel height t. m = 1 shifts/tilts the
+  section, m = 2 makes it oval, m = 3 three-lobed; a1, b1 make the pattern change along the
+  height. Unlike a loft, sections can be concave. Same 45 deg rule (checked on 7 rings) and the
+  wall must stay >= 6 mm from the axis. Off-axis posts cannot be combined with it.
 - 3D feature `offaxis_post` (up to 3): a solid metal pin parallel to the axis at radius
-  `r_center` and azimuth `angle_deg`, standing on the floor or hanging from the ceiling.
+  `r_center` (or `r_frac` in 0..1 across the gap between the port and the wall) and azimuth `angle_deg`, standing on the floor or hanging from the ceiling.
   An off-axis feature breaks the rotational symmetry (designs without one are bodies of
   revolution; their m>=1 modes come in degenerate doublet pairs).
 

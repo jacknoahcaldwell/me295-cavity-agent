@@ -64,17 +64,32 @@ _CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate impor
           "print('@@RESULT@@'+json.dumps(r, default=str))")
 
 
-def evaluate_isolated(spec, brief, log, run_id):
+EVAL_TIMEOUT_S = 20 * 60     # normal solves take 1-9 min; a looping mesher is killed and scored as failed
+
+
+def evaluate_isolated(spec, brief, log, run_id, fn=None):
     """evaluate() in a child process: a native mesher crash (e.g. Netgen heap corruption, 0xC0000374,
-    which killed D1's multi-family arm on s1 twice) kills only the child and is scored as a failed
-    evaluation instead of killing the whole run.  Cached designs return in about a second."""
+    which killed D1's multi-family arm on s1 twice) or a mesher stuck in a loop (D2 bo s1, 11-16)
+    kills only the child and is scored as a failed evaluation instead of killing or hanging the run.
+    Cached designs return in about a second.  fn: the caller's `evaluate`; if a test replaced it with
+    a stand-in, the stand-in is called directly."""
+    from cavity import evaluate as _ev
+    if fn is not None and fn is not _ev.evaluate:
+        return fn(spec, brief, log_path=log, run_tag=run_id)
     import subprocess, sys
     arg = json.dumps(dict(spec=spec, brief=brief, log=str(log), tag=run_id))
-    p = subprocess.run([sys.executable, "-c", _CHILD, arg], cwd=REPO, capture_output=True, text=True)
-    for line in reversed(p.stdout.splitlines()):
+    p = subprocess.Popen([sys.executable, "-c", _CHILD, arg], cwd=REPO, stdout=subprocess.PIPE,
+                         stderr=subprocess.PIPE, text=True)
+    try:
+        out, _ = p.communicate(timeout=EVAL_TIMEOUT_S)
+        reason = "solver process crashed (exit %d)" % p.returncode
+    except subprocess.TimeoutExpired:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)  # venv shim + interpreter
+        p.communicate()
+        out, reason = "", "solver timed out after %d min (killed)" % (EVAL_TIMEOUT_S // 60)
+    for line in reversed(out.splitlines()):
         if line.startswith("@@RESULT@@"):
             return json.loads(line[len("@@RESULT@@"):])
-    reason = "solver process crashed (exit %d)" % p.returncode
     with open(log, "a", encoding="utf-8") as fh:
         fh.write(json.dumps(dict(ok=False, reason=reason, spec=spec, brief=brief, run_tag=run_id)) + "\n")
     print("   " + reason, flush=True)
@@ -111,7 +126,7 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate_isolated(spec, brief, log, run_id)
+        res = evaluate_isolated(spec, brief, log, run_id, fn=evaluate)
         charged += 1
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0          # history "dof" = the brief's objective
@@ -137,12 +152,13 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", choices=["bo", "random"], required=True)
-    ap.add_argument("--family", choices=["frustum", "loft3"], default="frustum")
+    ap.add_argument("--family", choices=["frustum", "loft3", "harmonic", "posts3"], default="frustum")
     ap.add_argument("--brief", default="D0", choices=sorted(BRIEFS))
     ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--seeds", default="0")
     a = ap.parse_args()
-    template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM, "loft3": tpl.loft_template(3)}[a.family], a.brief)
+    template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM, "loft3": tpl.loft_template(3), "harmonic": tpl.harmonic_template(),
+                                    "posts3": tpl.posts3_template()}[a.family], a.brief)
     for s in [int(v) for v in a.seeds.split(",")]:
         optimize(template, bounds, a.brief, a.budget, s, mode=a.arm,
                  run_id="%s_%s_%s_s%d" % (a.brief, a.arm, a.family, s))

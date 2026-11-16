@@ -1,4 +1,4 @@
-r"""template.py -- parameterised design families as spec templates.
+﻿r"""template.py -- parameterised design families as spec templates.
 
 A template is a design spec in which free numbers are written as "$name" strings, plus
 bounds {name: [lo, hi]}.  The optimizer searches the unit cube over the free names.
@@ -83,6 +83,28 @@ def loft_template(n):
         secs.append(["$%s%d" % (k, i) for k in ("a", "b", "dx", "dz", "rot")])
         bounds.update({"%s%d" % (k, i): list(v) for k, v in _SEC.items()})
     return {"family": "loft", "params": {"sections": secs}}, bounds
+
+
+def harmonic_template():
+    """Harmonic-perturbed cylinder: r0, taper, bulge + 3 azimuthal orders x 4 = 15 free numbers."""
+    p = {"r0": "$r0", "taper": "$taper", "bulge": "$bulge"}
+    bounds = {"r0": [15.0, 28.0], "taper": [-0.3, 0.3], "bulge": [-0.3, 0.3]}
+    for m, lim in (("m1", 0.3), ("m2", 0.2), ("m3", 0.15)):
+        p[m] = ["$%s%s" % (m, k) for k in ("a0", "b0", "a1", "b1")]
+        bounds.update({"%s%s" % (m, k): [-lim, lim] for k in ("a0", "b0", "a1", "b1")})
+    return {"family": "harmonic", "params": p}, bounds
+
+
+def posts3_template():
+    """Frustum (symmetric body) + 3 off-axis posts at free azimuths: two standing, one hanging.
+    2 + 3 x 4 = 14 free numbers (fixed-volume briefs)."""
+    feats, bounds = [], {"r_bot": [18.0, 40.0], "r_top": [18.0, 40.0]}      # sized for ~150 mL
+    for i, end in enumerate(("bottom", "bottom", "top")):
+        feats.append({"type": "offaxis_post", "end": end, "r_frac": "$rf%d" % i, "angle_deg": "$th%d" % i,
+                      "post_r": "$pr%d" % i, "post_len": "$pl%d" % i})
+        bounds.update({"rf%d" % i: [0.0, 1.0], "th%d" % i: [0.0, 360.0], "pr%d" % i: [1.5, 6.0],
+                       "pl%d" % i: [5.0, 60.0]})
+    return {"family": "frustum", "params": {"r_bot": "$r_bot", "r_top": "$r_top"}, "features3d": feats}, bounds
 
 
 # Baseline families (the fixed-family optimizer arms)

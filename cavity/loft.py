@@ -77,8 +77,14 @@ def _seg_volume(p0, p1, h):
 class Loft:
     def __init__(self, sections, volume_mm3):
         self.sections = [list(map(float, s)) for s in sections]
-        self.raw = [_ellipse(*s) for s in self.sections]            # the splines' data points
+        raw = [_ellipse(*s) for s in self.sections]                  # the splines' data points
         polys = [_chord_resample(_ellipse(*s, n=720)) for s in self.sections]   # the true ellipse
+        self._assemble(raw, polys, volume_mm3)
+
+    def _assemble(self, raw, polys, volume_mm3):
+        """Barrel rings (equally spaced; length solved for the volume) + 45 deg caps + port stubs.
+        raw: each ring's spline data points; polys: the model of that spline (chord-resampled)."""
+        self.raw = raw
         port_raw = _port()
         port = _chord_resample(_port(720))
         # cap heights: every ruling from the port to the end section >= 45 deg (with margin)

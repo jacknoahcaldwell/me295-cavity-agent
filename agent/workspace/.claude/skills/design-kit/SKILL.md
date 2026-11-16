@@ -32,6 +32,18 @@ Each section is `[a, b, dx, dz, rot_deg]`: semi-axes (mm, >= 6), centre offset f
 (mm, at most half the smaller semi-axis), rotation (deg). A template may free any of the 5
 numbers of any section, e.g. `[["$a0", "$b0", 0, 0, 0], ...]`.
 
+Harmonic-perturbed cylinder (fully non-symmetric, smooth; 15 numbers):
+
+```json
+{"family": "harmonic", "params": {"r0": 24, "taper": 0.05, "bulge": -0.1,
+ "m1": [0.1, 0, 0, 0.05], "m2": [0.08, -0.05, 0.03, 0], "m3": [0, 0.04, 0, 0]}}
+```
+
+Wall radius r0 x (1 + taper P1 + bulge P2 + sum_m (a0 + a1 P1) cos(m phi) + (b0 + b1 P1) sin(m phi)),
+each `mK` = `[a0, b0, a1, b1]`, P1 = 2t - 1, P2 = (3 P1^2 - 1)/2 over the barrel height t in 0..1.
+Coefficients are fractions of r0 (|m1| <~ 0.3, |m2| <~ 0.2, |m3| <~ 0.15 keep it printable);
+taper, bulge and any `mK` may be omitted (= 0).
+
 Off-axis pins (non-axisymmetric designs), up to 3, in `features3d`:
 
 ```json
@@ -41,7 +53,8 @@ Off-axis pins (non-axisymmetric designs), up to 3, in `features3d`:
 ```
 
 `end` "bottom" (standing) or "top" (hanging, gets a 45 deg coned tip automatically);
-`r_center` = distance of the pin axis from the cavity axis; `post_len` measured from the end of
+`r_center` = distance of the pin axis from the cavity axis (or `r_frac` in 0..1: placed across the
+free gap between the port and the narrowest wall, so it never hits either); `post_len` measured from the end of
 the barrel wall into the cavity. Print rules: post_r >= 1.5 mm, >= 1 mm metal clearance to the
 wall and to the axial port, shorter than the barrel, pins must not overlap. The fluid volume
 stays at the target volume (the base is re-sized to make up for the pin metal).

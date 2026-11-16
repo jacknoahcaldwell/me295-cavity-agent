@@ -11,7 +11,7 @@ Tier-2 spec = a tier-1 spec plus "features3d":
                      "angle_deg": 0.0, "post_r": 4.0, "post_len": 35.0}]}
 
 offaxis_post: a solid metal cylinder parallel to the print axis, centred at radius
-  r_center and azimuth angle_deg, standing on the floor ("bottom") or hanging from the
+  r_center (mm; or r_frac in 0..1 across the free gap from the port to the narrowest wall) and azimuth angle_deg, standing on the floor ("bottom") or hanging from the
   ceiling ("top").  post_len is measured from the end of the barrel (where the cone meets
   the wall) into the cavity.  A hanging post gets a 45 deg coned tip (a hanging flat disc
   is an unprintable ceiling); a standing post has an up-facing flat top (printable).
@@ -43,9 +43,16 @@ def _barrel_extent(profile):
 
 def _post_geometry(ft, profile):
     y_bot, y_top, r_wall_min = _barrel_extent(profile)
-    rc, r, L = float(ft["r_center"]), float(ft["post_r"]), float(ft["post_len"])
+    r, L = float(ft["post_r"]), float(ft["post_len"])
     th = np.radians(float(ft.get("angle_deg", 0.0)))
     issues = []
+    if "r_frac" in ft:          # position across the free gap: 0 = just clear of the port, 1 = of the wall
+        lo, hi = geometry.R_PORT + CLEAR_MM + r, r_wall_min - CLEAR_MM - r
+        rc = lo + float(np.clip(ft["r_frac"], 0.0, 1.0)) * max(hi - lo, 0.0)
+        if hi < lo:
+            issues.append("offaxis_post too thick for the barrel: no room between the port and the wall")
+    else:
+        rc = float(ft["r_center"])
     if r < MIN_POST_R:
         issues.append("offaxis_post post_r %.2f mm < %.1f mm minimum printable pin" % (r, MIN_POST_R))
     if rc + r > r_wall_min - CLEAR_MM:
@@ -97,6 +104,9 @@ def audit(spec, volume_mL):
     if spec.get("family") == "loft":
         from . import loft
         return loft.audit(spec, volume_mL)
+    if spec.get("family") == "harmonic":
+        from . import harmonic
+        return harmonic.audit(spec, volume_mL)
     feats = spec.get("features3d", []) or []
     if not isinstance(feats, list) or len(feats) > 3:
         raise ValueError("features3d must be a list of at most 3 features")
@@ -106,9 +116,9 @@ def audit(spec, volume_mL):
     for ft in feats:
         if ft.get("type") != "offaxis_post":
             raise ValueError("unknown 3D feature %r (known: offaxis_post)" % ft.get("type"))
-        for k in ("r_center", "post_r", "post_len"):
+        for k in (("r_frac" if "r_frac" in ft else "r_center"), "post_r", "post_len"):
             if not isinstance(ft.get(k), (int, float)):
-                raise ValueError("offaxis_post needs numeric %s" % k)
+                raise ValueError("offaxis_post needs numeric %s (or r_frac in 0..1 instead of r_center)" % k)
         pg, iss = _post_geometry(ft, prof)
         posts.append(pg); issues += iss
     if posts and not issues:

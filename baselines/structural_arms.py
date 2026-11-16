@@ -54,6 +54,9 @@ MENU = {
                         {"vol": V, "r_bot": R, "r_top": R, "rc": [5.0, 40.0], "pr": [1.5, 8.0], "pl": [5.0, 120.0]}),
 }
 MENU["loft3"] = tpl.loft_template(3)        # tier 3: fully non-symmetric (D2)
+MENU["harmonic"] = tpl.harmonic_template()  # tier 3b: harmonic-perturbed cylinder (D3 comparison)
+MENU["posts3"] = tpl.posts3_template()      # symmetric body + 3 off-axis posts (D3 comparison)
+FIXED_VOLUME_ONLY = ("loft3", "harmonic", "posts3")     # no volume knob
 N_MIN = 3
 
 
@@ -62,7 +65,7 @@ def brief_menu(brief):
     no volume knob) only where the volume is fixed."""
     from cavity.briefs import BRIEFS
     fixed = "volume_range_mL" not in BRIEFS[brief]
-    return {k: tpl.for_brief(t, b, brief) for k, (t, b) in MENU.items() if fixed or k != "loft3"}
+    return {k: tpl.for_brief(t, b, brief) for k, (t, b) in MENU.items() if fixed or k not in FIXED_VOLUME_ONLY}
 
 
 def run_multi(base, extra, seed, run_id, out_dir, menu=None):
@@ -97,7 +100,7 @@ def run_multi(base, extra, seed, run_id, out_dir, menu=None):
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate_isolated(spec, brief, log, run_id)
+        res = evaluate_isolated(spec, brief, log, run_id, fn=evaluate)
         charged += 1
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0

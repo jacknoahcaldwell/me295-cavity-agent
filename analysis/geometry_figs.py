@@ -296,6 +296,10 @@ def load_eval(cache, eid):
 
 def describe(spec):
     s = spec["family"]
+    if s == "harmonic":
+        p = spec["params"]
+        return "harmonic r0 %.0f taper %+.2f bulge %+.2f; " % (p["r0"], p.get("taper", 0), p.get("bulge", 0)) + \
+            " ".join("%s[%s]" % (m, ",".join("%+.2f" % v for v in p[m])) for m in ("m1", "m2", "m3") if m in p)
     if s == "loft":
         return "loft, %d sections: " % len(spec["params"]["sections"]) + "; ".join(
             "%.0fx%.0f off(%.0f,%.0f) %.0fdeg" % tuple(sec) for sec in spec["params"]["sections"])
@@ -306,8 +310,9 @@ def describe(spec):
     for f in spec.get("features") or []:
         s += " + %s coax post r%.1f L%.0f" % (f["end"], f["post_r"], f["post_len"])
     for f in spec.get("features3d") or []:
-        s += " + %s pin r%.1f at %.0fmm L%.0f" % ("standing" if f["end"] == "bottom" else "hanging",
-                                                 f["post_r"], f["r_center"], f["post_len"])
+        where = ("%.0fmm" % f["r_center"]) if "r_center" in f else ("%.0f%% of gap" % (100 * f["r_frac"]))
+        s += " + %s pin r%.1f at %s/%.0fdeg L%.0f" % ("standing" if f["end"] == "bottom" else "hanging",
+                                                      f["post_r"], where, f.get("angle_deg", 0.0), f["post_len"])
     return s
 
 
