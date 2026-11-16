@@ -1,6 +1,8 @@
-# Pinned to the environment the solver was validated in (2026-11-13, Python 3.14.10).
+# exact versions used on the WorkSpace (Python 3.14.10)
+ngsolve==6.2.2604
+netgen-mesher==6.2.2604
 numpy==2.5.4
 scipy==1.18.1
 matplotlib==3.11.2
-ngsolve==6.2.2604
 pytest==9.2.0
+psutil

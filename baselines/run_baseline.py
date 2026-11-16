@@ -76,15 +76,21 @@ def evaluate_isolated(spec, brief, log, run_id, fn=None):
     from cavity import evaluate as _ev
     if fn is not None and fn is not _ev.evaluate:
         return fn(spec, brief, log_path=log, run_tag=run_id)
-    import subprocess, sys
+    import os, signal, subprocess, sys
     arg = json.dumps(dict(spec=spec, brief=brief, log=str(log), tag=run_id))
     p = subprocess.Popen([sys.executable, "-c", _CHILD, arg], cwd=REPO, stdout=subprocess.PIPE,
-                         stderr=subprocess.PIPE, text=True)
+                         stderr=subprocess.PIPE, text=True, start_new_session=(os.name != "nt"))
     try:
         out, _ = p.communicate(timeout=EVAL_TIMEOUT_S)
         reason = "solver process crashed (exit %d)" % p.returncode
     except subprocess.TimeoutExpired:
-        subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)  # venv shim + interpreter
+        if os.name == "nt":                     # venv shim + interpreter
+            subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)
+        else:
+            try:
+                os.killpg(p.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
         p.communicate()
         out, reason = "", "solver timed out after %d min (killed)" % (EVAL_TIMEOUT_S // 60)
     for line in reversed(out.splitlines()):

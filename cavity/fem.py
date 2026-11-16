@@ -15,6 +15,7 @@ Shift-invert Lanczos with the shift at the band centre keeps the curl-curl null 
 """
 from __future__ import annotations
 
+import os
 import time
 
 import numpy as np
@@ -82,6 +83,12 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
     a = BilinearForm(fes); a += curl(u) * curl(v) * dx
     m = BilinearForm(fes); m += u * v * dx
     ks = BilinearForm(fes); ks += curl(u) * curl(v) * dx - sigma * u * v * dx
+    _threads = int(os.environ.get("ME295_THREADS", "0") or 0)    # run_remote.py --jobs: share the cores
+    if _threads > 0:
+        try:
+            ngsolve.SetNumThreads(_threads)
+        except Exception:
+            pass
     with ngsolve.TaskManager():
         a.Assemble(); m.Assemble(); ks.Assemble()
         inv = ks.mat.Inverse(fes.FreeDofs())
