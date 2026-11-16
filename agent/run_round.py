@@ -70,7 +70,10 @@ def _fwd(p):
 def make_workspace(tag, round_dir, variant="full", prompt_ver="v1"):
     ws = WS_ROOT / tag
     if ws.exists():
-        shutil.rmtree(ws)
+        sweep_dk_processes()                      # a leftover solver can hold the folder open
+        shutil.rmtree(ws, ignore_errors=True)
+        if ws.exists():
+            ws = WS_ROOT / ("%s_%d" % (tag, int(time.time())))
     shutil.copytree(REPO / "agent" / "workspace", ws)
     extra = (LESSONS_V2 if prompt_ver == "v2" else "") + (SCALAR_NOTE if variant == "scalar" else "")
     if extra:
@@ -135,6 +138,9 @@ def build_prompt(brief, base, best, extra, variant="full"):
         "Timing: one solver call takes about 1-2 minutes, so `./dk optimize --budget N` takes about",
         "N x 1.5 minutes. Run it in the foreground with a Bash timeout of up to 10800000 ms (3 h);",
         "do not run it in the background, and do not finish your turn while it is still running.",
+        "Designs with off-axis posts are full 3D solves: about 2-9 minutes each on this machine,",
+        "slowest for thin or long pins at large volume. A design whose mesh would not fit in memory",
+        "fails fast with a 'mesh too large' reason (it still costs its solver call).",
         "",
         "## Deliverable",
         "Diagnose, decide (parameter / structural / escalate), act with the tools, then return",
@@ -162,18 +168,55 @@ def run_agent(ws, prompt, max_usd, log_path):
     env["BASH_DEFAULT_TIMEOUT_MS"] = str(3 * 3600 * 1000)
     env["BASH_MAX_TIMEOUT_MS"] = str(3 * 3600 * 1000)
     t0 = time.time()
+
+    def read_result():
+        res = None
+        for line in Path(log_path).read_text(encoding="utf-8", errors="replace").splitlines():
+            try:
+                ev = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if ev.get("type") == "result":
+                res = ev
+        return res
+
+    # Popen + poll instead of run(): in the 11-14 v2a/s2 round the agent returned its result
+    # while a backgrounded ./dk optimize was still solving, claude -p kept waiting on it for
+    # 3 h, and a plain timeout killed only claude, leaving the solver to eat all the RAM.
+    # Now: once the result is out (plus a short grace), or at the time limit, the whole
+    # process tree is killed, then any leftover dk solver is swept.
     with open(log_path, "w", encoding="utf-8") as fh:
-        p = subprocess.run(cmd, input=prompt, text=True, encoding="utf-8", cwd=ws, env=env,
-                           stdout=fh, stderr=subprocess.STDOUT, timeout=3 * 3600)
-    result = None
-    for line in Path(log_path).read_text(encoding="utf-8").splitlines():
-        try:
-            ev = json.loads(line)
-        except json.JSONDecodeError:
-            continue
-        if ev.get("type") == "result":
-            result = ev
-    return p.returncode, result, round(time.time() - t0, 1)
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, text=True, encoding="utf-8", cwd=ws, env=env,
+                             stdout=fh, stderr=subprocess.STDOUT)
+        p.stdin.write(prompt); p.stdin.close()
+        result_seen = None
+        while p.poll() is None:
+            time.sleep(10)
+            if result_seen is None and read_result() is not None:
+                result_seen = time.time()
+            if (result_seen and time.time() - result_seen > 60) or time.time() - t0 > AGENT_TIMEOUT_S:
+                kill_tree(p.pid)
+                break
+        rc = p.wait()
+    sweep_dk_processes()
+    return rc, read_result(), round(time.time() - t0, 1)
+
+
+AGENT_TIMEOUT_S = 3 * 3600
+
+
+def kill_tree(pid):
+    subprocess.run(["taskkill", "/T", "/F", "/PID", str(pid)], capture_output=True)
+
+
+def sweep_dk_processes():
+    """Kill orphaned ./dk solvers (rounds run one at a time, so any dk.py process is ours)."""
+    ps = ("Get-CimInstance Win32_Process -Filter \"name='python.exe'\" | "
+          "Where-Object { $_.CommandLine -like '*agent/dk.py*' } | "
+          "ForEach-Object { taskkill /T /F /PID $_.ProcessId | Out-Null; $_.ProcessId }")
+    out = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True)
+    if out.stdout.strip():
+        print("swept leftover dk processes:", out.stdout.split())
 
 
 def main():

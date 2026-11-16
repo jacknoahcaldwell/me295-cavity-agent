@@ -51,7 +51,7 @@ def _csr(mat):
 
 
 def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
-                fmax_oil=FMAX_OIL, extra_pts_mm=None, verbose=False):
+                fmax_oil=FMAX_OIL, extra_pts_mm=None, verbose=False, max_dofs=None):
     """Eigenmodes of the void `solid` (OCC, metres) in [fmin_oil, fmax_oil] GHz (oil frame).
 
     pts_mm: (N, 3) sample points inside the void (mm); fields are sampled there and each
@@ -68,6 +68,12 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
     mesh = Mesh(geo.GenerateMesh(maxh=maxh_mm * 1e-3))
     mesh.Curve(3)
     fes = HCurl(mesh, order=order, dirichlet=".*")
+    if max_dofs and fes.ndof > max_dofs:
+        # the direct factorisation would not fit in RAM on this machine (a 2026-11-14 round hung
+        # for hours on such a design); fail fast with a reason instead
+        raise ValueError("mesh too large for this machine: %d unknowns > %d (thin or long pins "
+                         "and large volumes refine the mesh; use a thicker/shorter pin or less volume)"
+                         % (fes.ndof, max_dofs))
     u, v = fes.TnT()
     lam_lo = (2 * np.pi * fmin_oil * np.sqrt(EPS_OIL) * 1e9 / C0) ** 2
     lam_hi = (2 * np.pi * fmax_oil * np.sqrt(EPS_OIL) * 1e9 / C0) ** 2

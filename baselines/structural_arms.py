@@ -111,15 +111,18 @@ def main():
     out_dir = REPO / "runs" / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
+    # one independent seed per baseline (seed 0 keeps a.seed, so its results are unchanged).
+    # Before 2026-11-15 every baseline used a.seed, so the s1/s2 arms repeated s0's proposals.
+    seed = a.seed + int(base["seed"])
     if a.arm == "multi":
-        history = run_multi(base, a.extra, a.seed, run_id, out_dir)
+        history = run_multi(base, a.extra, seed, run_id, out_dir)
         family = "multi"
     else:
         rng = np.random.default_rng(a.seed + int(base["seed"]))
         others = [f for f in MENU if f != "frustum"]
         family = others[int(rng.integers(len(others)))]
         t, b = MENU[family]
-        s = optimize(t, b, base["brief"], a.extra, a.seed, mode="bo", run_id=run_id, out_dir=out_dir)
+        s = optimize(t, b, base["brief"], a.extra, seed, mode="bo", run_id=run_id, out_dir=out_dir)
         history = [dict(h, family=family) for h in s["history"]]
     ys = [h["dof"] or 0.0 for h in history]
     ib = int(np.argmax(ys))

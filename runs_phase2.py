@@ -19,7 +19,7 @@ PY = sys.executable
 RUNS = REPO / "runs"
 LOG = RUNS / "phase2.log"
 PHASE1_LOG = RUNS / "tonight.log"
-DEADLINE = datetime(2026, 11, 15, 5, 0)          # ~12 h after the 17:05 start
+DEADLINE = datetime(2026, 11, 16, 6, 0)          # restart 11-15 ~17:45 (after the reboot), ~12 h
 ROUND_MIN = 50                                    # do not start a round with less time left
 MIN_FREE_GB = 3.5
 
@@ -79,6 +79,24 @@ def agent_round(seed, tag, variant, prompt):
                        stderr=fh)
 
 
+def arm(seed, which):
+    rid = "D0_bo_frustum_s%d_%s" % (seed, which)
+    if (RUNS / rid / "arm_summary.json").exists():
+        log("==== %s  SKIP (done)" % rid); return
+    if minutes_left() < ROUND_MIN:
+        return
+    t = time.time()
+    with open(LOG, "a", encoding="utf-8") as fh:
+        fh.write("
+==== %s  START %s  %.1f GB free
+" % (rid, time.strftime("%m-%d %H:%M:%S"), free_gb())); fh.flush()
+        rc = subprocess.run([PY, "-u", "-m", "baselines.structural_arms", "--arm", which, "--baseline",
+                             "D0_bo_frustum_s%d" % seed, "--extra", "12"], cwd=REPO, stdout=fh,
+                            stderr=subprocess.STDOUT).returncode
+        fh.write("==== %s  END rc=%d  %.1f min
+" % (rid, rc, (time.time() - t) / 60)); fh.flush()
+
+
 RUNS.mkdir(exist_ok=True)
 log("\n######## runs_phase2.py launched %s; waiting for runs_tonight.py" % time.strftime("%Y-%m-%d %H:%M:%S"))
 PHASE1_PID = int(sys.argv[1]) if len(sys.argv) > 1 else None
@@ -108,12 +126,18 @@ log("######## phase 2 starting %s, %.0f min to deadline" % (time.strftime("%H:%M
 queue = [(2, "r3", "full", "v1"), (1, "r2b", "full", "v1")]
 queue += [(s, "v2a", "full", "v2") for s in (0, 1, 2)]
 queue += [(s, "v2sa", "scalar", "v2") for s in (0, 1, 2)]
+queue += [(s, "ARM") for s in (1, 2)]          # comparison arms, re-run with per-baseline seeds
 queue += [(s, t, "full", p) for s in (3, 4) for t, p in (("v2a", "v2"), ("v1a", "v1"))]
 for rep in "bcdefgh":
     queue += [(s, "v2" + rep, "full", "v2") for s in range(5)]
     queue += [(s, "v2s" + rep, "scalar", "v2") for s in range(5)]
-for seed, tag, variant, prompt in queue:
+for item in queue:
     if minutes_left() < ROUND_MIN:
         break
-    agent_round(seed, tag, variant, prompt)
+    if item[1] == "ARM":
+        arm(item[0], "multi"); arm(item[0], "switch")
+        with open(LOG, "a", encoding="utf-8") as fh:
+            subprocess.run([PY, "-u", "-m", "analysis.plot_runs"], cwd=REPO, stdout=subprocess.DEVNULL, stderr=fh)
+        continue
+    agent_round(*item)
 log("######## runs_phase2.py FINISHED %s" % time.strftime("%Y-%m-%d %H:%M:%S"))

@@ -24,6 +24,7 @@ from .briefs import BRIEFS
 
 CODE_VERSION = "eval-v2"   # v2: brief volume is a range; spec carries volume_mL
 SOLVER = dict(maxh_mm=5.0, order=2, pitch=2.0, clearance=0.5)
+MAX_DOFS_3D = 260000      # off-axis designs above this exhaust 7.7 GB RAM (largest solved so far: 216k, 513 s)
 REPO = Path(__file__).resolve().parents[1]
 CACHE_DIR = REPO / "cache" / "evals"
 
@@ -91,7 +92,8 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         if posts:
             pts, dV = solid3d.sample_points(prof, posts, pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(solid3d.solid_from(prof, posts), pts, dV,
-                                    maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"])
+                                    maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
+                                    max_dofs=MAX_DOFS_3D)
         else:
             basis = fem.solve_profile(prof, **SOLVER)
     except Exception as e:                                  # solver failure is a result, not a crash
