@@ -60,16 +60,32 @@ _CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate impor
           "print('@@RESULT@@'+json.dumps(r, default=str))")
 
 
-def evaluate_isolated(spec, brief, log, run_id):
-    """evaluate() in a child process: a native mesher crash (e.g. Netgen heap corruption, 0xC0000374)
-    kills only the child and is scored as a failed evaluation instead of killing the whole arm."""
+EVAL_TIMEOUT_S = 20 * 60     # normal solves take 1-9 min; a looping mesher is killed and scored as failed
+
+
+def evaluate_isolated(spec, brief, log, run_id, fn=None):
+    """evaluate() in a child process: a native mesher crash (e.g. Netgen heap corruption, 0xC0000374,
+    which killed D1's multi-family arm on s1 twice) or a mesher stuck in a loop (D2 bo s1, 11-16)
+    kills only the child and is scored as a failed evaluation instead of killing or hanging the run.
+    Cached designs return in about a second.  fn: the caller's `evaluate`; if a test replaced it with
+    a stand-in, the stand-in is called directly."""
+    from cavity import evaluate as _ev
+    if fn is not None and fn is not _ev.evaluate:
+        return fn(spec, brief, log_path=log, run_tag=run_id)
     import subprocess, sys
     arg = json.dumps(dict(spec=spec, brief=brief, log=str(log), tag=run_id))
-    p = subprocess.run([sys.executable, "-c", _CHILD, arg], cwd=REPO, capture_output=True, text=True)
-    for line in reversed(p.stdout.splitlines()):
+    p = subprocess.Popen([sys.executable, "-c", _CHILD, arg], cwd=REPO, stdout=subprocess.PIPE,
+                         stderr=subprocess.PIPE, text=True)
+    try:
+        out, _ = p.communicate(timeout=EVAL_TIMEOUT_S)
+        reason = "solver process crashed (exit %d)" % p.returncode
+    except subprocess.TimeoutExpired:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)  # venv shim + interpreter
+        p.communicate()
+        out, reason = "", "solver timed out after %d min (killed)" % (EVAL_TIMEOUT_S // 60)
+    for line in reversed(out.splitlines()):
         if line.startswith("@@RESULT@@"):
             return json.loads(line[len("@@RESULT@@"):])
-    reason = "solver process crashed (exit %d)" % p.returncode
     with open(log, "a", encoding="utf-8") as fh:
         fh.write(json.dumps(dict(ok=False, reason=reason, spec=spec, brief=brief, run_tag=run_id)) + "\n")
     print("   " + reason, flush=True)
@@ -108,7 +124,7 @@ def run_multi(base, extra, seed, run_id, out_dir, menu=None):
         if key in seen:
             continue
         seen.add(key)
-        res = evaluate_isolated(spec, brief, log, run_id)
+        res = evaluate_isolated(spec, brief, log, run_id, fn=evaluate)
         charged += 1
         sc = res.get("score") or {}
         obj = float(sc.get("dof", 0.0)) if res.get("ok") else 0.0
