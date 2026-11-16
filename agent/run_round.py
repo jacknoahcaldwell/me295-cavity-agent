@@ -110,7 +110,8 @@ def build_prompt(brief, base, best, extra, variant="full"):
     b = BRIEFS[brief]
     shown = ("spec", "build", "freq_GHz", "score", "diagnostics")
     if variant == "scalar":
-        best = dict(best, score={k: (best.get("score") or {}).get(k) for k in ("dof", "n_resolvable")})
+        best = dict(best, score={k: (best.get("score") or {}).get(k) for k in ("objective", "dof", "n_resolvable")
+                                 if k in (best.get("score") or {})})
         shown = ("spec", "build", "score")
     return "\n".join([
         "# Task: one diagnostician round on brief %s" % brief,
@@ -239,7 +240,8 @@ def main():
     rid = "%s_agent_%s" % (a.baseline, a.tag)
     rdir = REPO / "runs" / rid
     rdir.mkdir(parents=True, exist_ok=True)
-    (rdir / "ledger.json").write_text(json.dumps(dict(brief=brief, budget=a.extra, used=0, evals=[]), indent=1))
+    (rdir / "ledger.json").write_text(json.dumps(dict(brief=brief, budget=a.extra, used=0, evals=[],
+                                                      base_template=base["template"]), indent=1))
     prompt = build_prompt(brief, base, best, a.extra, a.variant)
     (rdir / "prompt.md").write_text(prompt, encoding="utf-8")
     if a.prompt_only:
@@ -249,7 +251,7 @@ def main():
     (rdir / "workspace_CLAUDE.md").write_text((ws / "CLAUDE.md").read_text(encoding="utf-8"), encoding="utf-8")
     rc, result, wall = run_agent(ws, prompt, a.max_usd, rdir / "transcript.jsonl")
     decision = (result or {}).get("structured_output")
-    check = validate_decision(decision) if decision else dict(verdict="FAIL", errors=["no structured output"])
+    check = validate_decision(decision, base["template"]) if decision else dict(verdict="FAIL", errors=["no structured output"])
     led = json.loads((rdir / "ledger.json").read_text())
     ok = [e for e in led["evals"] if e.get("ok")]
     agent_best = max(ok, key=lambda e: e["dof"] or 0) if ok else None

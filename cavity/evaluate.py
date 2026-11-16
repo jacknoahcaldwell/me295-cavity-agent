@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import fem, forecast, probes, solid3d
+from . import fem, forecast, localize, probes, solid3d
 from .briefs import BRIEFS, brief_volume
 
 CODE_VERSION = "eval-v3"   # v3: fixed-volume briefs, axial_rel zones, probe placement (D1)
@@ -70,8 +70,9 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         res.update(ok=False, reason="build: %s" % e, seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
-    res.update(build=info, profile=[[round(float(r), 4), round(float(y), 4)] for r, y in prof],
-               printable=not issues, print_issues=issues, tier=2 if posts else 1)
+    is_loft = hasattr(prof, "sections")
+    res.update(build=info, printable=not issues, print_issues=issues, tier=3 if is_loft else (2 if posts else 1),
+               profile=None if is_loft else [[round(float(r), 4), round(float(y), 4)] for r, y in prof])
     if brief.get("max_length_mm") and info["length_mm"] > brief["max_length_mm"]:
         issues = issues + ["length %.1f mm exceeds brief limit %.1f mm"
                            % (info["length_mm"], brief["max_length_mm"])]
@@ -87,7 +88,11 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         ppts, paxes, plabels = probes.candidates(prof)
         kw["extra_pts_mm"] = ppts
     try:
-        if posts:
+        if hasattr(prof, "solid"):                                   # loft (tier 3)
+            pts, dV = prof.sample_grid(pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
+            basis = fem.solve_solid(prof.solid(), pts, dV, maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
+                                    max_dofs=MAX_DOFS_3D, **kw)
+        elif posts:
             pts, dV = solid3d.sample_points(prof, posts, pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(solid3d.solid_from(prof, posts), pts, dV,
                                     maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
@@ -99,14 +104,23 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
                    seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
-    ymid = 0.5 * (prof[:, 1].min() + prof[:, 1].max())
+    ymid = prof.ymid if hasattr(prof, "ymid") else 0.5 * (prof[:, 1].min() + prof[:, 1].max())
     if use_probes:
         basis.update(probe_axes=paxes, probe_labels=plabels)
         sc = probes.score_with_probes(basis, ymid, zones=brief["zones"], n_rel=brief.get("n_rel", forecast.N_REL))
     else:
         sc = forecast.localization_score(basis, ymid, zones=brief["zones"],
                                          n_rel=brief.get("n_rel", forecast.N_REL))
+    mask = sc.pop("_mask", None)
+    if brief.get("objective") == "blob3d":
+        b = localize.blob_score(basis, vol * 1e3, pitch=SOLVER["pitch"], window_mask=mask,
+                                ell_frac=brief.get("blob_ell_frac", localize.ELL_FRAC))
+        bdiag = b.pop("diagnostics", {})
+        sc["blob"] = b
+        sc["objective"] = round(100.0 * b["localizable_3d"], 3)     # percent of the fluid
     diag = sc.pop("diagnostics", {})
+    if brief.get("objective") == "blob3d":
+        diag["blob"] = bdiag
     if "probes" in sc:
         diag["probes"] = sc.pop("probes")
     f = np.sort(np.asarray(basis["freq_GHz"], float))
@@ -138,7 +152,8 @@ def _log(log_path, run_tag, res, seconds):
                cached=res.get("cached", False), solver_called=res.get("solver_called", False),
                ok=res.get("ok"), reason=res.get("reason"), spec=res["spec"],
                n_resolvable=(res.get("score") or {}).get("n_resolvable"),
-               dof=(res.get("score") or {}).get("dof"), seconds=seconds)
+               dof=(res.get("score") or {}).get("dof"), objective=(res.get("score") or {}).get("objective"),
+               seconds=seconds)
     Path(log_path).parent.mkdir(parents=True, exist_ok=True)
     with open(log_path, "a", encoding="utf-8") as fh:
         fh.write(json.dumps(rec) + "\n")

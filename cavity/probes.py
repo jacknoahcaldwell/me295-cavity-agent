@@ -48,6 +48,8 @@ def outer_radius(prof, y):
 
 def candidates(prof):
     """Candidate probe tips: (pts_mm (N, 3), axes (N, 3), labels [dict])."""
+    if hasattr(prof, "probe_candidates"):                      # a loft (cavity/loft.py)
+        return prof.probe_candidates(N_HEIGHTS, AZIMUTHS_DEG, DEPTH_MM, END_MARGIN_MM)
     v = np.asarray(prof, float)
     ymin, ymax = v[:, 1].min(), v[:, 1].max()
     lo, hi = ymin + STUB_LEN, ymax - STUB_LEN               # fluid body, without the port stubs
@@ -148,6 +150,7 @@ def score_with_probes(basis, ymid, zones="axial_rel", n_rel=forecast.N_REL, dr_d
     ref = np.max(np.where(track, cw[:, a] * cw[:, b], 0.0))
     unreach = track & (reach < ref * 10 ** (-dr_db / 10))
     sc["n_observable_windows"] = int(mask.sum())
+    sc["_mask"] = mask                       # popped by evaluate (used by the D2 blob score)
     sc["dof_if_every_trackable_window_were_seen"] = round(dof_all, 4)
     sc["probes"] = dict(
         pair=[labels[a], labels[b]],

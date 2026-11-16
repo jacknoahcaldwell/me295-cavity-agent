@@ -19,6 +19,6 @@ def test_multi_family_allocates_across_menu(monkeypatch, tmp_path):
     hist = sa.run_multi(base, 24, 1, "t", tmp_path)
     fams = [h["family"] for h in hist]
     assert len(hist) == 24
-    assert set(fams) >= {f for f in sa.MENU if f != "frustum"}          # every family sampled
+    assert set(fams) >= {f for f in sa.brief_menu("D0") if f != "frustum"}   # every family sampled
     late = fams[-6:]
     assert sum(f.startswith("offaxis") for f in late) >= 3               # EI concentrates on what pays

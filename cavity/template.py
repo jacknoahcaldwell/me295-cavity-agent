@@ -73,6 +73,18 @@ def for_brief(template, bounds, brief_name):
     return t, {k: v for k, v in bounds.items() if k != "vol"}
 
 
+_SEC = {"a": [10.0, 40.0], "b": [10.0, 40.0], "dx": [-8.0, 8.0], "dz": [-8.0, 8.0], "rot": [0.0, 180.0]}
+
+
+def loft_template(n):
+    """A loft with n free elliptical sections: 5 free numbers each."""
+    secs, bounds = [], {}
+    for i in range(n):
+        secs.append(["$%s%d" % (k, i) for k in ("a", "b", "dx", "dz", "rot")])
+        bounds.update({"%s%d" % (k, i): list(v) for k, v in _SEC.items()})
+    return {"family": "loft", "params": {"sections": secs}}, bounds
+
+
 # Baseline families (the fixed-family optimizer arms)
 FRUSTUM = ({"family": "frustum", "volume_mL": "$vol", "params": {"r_bot": "$r_bot", "r_top": "$r_top"}},
            {"vol": [100.0, 250.0], "r_bot": [12.0, 70.0], "r_top": [12.0, 70.0]})

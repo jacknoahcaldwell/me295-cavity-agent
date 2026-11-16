@@ -25,6 +25,7 @@ sys.path.insert(0, str(REPO))
 
 from cavity import solid3d, template as tpl                   # noqa: E402
 from cavity.evaluate import evaluate                          # noqa: E402
+from cavity.forecast import objective                         # noqa: E402
 from agent.schema import validate_decision                    # noqa: E402
 
 ROUND = Path(os.environ.get("DK_ROUND", REPO / "runs" / "_adhoc"))
@@ -71,7 +72,8 @@ def cmd_check(a):
         return _out(dict(ok=False, stage="build", reason=str(e), charged=0))
     _out(dict(ok=not issues, stage="audit", printable=not issues, print_issues=issues, build=info,
               n_offaxis_posts=len(posts),
-              profile=[[round(float(r), 3), round(float(y), 3)] for r, y in prof], charged=0))
+              profile=(None if hasattr(prof, "sections") else [[round(float(r), 3), round(float(y), 3)] for r, y in prof]),
+              charged=0))
 
 
 def _charge(led, n):
@@ -91,7 +93,8 @@ def _brief_summary(res):
     if SCALAR:
         out.pop("diagnostics", None); out.pop("freq_GHz", None)
         if isinstance(out.get("score"), dict):
-            out["score"] = {k: out["score"].get(k) for k in ("dof", "n_resolvable")}
+            out["score"] = {k: out["score"].get(k) for k in ("objective", "dof", "n_resolvable")
+                            if k in out["score"]}
     return out
 
 
@@ -103,7 +106,7 @@ def cmd_evaluate(a):
     if res.get("solver_called") or res.get("cached"):
         led["used"] += 1
     led["evals"].append(dict(eval_id=res.get("eval_id"), spec=spec, ok=res.get("ok"),
-                             dof=(res.get("score") or {}).get("dof"),
+                             dof=objective(res.get("score")) if res.get("ok") else None,
                              n_resolvable=(res.get("score") or {}).get("n_resolvable"), via="evaluate"))
     _save(led)
     out = _brief_summary(res)
@@ -157,7 +160,7 @@ def cmd_status(a):
 
 
 def cmd_validate(a):
-    _out(validate_decision(_parse(a.decision, "--decision")))
+    _out(validate_decision(_parse(a.decision, "--decision"), _ledger().get("base_template")))
 
 
 def main():

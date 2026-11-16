@@ -11,7 +11,7 @@ from cavity import template as tpl
 
 DEFICIENCIES = ["degenerate_or_clustered_modes", "untrackable_windows", "top_bottom_symmetry",
                 "unsensed_axial_zones", "too_few_modes_in_band", "too_many_modes_in_band",
-                "no_azimuthal_information", "probe_blind_windows", "other"]
+                "no_azimuthal_information", "probe_blind_windows", "symmetry_twins", "imprecise_regions", "other"]
 
 DECISION_SCHEMA = {
     "type": "object",
@@ -34,8 +34,25 @@ DECISION_SCHEMA = {
 }
 
 
-def validate_decision(d):
-    """Deterministic checks.  Returns {"verdict": "PASS"|"FAIL", "errors": [...]}."""
+def structure(t):
+    """What counts as the STRUCTURE of a template: family, number of loft sections or wall
+    knots, and which features it carries."""
+    p = t.get("params") or {}
+    if isinstance(p.get("sections"), list):
+        n = len(p["sections"])
+    elif isinstance(p.get("knots"), list):
+        n = len(p["knots"])
+    else:
+        n = None
+    feats = tuple(sorted((f.get("type"), f.get("end"))
+                         for f in (t.get("features") or []) + (t.get("features3d") or [])))
+    return (t.get("family"), n, feats)
+
+
+def validate_decision(d, base_template=None):
+    """Deterministic checks.  Returns {"verdict": "PASS"|"FAIL", "errors": [...]}.
+    base_template: the baseline's template (default: the plain frustum of briefs D0/D1)."""
+    base = structure(base_template) if base_template else ("frustum", None, ())
     errs = []
     if not isinstance(d, dict):
         return dict(verdict="FAIL", errors=["decision must be a JSON object"])
@@ -56,12 +73,12 @@ def validate_decision(d):
             errs.append("%s decision needs a template object and a bounds object" % dec)
         else:
             errs += ["template: " + p for p in tpl.check(t, b)]
-            if dec == "structural" and t.get("family") == "frustum" and not t.get("features") \
-                    and not t.get("features3d"):
-                errs.append("a structural decision must change the family or add a feature "
-                            "(plain frustum is the baseline family)")
-            if dec == "parameter" and (t.get("family") != "frustum" or t.get("features") or t.get("features3d")):
-                errs.append("a parameter decision keeps the baseline family (frustum, no features)")
+            if dec == "structural" and structure(t) == base:
+                errs.append("a structural decision must change the structure (family, number of sections/knots, "
+                            "or features); the baseline structure is %s" % (base,))
+            if dec == "parameter" and structure(t) != base:
+                errs.append("a parameter decision keeps the baseline structure %s (only numbers and bounds change)"
+                            % (base,))
     if dec == "escalate":
         if not (isinstance(d.get("binding_constraint"), str) and d["binding_constraint"].strip()):
             errs.append("escalate needs binding_constraint")

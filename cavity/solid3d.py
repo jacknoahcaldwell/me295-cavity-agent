@@ -94,6 +94,9 @@ def _occ_post(pg):
 def audit(spec, volume_mL):
     """Cheap (no OCC, no solver): spec -> (profile, posts, info, issues).  Raises ValueError
     if the base cannot be built; post problems are returned as issues."""
+    if spec.get("family") == "loft":
+        from . import loft
+        return loft.audit(spec, volume_mL)
     feats = spec.get("features3d", []) or []
     if not isinstance(feats, list) or len(feats) > 3:
         raise ValueError("features3d must be a list of at most 3 features")

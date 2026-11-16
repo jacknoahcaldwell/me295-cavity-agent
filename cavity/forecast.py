@@ -45,6 +45,14 @@ N_REL = 24                       # slabs for zones="axial_rel"
 ZONES_3D = dict(axial_mm=12.0, n_sectors=6, n_rings=2)
 
 
+def objective(score):
+    """The number every optimizer maximises: score["objective"] if the brief defines one (D2:
+    percent of the cavity where a heptane blob is localizable), else the localization dof."""
+    score = score or {}
+    v = score.get("objective", score.get("dof"))
+    return 0.0 if v is None else float(v)
+
+
 def zone_index(pts_mm, ymid, zones="axial", slab_mm=SLAB_MM, zones_3d=None, n_rel=N_REL):
     """Integer zone id per point (or -1).  Axial slab edges sit at ymid + slab*(k + 1/2),
     symmetric about the midplane, so the slab layout mirrors exactly.  axial_rel: n_rel

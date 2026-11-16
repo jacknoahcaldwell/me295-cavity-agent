@@ -22,6 +22,7 @@ from pathlib import Path
 import numpy as np
 
 from cavity import solid3d, template as tpl
+from cavity.forecast import objective
 from cavity.briefs import BRIEFS, brief_volume
 from cavity.evaluate import evaluate
 from baselines.gp_bo import propose
@@ -91,10 +92,10 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
         res = evaluate(spec, brief, log_path=log, run_tag=run_id)
         charged += 1
         sc = res.get("score") or {}
-        obj = float(sc.get("dof", 0.0)) if res.get("ok") else 0.0
+        obj = objective(sc) if res.get("ok") else 0.0          # history "dof" = the brief's objective
         X.append(x); y.append(obj)
         history.append(dict(i=charged, spec=spec, ok=res.get("ok"), reason=res.get("reason"),
-                            dof=sc.get("dof"), n_resolvable=sc.get("n_resolvable"),
+                            dof=objective(sc) if res.get("ok") else None, n_resolvable=sc.get("n_resolvable"),
                             n_trackable=sc.get("n_trackable_windows"), eval_id=res.get("eval_id"),
                             seconds=res.get("seconds"), cached=res.get("cached"), **meta))
         if verbose:
@@ -114,12 +115,12 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", choices=["bo", "random"], required=True)
-    ap.add_argument("--family", choices=["frustum"], default="frustum")
+    ap.add_argument("--family", choices=["frustum", "loft3"], default="frustum")
     ap.add_argument("--brief", default="D0", choices=sorted(BRIEFS))
     ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--seeds", default="0")
     a = ap.parse_args()
-    template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM}[a.family], a.brief)
+    template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM, "loft3": tpl.loft_template(3)}[a.family], a.brief)
     for s in [int(v) for v in a.seeds.split(",")]:
         optimize(template, bounds, a.brief, a.budget, s, mode=a.arm,
                  run_id="%s_%s_%s_s%d" % (a.brief, a.arm, a.family, s))

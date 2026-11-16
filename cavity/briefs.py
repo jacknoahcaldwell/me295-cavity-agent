@@ -40,6 +40,32 @@ BRIEFS = {
 }
 
 
+# D2 (2026-11-15): zone-free 3D localization.  Objective = percent of the fluid where a small
+# heptane blob (radius = 10 % of the cavity's cube-root size) can be located to within its own
+# radius in every direction with no confusable twin elsewhere (cavity/localize.py).  Every
+# symmetry of the cavity creates twins, so the score rewards breaking symmetry: a body of
+# revolution scores 0 (428 cached designs, results/blob_rescore.md).
+BRIEFS["D2"] = dict(
+    name="D2",
+    description=("Printed (EOS M290) fluid cavity, scored at a fixed reference fluid volume of 150 mL "
+                 "(shape only), usable modes 2-6 GHz with the cavity full of mineral oil, measured in "
+                 "transmission between two probes whose placement is optimized for each geometry. Goal: "
+                 "locate a small heptane blob ANYWHERE in the cavity in 3D. Objective = percent of the "
+                 "fluid volume where a blob of radius 7% of the cavity size can be located to within its "
+                 "own radius in every direction, with no other position giving the same frequency-shift "
+                 "signature within 3x the line noise."),
+    volume_mL=150.0,
+    zones="axial_rel",
+    n_rel=24,
+    probes=2,
+    objective="blob3d",
+    blob_ell_frac=0.07,        # 10 % left no headroom (a hand-made loft already scored 77 %); 7 % -> 23 %
+    max_length_mm=None,
+    forbidden_features=[],
+    solver_budget=20,
+)
+
+
 def brief_volume(spec, brief_name):
     """The fluid volume a spec is evaluated at.  Raises ValueError if it conflicts with the brief."""
     b = BRIEFS[brief_name]

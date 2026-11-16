@@ -22,6 +22,16 @@ leave it out. Radii in mm. `knots`: 2–8 wall radii at equally spaced heights, 
 `coax_post`: `end` is "bottom" or "top", `post_r` between 3 mm and the first wall radius,
 `post_len` measured from the end's cone apex. At most one coax_post.
 
+Lofted cavity (fully non-symmetric), 2-6 sections from bottom to top:
+
+```json
+{"family": "loft", "params": {"sections": [[22, 16, 3, -2, 0], [18, 24, -4, 3, 30], [25, 15, 2, 4, 70]]}}
+```
+
+Each section is `[a, b, dx, dz, rot_deg]`: semi-axes (mm, >= 6), centre offset from the axis
+(mm, at most half the smaller semi-axis), rotation (deg). A template may free any of the 5
+numbers of any section, e.g. `[["$a0", "$b0", 0, 0, 0], ...]`.
+
 Off-axis pins (non-axisymmetric designs), up to 3, in `features3d`:
 
 ```json

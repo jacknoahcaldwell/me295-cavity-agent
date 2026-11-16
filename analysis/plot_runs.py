@@ -25,8 +25,8 @@ BRIEF = "D0"
 
 def load_baselines():
     out = {}
-    for p in sorted(RUNS.glob(BRIEF + "_*_frustum_s*/summary.json")):
-        if not re.fullmatch(BRIEF + r"_(bo|random)_frustum_s\d+", p.parent.name):
+    for p in sorted(RUNS.glob(BRIEF + "_*_s*/summary.json")):
+        if not re.fullmatch(BRIEF + r"_(bo|random)_[a-z0-9]+_s\d+", p.parent.name):
             continue                                  # agent rounds, controls, structural arms
         s = json.loads(p.read_text())
         out.setdefault(s["mode"], []).append(s)
@@ -83,11 +83,11 @@ def main():
         for c in curves:
             ax.plot(x, c, color=colors.get(mode, "k"), alpha=0.25, lw=1)
         ax.plot(x, np.median(curves, axis=0), color=colors.get(mode, "k"), lw=2.2,
-                label="%s, frustum (median of %d)" % ("Bayesian opt." if mode == "bo" else "random search", len(runs)))
+                label="%s, %s (median of %d)" % ("Bayesian opt." if mode == "bo" else "random search", runs[0].get("template", {}).get("family", "?"), len(runs)))
         bests = [r["best_dof"] for r in runs]
         nres = [r["best"]["n_resolvable"] for r in runs]
         fails = sum(1 for r in runs for h in r["history"] if not h["ok"])
-        md.append("| %s (frustum) | %d | %.2f (%.2f-%.2f) | %s | %d |" % (mode, len(runs), np.median(bests),
+        md.append("| %s (" + runs[0].get("template", {}).get("family", "?") + ") | %d | %.2f (%.2f-%.2f) | %s | %d |" % (mode, len(runs), np.median(bests),
                   min(bests), max(bests), np.median(nres), fails))
     labelled = set()
     for rd in rounds:
@@ -129,7 +129,7 @@ def main():
         md += variant_table(rounds)
     # paired comparison per baseline seed (agent column: the first v1/full round on that baseline): every follow-on arm spends the same extra calls
     arms = {}
-    for p in sorted(RUNS.glob(BRIEF + "_bo_frustum_s*_*/arm_summary.json")):
+    for p in sorted(RUNS.glob(BRIEF + "_bo_*_s*_*/arm_summary.json")):
         s = json.loads(p.read_text())
         arms.setdefault(s["baseline"], {})[s["arm"]] = s
     for rd in rounds:

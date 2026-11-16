@@ -37,6 +37,16 @@ localization components above 0.3 MHz line noise, using only modes that are:
   for every design automatically, at no extra solver cost.
 A uniform shift of all modes is removed (indistinguishable from temperature).
 
+Some briefs score with `score.objective` instead (then optimize THAT; `dof` is still
+reported). Brief D2's objective is the percent of the fluid where a small heptane blob can be
+located in 3D: precise enough in every direction (Cramér–Rao bound from how the blob's
+frequency-shift signature changes as it moves) AND unambiguous (no other position, farther
+than two blob radii away, gives the same signature within 3x the noise). Every symmetry of the
+cavity creates such "twins" (mirror images, rings around an axis), so a body of revolution
+scores 0. `diagnostics.blob` shows where the cavity is blind (by height fifth and 60° sector),
+and what the twins look like (`twin_share_by_symmetry`: top/bottom mirror, same-height ring,
+left/right mirror, other).
+
 The brief says how localization is zoned: absolute 6 mm slabs, or a fixed number of
 equal-height slabs RELATIVE to the cavity (then the score is about shape, not size).
 
@@ -53,6 +63,12 @@ features), described by a family + numbers (see the skill for the exact spec for
 - `frustum`: straight taper, wall radius r_bot at the bottom to r_top at the top;
 - `wall`: piecewise-linear wall through 2–8 radii ("knots") at equally spaced heights;
 - feature `coax_post`: a tube post on the axis, from the bottom or hanging from the top;
+- `loft` (fully non-symmetric): 2–6 elliptical cross-sections at equally spaced heights, each
+  `[a, b, dx, dz, rot_deg]` = semi-axes, centre offset from the print axis, rotation about it,
+  joined by straight (ruled) walls. It can break every symmetry at once. Print rule: every wall
+  line rises at >= 45° (with a 10 % margin), so consecutive sections may differ by at most
+  ~0.9 x the height step; the axis must stay inside each section (offset <= half the smaller
+  semi-axis). Off-axis posts cannot be combined with a loft.
 - 3D feature `offaxis_post` (up to 3): a solid metal pin parallel to the axis at radius
   `r_center` and azimuth `angle_deg`, standing on the floor or hanging from the ceiling.
   An off-axis feature breaks the rotational symmetry (designs without one are bodies of

@@ -29,6 +29,7 @@ from baselines.gp_bo import GP, expected_improvement
 from baselines.run_baseline import REPO, make_sampler, optimize
 from cavity import template as tpl
 from cavity.evaluate import evaluate
+from cavity.forecast import objective
 
 V = [100.0, 250.0]
 R = [12.0, 70.0]
@@ -52,11 +53,20 @@ MENU = {
                                          "angle_deg": 0.0, "post_r": "$pr", "post_len": "$pl"}]},
                         {"vol": V, "r_bot": R, "r_top": R, "rc": [5.0, 40.0], "pr": [1.5, 8.0], "pl": [5.0, 120.0]}),
 }
+MENU["loft3"] = tpl.loft_template(3)        # tier 3: fully non-symmetric (D2)
 N_MIN = 3
 
 
+def brief_menu(brief):
+    """The menu adapted to the brief: no volume knob for fixed-volume briefs, and lofts (which have
+    no volume knob) only where the volume is fixed."""
+    from cavity.briefs import BRIEFS
+    fixed = "volume_range_mL" not in BRIEFS[brief]
+    return {k: tpl.for_brief(t, b, brief) for k, (t, b) in MENU.items() if fixed or k != "loft3"}
+
+
 def run_multi(base, extra, seed, run_id, out_dir, menu=None):
-    MENU_ = menu or MENU
+    MENU_ = menu or brief_menu(base["brief"])
     rng = np.random.default_rng(seed)
     brief = base["brief"]
     data = {f: ([], []) for f in MENU_}                         # family -> (X unit, y)
@@ -90,11 +100,11 @@ def run_multi(base, extra, seed, run_id, out_dir, menu=None):
         res = evaluate(spec, brief, log_path=log, run_tag=run_id)
         charged += 1
         sc = res.get("score") or {}
-        obj = float(sc.get("dof", 0.0)) if res.get("ok") else 0.0
+        obj = objective(sc) if res.get("ok") else 0.0
         data[fam][0].append(np.asarray(x, float)); data[fam][1].append(obj)
         best_all = max(best_all, obj)
         history.append(dict(i=charged, family=fam, spec=spec, ok=res.get("ok"), reason=res.get("reason"),
-                            dof=sc.get("dof"), n_resolvable=sc.get("n_resolvable"),
+                            dof=objective(sc) if res.get("ok") else None, n_resolvable=sc.get("n_resolvable"),
                             eval_id=res.get("eval_id"), seconds=res.get("seconds"), **meta))
         print("[%s] %2d/%d %-18s dof=%.3f best=%.3f" % (run_id, charged, extra, fam, obj, best_all), flush=True)
     return history
@@ -111,7 +121,7 @@ def main():
     run_id = "%s_%s" % (a.baseline, a.arm)
     out_dir = REPO / "runs" / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
-    menu = {k: tpl.for_brief(t, b, base["brief"]) for k, (t, b) in MENU.items()}
+    menu = brief_menu(base["brief"])
     t0 = time.time()
     # one independent seed per baseline (seed 0 keeps a.seed, so its results are unchanged).
     # Before 2026-11-15 every baseline used a.seed, so the s1/s2 arms repeated s0's proposals.
