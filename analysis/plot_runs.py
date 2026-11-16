@@ -160,3 +160,6 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         BRIEF = sys.argv[1]
     main()
+    # geometry pictures of every run's best design (build only, no solver); never fatal
+    import subprocess
+    subprocess.run([sys.executable, "-m", "analysis.geometry_figs", BRIEF], cwd=REPO)
