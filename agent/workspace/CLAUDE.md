@@ -30,12 +30,20 @@ modes whose energy sits in different places carry independent information.
 `score.dof` (the objective, higher is better) and `score.n_resolvable` count the independent
 localization components above 0.3 MHz line noise, using only modes that are:
 - in the 2–6 GHz instrument band (oil-filled), and
-- trackable: at least 15 MHz from any other mode (an m>=1 doublet counts as one line).
+- trackable: at least 15 MHz from any other mode (an m>=1 doublet counts as one line), and
+- (briefs with probes) observable: the probe pair couples to it within the receiver's
+  dynamic range. Coupling = the squared field along the probe at its tip; the best of ~100
+  candidate probe pairs (wall holes at 16 heights x 6 angles, plus both end ports) is chosen
+  for every design automatically, at no extra solver cost.
 A uniform shift of all modes is removed (indistinguishable from temperature).
+
+The brief says how localization is zoned: absolute 6 mm slabs, or a fixed number of
+equal-height slabs RELATIVE to the cavity (then the score is about shape, not size).
 
 `diagnostics` explain the score: the tracker windows and their isolation, how many windows
 are degenerate doublets, the top/bottom asymmetry of each window, the azimuthal content,
-and the axial zones the modes barely sense.
+the axial zones the modes barely sense, and (with probes) the chosen probe pair, the
+windows it cannot see, and the windows no probe pair reaches.
 
 ## Geometry
 
@@ -51,7 +59,9 @@ features), described by a family + numbers (see the skill for the exact spec for
   revolution; their m>=1 modes come in degenerate doublet pairs).
 
 Every design gets 45° floor and ceiling cones and 3 mm axial ports at both ends; the barrel
-length is solved automatically to hit the requested `volume_mL` (100–250 mL for this brief).
+length is solved automatically to hit the fluid volume. The brief either gives a volume RANGE
+(then `volume_mL` is a design choice you put in the spec) or a FIXED reference volume (then leave
+`volume_mL` out of specs and templates: the tools use the brief's volume).
 
 ## Manufacturing (EOS M290 metal print, print axis vertical) — checked by `./dk check`
 

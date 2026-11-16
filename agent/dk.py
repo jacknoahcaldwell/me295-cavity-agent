@@ -55,9 +55,8 @@ def _out(obj):
 
 
 def _brief_volume(led, spec):
-    from cavity.briefs import BRIEFS
-    b = BRIEFS[led["brief"]]
-    return spec.get("volume_mL", b.get("volume_mL"))
+    from cavity.briefs import brief_volume
+    return brief_volume(spec, led["brief"])           # raises ValueError on a conflict
 
 
 def cmd_check(a):
@@ -70,10 +69,6 @@ def cmd_check(a):
         prof, posts, info, issues = solid3d.audit(spec, float(vol))
     except (ValueError, KeyError, TypeError) as e:
         return _out(dict(ok=False, stage="build", reason=str(e), charged=0))
-    from cavity.briefs import BRIEFS
-    lo, hi = BRIEFS[led["brief"]].get("volume_range_mL", (vol, vol))
-    if not lo <= vol <= hi:
-        issues = issues + ["volume_mL %g outside the brief range %g..%g" % (vol, lo, hi)]
     _out(dict(ok=not issues, stage="audit", printable=not issues, print_issues=issues, build=info,
               n_offaxis_posts=len(posts),
               profile=[[round(float(r), 3), round(float(y), 3)] for r, y in prof], charged=0))
@@ -123,6 +118,11 @@ def cmd_optimize(a):
     probs = tpl.check(template, bounds)
     if probs:
         return _out(dict(ok=False, error="; ".join(probs), charged=0))
+    try:                                             # a volume knob the brief does not allow
+        from cavity.briefs import brief_volume
+        brief_volume(tpl.instantiate(template, bounds, [0.5] * len(tpl.free_names(template))), led["brief"])
+    except ValueError as e:
+        return _out(dict(ok=False, error=str(e), charged=0))
     n = int(a.budget)
     if n < 1:
         return _out(dict(ok=False, error="budget must be >= 1", charged=0))

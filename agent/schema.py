@@ -11,7 +11,7 @@ from cavity import template as tpl
 
 DEFICIENCIES = ["degenerate_or_clustered_modes", "untrackable_windows", "top_bottom_symmetry",
                 "unsensed_axial_zones", "too_few_modes_in_band", "too_many_modes_in_band",
-                "no_azimuthal_information", "other"]
+                "no_azimuthal_information", "probe_blind_windows", "other"]
 
 DECISION_SCHEMA = {
     "type": "object",

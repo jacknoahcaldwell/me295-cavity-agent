@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 from cavity import solid3d, template as tpl
-from cavity.briefs import BRIEFS
+from cavity.briefs import BRIEFS, brief_volume
 from cavity.evaluate import evaluate
 from baselines.gp_bo import propose
 
@@ -32,13 +32,9 @@ REPO = Path(__file__).resolve().parents[1]
 def feasible(spec, brief):
     """Cheap check, no solver: builds at the requested volume and passes the print audit."""
     b = BRIEFS[brief]
-    vol = spec.get("volume_mL", b.get("volume_mL"))
-    if "volume_range_mL" in b:
-        lo, hi = b["volume_range_mL"]
-        if not isinstance(vol, (int, float)) or not lo <= vol <= hi:
-            return False
     try:
-        prof, posts, info, issues = solid3d.audit(spec, float(vol))
+        vol = brief_volume(spec, brief)
+        prof, posts, info, issues = solid3d.audit(spec, vol)
     except (ValueError, KeyError, TypeError):
         return False
     if b.get("max_length_mm") and info["length_mm"] > b["max_length_mm"]:
@@ -123,7 +119,7 @@ def main():
     ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--seeds", default="0")
     a = ap.parse_args()
-    template, bounds = {"frustum": tpl.FRUSTUM}[a.family]
+    template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM}[a.family], a.brief)
     for s in [int(v) for v in a.seeds.split(",")]:
         optimize(template, bounds, a.brief, a.budget, s, mode=a.arm,
                  run_id="%s_%s_%s_s%d" % (a.brief, a.arm, a.family, s))

@@ -63,6 +63,16 @@ def instantiate(template, bounds, x):
     return sub(copy.deepcopy(template))
 
 
+def for_brief(template, bounds, brief_name):
+    """Drop the volume knob for briefs with a fixed reference volume (D1): the volume is the
+    brief's, not a design variable."""
+    from .briefs import BRIEFS
+    if "volume_range_mL" in BRIEFS[brief_name] or template.get("volume_mL") != "$vol":
+        return template, bounds
+    t = {k: v for k, v in template.items() if k != "volume_mL"}
+    return t, {k: v for k, v in bounds.items() if k != "vol"}
+
+
 # Baseline families (the fixed-family optimizer arms)
 FRUSTUM = ({"family": "frustum", "volume_mL": "$vol", "params": {"r_bot": "$r_bot", "r_top": "$r_top"}},
            {"vol": [100.0, 250.0], "r_bot": [12.0, 70.0], "r_top": [12.0, 70.0]})

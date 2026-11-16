@@ -23,6 +23,11 @@ Outputs:
 Zones: "axial" = 6 mm slabs symmetric about the cavity midplane (brief D0, a body of
 revolution can only localize along its axis); "3d" = axial x angular x radial zones for
 briefs that score azimuthal localization (tier 2).
+
+"axial_rel" (brief D1) = a FIXED number of equal-height slabs spanning the fluid length, so
+resolution is relative to the cavity ("which 1/K-th of the cavity is the heptane in") and the
+score is capped at K - 1 whatever the size.  With absolute 6 mm slabs a longer cavity simply
+has more zones to resolve, and with 20 calls every D0 optimizer seed ran to the 250 mL cap.
 """
 from __future__ import annotations
 
@@ -36,15 +41,21 @@ K = -0.5 * (EPS2 - EPS1) / EPS1
 SIGMA_MHZ = 0.3
 F_BAND_GHZ = (2.0, 6.0)
 SLAB_MM = 6.0
+N_REL = 24                       # slabs for zones="axial_rel"
 ZONES_3D = dict(axial_mm=12.0, n_sectors=6, n_rings=2)
 
 
-def zone_index(pts_mm, ymid, zones="axial", slab_mm=SLAB_MM, zones_3d=None):
+def zone_index(pts_mm, ymid, zones="axial", slab_mm=SLAB_MM, zones_3d=None, n_rel=N_REL):
     """Integer zone id per point (or -1).  Axial slab edges sit at ymid + slab*(k + 1/2),
-    symmetric about the midplane, so the slab layout mirrors exactly."""
+    symmetric about the midplane, so the slab layout mirrors exactly.  axial_rel: n_rel
+    equal slabs over the sampled fluid length (also mirror-symmetric about its centre)."""
     y = pts_mm[:, 1] - ymid
     if zones == "axial":
         return np.round(y / slab_mm).astype(int), None
+    if zones == "axial_rel":
+        y0, y1 = pts_mm[:, 1].min(), pts_mm[:, 1].max()
+        u = (pts_mm[:, 1] - y0) / max(y1 - y0, 1e-9)
+        return np.minimum((u * n_rel).astype(int), n_rel - 1), None
     z3 = dict(ZONES_3D, **(zones_3d or {}))
     ka = np.round(y / z3["axial_mm"]).astype(int)
     th = np.mod(np.arctan2(pts_mm[:, 2], pts_mm[:, 0]), 2 * np.pi)
@@ -65,7 +76,8 @@ def zone_matrix(w, zid):
 
 
 def localization_score(basis, ymid, zones="axial", sigma_MHz=SIGMA_MHZ, iso_MHz=trk.ISO_MHZ,
-                       band_GHz=F_BAND_GHZ, zones_3d=None, diagnostics=True):
+                       band_GHz=F_BAND_GHZ, zones_3d=None, diagnostics=True, n_rel=N_REL,
+                       window_mask=None):
     """Noise-aware localization score of a mode basis dict (pts_mm, E, freq_GHz)."""
     pts = np.asarray(basis["pts_mm"], float)
     f_all = np.asarray(basis["freq_GHz"], float)
@@ -76,7 +88,9 @@ def localization_score(basis, ymid, zones="axial", sigma_MHz=SIGMA_MHZ, iso_MHz=
     wins = trk.windows(f, kinds)
     iso = trk.window_isolation_MHz(f, wins)
     track = iso >= iso_MHz
-    zid, z3 = zone_index(pts, ymid, zones, zones_3d=zones_3d)
+    if window_mask is not None:                 # e.g. windows a probe pair cannot see
+        track = track & np.asarray(window_mask, bool)
+    zid, z3 = zone_index(pts, ymid, zones, zones_3d=zones_3d, n_rel=n_rel)
 
     rows, fw = [], []
     for (idxs, _), ok in zip(wins, track):
@@ -138,4 +152,13 @@ def _diagnostics(pts, ymid, f, kinds, wins, iso, track, w, iso_MHz, S, P, zid, z
                                            for lab, c in zip(labels, col)}
         weak = [lab * SLAB_MM for lab, c in zip(labels, col) if c < 3 * SIGMA_MHZ]
         d["axial_zones_below_3sigma_mm"] = [float(x) for x in weak]
+    if S is not None and zones == "axial_rel":
+        col = np.linalg.norm(P @ S, axis=0)
+        labels = np.unique(zid)
+        n = int(labels.max()) + 1
+        # position of each slab as a fraction of the fluid length (0 = bottom, 1 = top)
+        d["axial_zone_sensitivity_MHz"] = {"%.2f-%.2f" % (lab / n, (lab + 1) / n): round(float(c), 3)
+                                           for lab, c in zip(labels, col)}
+        d["axial_zones_below_3sigma"] = ["%.2f-%.2f" % (lab / n, (lab + 1) / n)
+                                         for lab, c in zip(labels, col) if c < 3 * SIGMA_MHZ]
     return d

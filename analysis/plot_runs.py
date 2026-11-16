@@ -20,10 +20,13 @@ RUNS = REPO / "runs"
 OUT = REPO / "results"
 
 
+BRIEF = "D0"
+
+
 def load_baselines():
     out = {}
-    for p in sorted(RUNS.glob("D0_*_frustum_s*/summary.json")):
-        if not re.fullmatch(r"D0_(bo|random)_frustum_s\d+", p.parent.name):
+    for p in sorted(RUNS.glob(BRIEF + "_*_frustum_s*/summary.json")):
+        if not re.fullmatch(BRIEF + r"_(bo|random)_frustum_s\d+", p.parent.name):
             continue                                  # agent rounds, controls, structural arms
         s = json.loads(p.read_text())
         out.setdefault(s["mode"], []).append(s)
@@ -31,7 +34,7 @@ def load_baselines():
 
 
 def load_rounds():
-    return [json.loads(p.read_text()) for p in sorted(RUNS.glob("*_agent_*/round_summary.json"))]
+    return [json.loads(p.read_text()) for p in sorted(RUNS.glob(BRIEF + "_*_agent_*/round_summary.json"))]
 
 
 VCOL = {"v1/full": "tab:red", "v2/full": "tab:orange", "v2/scalar": "tab:green", "v1/scalar": "tab:olive"}
@@ -71,7 +74,7 @@ def main():
     rounds = load_rounds()
     colors = {"bo": "tab:blue", "random": "tab:gray"}
     fig, ax = plt.subplots(figsize=(7.5, 4.6))
-    md = ["# Results (brief D0, objective = localization dof at 0.3 MHz line noise)", "",
+    md = ["# Results (brief %s, objective = localization dof at 0.3 MHz line noise)" % BRIEF, "",
           "| arm | seeds | best dof: median (min-max) | best n_resolvable: median | failed evals (total) |",
           "|---|---|---|---|---|"]
     for mode, runs in sorted(base.items()):
@@ -103,11 +106,11 @@ def main():
                     color=VCOL.get(vk, "tab:purple"), ms=6, lw=1.5, alpha=0.8, label=lab)
     ax.set_xlabel("solver calls")
     ax.set_ylabel("best localization dof so far")
-    ax.set_title("Brief D0: equal solver budget")
+    ax.set_title("Brief %s: equal solver budget" % BRIEF)
     ax.grid(alpha=0.3)
     ax.legend(fontsize=8)
     fig.tight_layout()
-    fig.savefig(OUT / "best_so_far.png", dpi=140)
+    fig.savefig(OUT / ("best_so_far.png" if BRIEF == "D0" else BRIEF + "_best_so_far.png"), dpi=140)
     plt.close(fig)
 
     if rounds:
@@ -126,11 +129,11 @@ def main():
         md += variant_table(rounds)
     # paired comparison per baseline seed (agent column: the first v1/full round on that baseline): every follow-on arm spends the same extra calls
     arms = {}
-    for p in sorted(RUNS.glob("D0_bo_frustum_s*_*/arm_summary.json")):
+    for p in sorted(RUNS.glob(BRIEF + "_bo_frustum_s*_*/arm_summary.json")):
         s = json.loads(p.read_text())
         arms.setdefault(s["baseline"], {})[s["arm"]] = s
     for rd in rounds:
-        if variant_key(rd) == "v1/full":
+        if variant_key(rd).endswith("/full"):
             arms.setdefault(rd["baseline"], {}).setdefault("agent", rd)
     if arms:
         md += ["", "## Paired follow-on comparison (same baseline, same extra solver calls)", "",
@@ -148,9 +151,12 @@ def main():
                 cell((d.get("multi") or {}).get("best_dof")) +
                 (" (%s)" % (d["multi"]["best"].get("family")) if d.get("multi") else ""),
                 cell((sw or {}).get("best_dof")) + (" (%s)" % sw["family"] if sw else "")))
-    (OUT / "results.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (OUT / ("results.md" if BRIEF == "D0" else BRIEF + "_results.md")).write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
 
 if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1:
+        BRIEF = sys.argv[1]
     main()

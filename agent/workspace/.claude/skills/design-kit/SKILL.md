@@ -11,20 +11,21 @@ Every command prints one JSON object. Quote JSON arguments with single quotes.
 ## Design spec (JSON)
 
 ```json
-{"family": "frustum", "volume_mL": 180, "params": {"r_bot": 30, "r_top": 20}}
-{"family": "wall", "volume_mL": 180, "params": {"knots": [30, 34, 26, 18]}}
-{"family": "frustum", "volume_mL": 180, "params": {"r_bot": 30, "r_top": 20},
+{"family": "frustum", "params": {"r_bot": 30, "r_top": 20}}
+{"family": "wall", "params": {"knots": [30, 34, 26, 18]}}
+{"family": "frustum", "params": {"r_bot": 30, "r_top": 20},
  "features": [{"type": "coax_post", "end": "top", "post_r": 6, "post_len": 40}]}
 ```
 
-Radii in mm. `knots`: 2–8 wall radii at equally spaced heights, bottom to top.
+Add `"volume_mL": V` only if the brief gives a volume range; with a fixed reference volume
+leave it out. Radii in mm. `knots`: 2–8 wall radii at equally spaced heights, bottom to top.
 `coax_post`: `end` is "bottom" or "top", `post_r` between 3 mm and the first wall radius,
 `post_len` measured from the end's cone apex. At most one coax_post.
 
 Off-axis pins (non-axisymmetric designs), up to 3, in `features3d`:
 
 ```json
-{"family": "frustum", "volume_mL": 180, "params": {"r_bot": 30, "r_top": 20},
+{"family": "frustum", "params": {"r_bot": 30, "r_top": 20},
  "features3d": [{"type": "offaxis_post", "end": "bottom", "r_center": 14,
                  "angle_deg": 0, "post_r": 4, "post_len": 35}]}
 ```
@@ -33,15 +34,17 @@ Off-axis pins (non-axisymmetric designs), up to 3, in `features3d`:
 `r_center` = distance of the pin axis from the cavity axis; `post_len` measured from the end of
 the barrel wall into the cavity. Print rules: post_r >= 1.5 mm, >= 1 mm metal clearance to the
 wall and to the axial port, shorter than the barrel, pins must not overlap. The fluid volume
-stays at `volume_mL` (the base is re-sized to make up for the pin metal).
+stays at the target volume (the base is re-sized to make up for the pin metal).
 
 ## A parameterised family = a template + bounds
 
 Write each free number as a "$name" string and give bounds for every name:
 
 ```json
-template: {"family": "wall", "volume_mL": "$vol", "params": {"knots": ["$a", "$b", "$c", "$d"]}}
-bounds:   {"vol": [100, 250], "a": [12, 70], "b": [12, 70], "c": [12, 70], "d": [12, 70]}
+template: {"family": "wall", "params": {"knots": ["$a", "$b", "$c", "$d"]}}
+bounds:   {"a": [12, 70], "b": [12, 70], "c": [12, 70], "d": [12, 70]}
+
+(with a volume-range brief, add "volume_mL": "$vol" and "vol": [lo, hi])
 ```
 
 Fixed numbers stay numbers. Fewer free numbers make the optimizer's budget go further.

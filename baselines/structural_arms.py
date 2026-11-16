@@ -55,24 +55,25 @@ MENU = {
 N_MIN = 3
 
 
-def run_multi(base, extra, seed, run_id, out_dir):
+def run_multi(base, extra, seed, run_id, out_dir, menu=None):
+    MENU_ = menu or MENU
     rng = np.random.default_rng(seed)
     brief = base["brief"]
-    data = {f: ([], []) for f in MENU}                         # family -> (X unit, y)
+    data = {f: ([], []) for f in MENU_}                         # family -> (X unit, y)
     data["frustum"] = ([np.asarray(x, float) for x in base["x_unit"]],
                        [h["dof"] or 0.0 for h in base["history"]])
-    samplers = {f: make_sampler(t, b, brief) for f, (t, b) in MENU.items()}
+    samplers = {f: make_sampler(t, b, brief) for f, (t, b) in MENU_.items()}
     log = out_dir / "evals.jsonl"
     history, seen, charged = [], set(), 0
     best_all = max(data["frustum"][1])
     while charged < extra:
-        cold = [f for f in MENU if len(data[f][1]) < N_MIN]
+        cold = [f for f in MENU_ if len(data[f][1]) < N_MIN]
         if cold:
             fam = cold[int(rng.integers(len(cold)))]
             x = samplers[fam](1, rng)[0]; meta = dict(mode="random", ei=None)
         else:
             best_ei, fam, x = -1.0, None, None
-            for f in MENU:
+            for f in MENU_:
                 C = samplers[f](300, rng)
                 gp = GP().fit(np.array(data[f][0]), np.array(data[f][1]))
                 mu, sd = gp.predict(C)
@@ -81,7 +82,7 @@ def run_multi(base, extra, seed, run_id, out_dir):
                 if ei[j] > best_ei:
                     best_ei, fam, x = float(ei[j]), f, C[j]
             meta = dict(mode="ei", ei=best_ei)
-        spec = tpl.instantiate(MENU[fam][0], MENU[fam][1], x)
+        spec = tpl.instantiate(MENU_[fam][0], MENU_[fam][1], x)
         key = json.dumps(spec, sort_keys=True)
         if key in seen:
             continue
@@ -110,18 +111,19 @@ def main():
     run_id = "%s_%s" % (a.baseline, a.arm)
     out_dir = REPO / "runs" / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
+    menu = {k: tpl.for_brief(t, b, base["brief"]) for k, (t, b) in MENU.items()}
     t0 = time.time()
     # one independent seed per baseline (seed 0 keeps a.seed, so its results are unchanged).
     # Before 2026-11-15 every baseline used a.seed, so the s1/s2 arms repeated s0's proposals.
     seed = a.seed + int(base["seed"])
     if a.arm == "multi":
-        history = run_multi(base, a.extra, seed, run_id, out_dir)
+        history = run_multi(base, a.extra, seed, run_id, out_dir, menu)
         family = "multi"
     else:
         rng = np.random.default_rng(a.seed + int(base["seed"]))
-        others = [f for f in MENU if f != "frustum"]
+        others = [f for f in menu if f != "frustum"]
         family = others[int(rng.integers(len(others)))]
-        t, b = MENU[family]
+        t, b = menu[family]
         s = optimize(t, b, base["brief"], a.extra, seed, mode="bo", run_id=run_id, out_dir=out_dir)
         history = [dict(h, family=family) for h in s["history"]]
     ys = [h["dof"] or 0.0 for h in history]

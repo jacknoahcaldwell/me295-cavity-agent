@@ -37,7 +37,7 @@ from cavity.evaluate import evaluate                                # noqa: E402
 
 WS_ROOT = Path(os.environ.get("ME295_AGENT_WS", r"D:\Users\jcaldwel\me295_agent_ws"))
 MODEL = "claude-opus-5-5"
-EFFORT = "high"
+EFFORT = os.environ.get("ME295_EFFORT", "high")    # D1 campaign: "max" (cost is not the limit)
 PY = Path(sys.executable)
 
 # Prompt v2 = v1 + process lessons from rounds r1-r3 (generic: no design answers).

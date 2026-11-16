@@ -19,10 +19,10 @@ from pathlib import Path
 
 import numpy as np
 
-from . import fem, forecast, solid3d
-from .briefs import BRIEFS
+from . import fem, forecast, probes, solid3d
+from .briefs import BRIEFS, brief_volume
 
-CODE_VERSION = "eval-v2"   # v2: brief volume is a range; spec carries volume_mL
+CODE_VERSION = "eval-v3"   # v3: fixed-volume briefs, axial_rel zones, probe placement (D1)
 SOLVER = dict(maxh_mm=5.0, order=2, pitch=2.0, clearance=0.5)
 MAX_DOFS_3D = 260000      # off-axis designs above this exhaust 7.7 GB RAM (largest solved so far: 216k, 513 s)
 REPO = Path(__file__).resolve().parents[1]
@@ -64,14 +64,7 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
 
     res = dict(eval_id=key, spec=spec, brief=brief_name, cached=False, solver_called=False)
     try:
-        if "volume_range_mL" in brief:
-            vmin, vmax = brief["volume_range_mL"]
-            vol = spec.get("volume_mL")
-            if not isinstance(vol, (int, float)) or not vmin <= vol <= vmax:
-                raise ValueError("spec volume_mL must be a number in %g..%g mL for brief %s"
-                                 % (vmin, vmax, brief_name))
-        else:
-            vol = brief["volume_mL"]
+        vol = brief_volume(spec, brief_name)
         prof, posts, info, issues = solid3d.audit(spec, float(vol))
     except (ValueError, KeyError, TypeError) as e:
         res.update(ok=False, reason="build: %s" % e, seconds=round(time.time() - t0, 3))
@@ -88,22 +81,34 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
 
+    use_probes = bool(brief.get("probes"))
+    kw = {}
+    if use_probes:
+        ppts, paxes, plabels = probes.candidates(prof)
+        kw["extra_pts_mm"] = ppts
     try:
         if posts:
             pts, dV = solid3d.sample_points(prof, posts, pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(solid3d.solid_from(prof, posts), pts, dV,
                                     maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
-                                    max_dofs=MAX_DOFS_3D)
+                                    max_dofs=MAX_DOFS_3D, **kw)
         else:
-            basis = fem.solve_profile(prof, **SOLVER)
+            basis = fem.solve_profile(prof, **SOLVER, **kw)
     except Exception as e:                                  # solver failure is a result, not a crash
         res.update(ok=False, solver_called=True, reason="solver: %r" % e,
                    seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
     ymid = 0.5 * (prof[:, 1].min() + prof[:, 1].max())
-    sc = forecast.localization_score(basis, ymid, zones=brief["zones"])
+    if use_probes:
+        basis.update(probe_axes=paxes, probe_labels=plabels)
+        sc = probes.score_with_probes(basis, ymid, zones=brief["zones"], n_rel=brief.get("n_rel", forecast.N_REL))
+    else:
+        sc = forecast.localization_score(basis, ymid, zones=brief["zones"],
+                                         n_rel=brief.get("n_rel", forecast.N_REL))
     diag = sc.pop("diagnostics", {})
+    if "probes" in sc:
+        diag["probes"] = sc.pop("probes")
     f = np.sort(np.asarray(basis["freq_GHz"], float))
     res.update(ok=True, solver_called=True,
                freq_GHz=[round(float(x), 5) for x in f if forecast.F_BAND_GHZ[0] <= x <= forecast.F_BAND_GHZ[1]],
@@ -115,7 +120,9 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     _save(cpath, res)
     np.savez_compressed(cache_dir / (key + "_w.npz"), pts_mm=basis["pts_mm"].astype(np.float32),
                         w=np.sum(basis["E"].astype(float) ** 2, axis=2).astype(np.float32),
-                        freq_GHz=basis["freq_GHz"], ymid=ymid)
+                        freq_GHz=basis["freq_GHz"], ymid=ymid,
+                        **({"E_extra": basis["E_extra"], "probe_pts_mm": basis["extra_pts_mm"],
+                            "probe_axes": paxes} if use_probes else {}))
     _log(log_path, run_tag, res, res["seconds"])
     return res
 
