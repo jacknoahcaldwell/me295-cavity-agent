@@ -100,14 +100,16 @@ def log(msg):
 
 
 # ------------------------------------------------------------------ plan
-def steps(families, bo_seeds_first, random_seeds, bo_seeds_later):
+def steps(families, bo_seeds_first, random_seeds, bo_seeds_later, label=""):
+    """label ("" or e.g. "cap400k") keeps a variant set apart: runs/D2cap400k_bo_posts3_s0."""
     out = []
     for mode, seeds in (("bo", bo_seeds_first), ("random", random_seeds), ("bo", bo_seeds_later)):
         for s in seeds:
             for fam in families:
-                out.append(dict(name="%s_%s_s%d" % (mode, fam, s), done=RUNS / ("%s_%s_%s_s%d" % (B, mode, fam, s)) / "summary.json",
+                out.append(dict(name="%s_%s_s%d%s" % (mode, fam, s, "_" + label if label else ""),
+                                done=RUNS / ("%s%s_%s_%s_s%d" % (B, label, mode, fam, s)) / "summary.json",
                                 args=["-m", "baselines.run_baseline", "--arm", mode, "--brief", B, "--family", fam,
-                                      "--seeds", str(s)]))
+                                      "--seeds", str(s)] + (["--label", label] if label else [])))
     return out
 
 
@@ -125,16 +127,27 @@ def main():
     ap.add_argument("--more-bo-seeds", default="3,4")
     ap.add_argument("--no-smoke", action="store_true")
     ap.add_argument("--plan", action="store_true", help="print the plan and exit")
+    ap.add_argument("--max-dofs", type=int, default=0,
+                    help="raise the mesh-size cap (default 260000 unknowns, sized for 7.7 GB RAM). Runs a "
+                         "SEPARATE, labelled set (runs/D2cap<N>k_...) with its own cache folder; the main "
+                         "set is not touched. Pass --gb-per-solve and --jobs to match.")
+    ap.add_argument("--gb-per-solve", type=float, default=GB_PER_SOLVE,
+                    help="peak RAM of one solve, GB: a new run starts only with this much free")
+    ap.add_argument("--timeout-min", type=float, default=0.0, help="kill a solve after this long (default 20)")
     a = ap.parse_args()
 
     RUNS.mkdir(exist_ok=True); LOGS.mkdir(exist_ok=True)
     cores = os.cpu_count() or 2
     tot, free = total_free_gb()
-    jobs = a.jobs or max(1, min(cores // 2, int(((tot or 8) - 2) // GB_PER_SOLVE)))
+    jobs = a.jobs or max(1, min(cores // 2, int(((tot or 8) - 2) // a.gb_per_solve)))
     threads = max(1, cores // jobs)
     fams = [f for f in a.families.split(",") if f]
-    todo = steps(fams, seeds(a.bo_seeds), seeds(a.random_seeds), seeds(a.more_bo_seeds))
+    label = "cap%dk" % (a.max_dofs // 1000) if a.max_dofs else ""
+    todo = steps(fams, seeds(a.bo_seeds), seeds(a.random_seeds), seeds(a.more_bo_seeds), label)
     pending = [s for s in todo if not s["done"].exists()]
+    if label:
+        print("RAISED MESH CAP: %d unknowns (default 260000). Separate set '%s', %.1f GB assumed per solve."
+              % (a.max_dofs, label, a.gb_per_solve))
     print("machine: %d cores, %s GB RAM -> %d solve(s) at once, %d threads each" %
           (cores, "%.0f" % tot if tot else "?", jobs, threads))
     print("%d runs planned, %d already done, %d to go (each ~20 solves; ~10-60 min per run per job)"
@@ -144,11 +157,15 @@ def main():
     if a.plan:
         return
 
-    log("######## run_remote.py start: %d jobs x %d threads, %d runs to go; %s"
-        % (jobs, threads, len(pending), keep_awake()))
+    log("######## run_remote.py start: %d jobs x %d threads, %d runs to go%s; %s"
+        % (jobs, threads, len(pending), " [mesh cap %d, set %s]" % (a.max_dofs, label) if label else "", keep_awake()))
     deadline = datetime.now() + timedelta(hours=a.hours)
     env = dict(os.environ, ME295_THREADS=str(threads), OMP_NUM_THREADS=str(threads),
                OPENBLAS_NUM_THREADS=str(threads), MKL_NUM_THREADS=str(threads), PYTHONIOENCODING="utf-8")
+    if a.max_dofs:
+        env["ME295_MAX_DOFS_3D"] = str(a.max_dofs)
+    if a.timeout_min:
+        env["ME295_EVAL_TIMEOUT_MIN"] = str(a.timeout_min)
 
     # smoke test: one hand-made design of each new family must solve, or that family is skipped
     if not a.no_smoke:
@@ -184,7 +201,7 @@ def main():
         can_start = pending and len(running) < jobs and datetime.now() < deadline
         if can_start and running:
             _, free = total_free_gb()
-            can_start = free is None or free >= GB_PER_SOLVE
+            can_start = free is None or free >= a.gb_per_solve
         if can_start:
             s = pending.pop(0)
             attempts[s["name"]] = attempts.get(s["name"], 0) + 1

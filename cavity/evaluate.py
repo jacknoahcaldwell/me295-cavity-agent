@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import re
 import time
 from pathlib import Path
 
@@ -24,9 +26,39 @@ from .briefs import BRIEFS, brief_volume
 
 CODE_VERSION = "eval-v3"   # v3: fixed-volume briefs, axial_rel zones, probe placement (D1)
 SOLVER = dict(maxh_mm=5.0, order=2, pitch=2.0, clearance=0.5)
-MAX_DOFS_3D = 260000      # off-axis designs above this exhaust 7.7 GB RAM (largest solved so far: 216k, 513 s)
+DEFAULT_MAX_DOFS_3D = 260000   # off-axis designs above this exhaust 7.7 GB RAM (largest solved so far: 216k, 513 s)
+# A machine with more RAM may RAISE the cap with the environment variable ME295_MAX_DOFS_3D
+# (run_remote.py --max-dofs).  The cap is not part of the cache key, so raised-cap results go to
+# their own cache folder: cache/evals stays exactly what the default cap produces, and a run at
+# the default cap never sees a design that only solved because the cap was raised.
+MAX_DOFS_3D = max(DEFAULT_MAX_DOFS_3D, int(os.environ.get("ME295_MAX_DOFS_3D") or DEFAULT_MAX_DOFS_3D))
+RAISED_CAP = MAX_DOFS_3D > DEFAULT_MAX_DOFS_3D
 REPO = Path(__file__).resolve().parents[1]
 CACHE_DIR = REPO / "cache" / "evals"
+CACHE_DIR_RAISED = REPO / "cache" / "evals_raised_cap"
+_TOO_LARGE = re.compile(r"mesh too large for this machine: (\d+) unknowns")
+
+
+def _cap_refusal_dofs(res):
+    """Unknown count if this cached result is a 'mesh too large' refusal, else None."""
+    m = None if res.get("ok") else _TOO_LARGE.search(str(res.get("reason")))
+    return int(m.group(1)) if m else None
+
+
+def _cache_lookup(cache_dir, key):
+    """Cached result for `key`, or None.  With a raised cap the raised-cap folder is read first and
+    a refusal the current cap would now admit counts as a miss (it has to be solved)."""
+    dirs = [CACHE_DIR_RAISED, cache_dir] if RAISED_CAP and cache_dir == CACHE_DIR else [cache_dir]
+    for d in dirs:
+        p = d / (key + ".json")
+        if not p.exists():
+            continue
+        res = json.loads(p.read_text())
+        n = _cap_refusal_dofs(res)
+        if RAISED_CAP and n is not None and n <= MAX_DOFS_3D:
+            continue
+        return res
+    return None
 
 
 def _canon(obj):
@@ -53,16 +85,20 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     brief = BRIEFS[brief_name]
     key = eval_key(spec, brief_name)
     cache_dir = Path(cache_dir)
+    res = _cache_lookup(cache_dir, key)
+    if RAISED_CAP and cache_dir == CACHE_DIR:
+        cache_dir = CACHE_DIR_RAISED                    # new results of a raised-cap run are kept apart
     cache_dir.mkdir(parents=True, exist_ok=True)
     cpath = cache_dir / (key + ".json")
     t0 = time.time()
-    if cpath.exists():
-        res = json.loads(cpath.read_text())
+    if res is not None:
         res["cached"] = True
         _log(log_path, run_tag, res, 0.0)
         return res
 
     res = dict(eval_id=key, spec=spec, brief=brief_name, cached=False, solver_called=False)
+    if RAISED_CAP:
+        res["max_dofs_3d"] = MAX_DOFS_3D
     try:
         vol = brief_volume(spec, brief_name)
         prof, posts, info, issues = solid3d.audit(spec, float(vol))

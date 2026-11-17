@@ -64,7 +64,9 @@ _CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate impor
           "print('@@RESULT@@'+json.dumps(r, default=str))")
 
 
-EVAL_TIMEOUT_S = 20 * 60     # normal solves take 1-9 min; a looping mesher is killed and scored as failed
+# normal solves take 1-9 min; a looping mesher is killed and scored as failed.  A raised mesh cap
+# (run_remote.py --max-dofs) makes the largest solves longer: ME295_EVAL_TIMEOUT_MIN overrides.
+EVAL_TIMEOUT_S = int(float(__import__("os").environ.get("ME295_EVAL_TIMEOUT_MIN") or 20) * 60)
 
 
 def evaluate_isolated(spec, brief, log, run_id, fn=None):
@@ -162,12 +164,14 @@ def main():
     ap.add_argument("--brief", default="D0", choices=sorted(BRIEFS))
     ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--seeds", default="0")
+    ap.add_argument("--label", default="", help="suffix on the brief in the run id, e.g. cap400k -> "
+                    "runs/D2cap400k_bo_posts3_s0 (keeps a variant set apart from the main one)")
     a = ap.parse_args()
     template, bounds = tpl.for_brief(*{"frustum": tpl.FRUSTUM, "loft3": tpl.loft_template(3), "harmonic": tpl.harmonic_template(),
                                     "posts3": tpl.posts3_template()}[a.family], a.brief)
     for s in [int(v) for v in a.seeds.split(",")]:
         optimize(template, bounds, a.brief, a.budget, s, mode=a.arm,
-                 run_id="%s_%s_%s_s%d" % (a.brief, a.arm, a.family, s))
+                 run_id="%s%s_%s_%s_s%d" % (a.brief, a.label, a.arm, a.family, s))
 
 
 if __name__ == "__main__":

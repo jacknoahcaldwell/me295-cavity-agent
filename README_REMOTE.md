@@ -78,3 +78,38 @@ writes `me295_results_<date>.zip` next to this folder, containing `runs/`, `resu
   This is optimizer-only compute.
 - **Code version:** this is git branch `portable` of the project; `git log` shows the history if you
   have git.
+
+## Raised mesh-size cap (added on the desktop, 2026-11-16)
+
+The solver refuses a design above 260 000 unknowns (`DEFAULT_MAX_DOFS_3D`, sized for the 7.7 GB
+WorkSpace) and that design scores 0. In the main set this hit the three-post family hardest: 28 of
+its 160 solver calls were refused for size (11 of 100 under Bayesian optimization, 17 of 60 under
+random search; 22 of the 23 distinct refused designs are under 400 000 unknowns).
+
+    python run_remote.py --max-dofs 400000 --families posts3 --jobs 2 --gb-per-solve 17 --timeout-min 45
+
+- It is a SEPARATE set: runs go to `runs/D2cap400k_<search>_posts3_s<seed>`, logs to
+  `runs/logs/<step>_cap400k.log`, new results to `cache/evals_raised_cap/`. The main set and
+  `cache/evals/` are not modified, and a default-cap run never reads the raised-cap folder.
+- Results that do not depend on the cap (anything already solved, meshing failures) are reused
+  from `cache/evals/`; only designs the old cap refused, and new designs, are solved.
+- Random search draws the same 20 designs at either cap, so that arm is an exact pairing.
+  Bayesian optimization diverges after the first design the default cap refused.
+- The report gains a section "Raised mesh-size cap" in `results/D3_family_compare.md`.
+- Measured on the desktop (Ryzen 9 7950X, 63 GB, 4 threads per solve, other solves running):
+
+  | unknowns | peak RAM | wall time |
+  |---|---|---|
+  | 219 534 | 7.1 GB | 89 s |
+  | 299 370 | not recorded | 443 s |
+  | 351 777 | 12.0 GB | 162 s |
+  | 392 355 | 16.6 GB | 755 s |
+
+  So `--gb-per-solve 17` and a 45 min solve timeout for a 400 000 cap. The runner only checks
+  free RAM when it starts a run, not per solve: keep `--jobs` low enough that two worst-case
+  solves at once still fit.
+- Environment variables behind the options: `ME295_MAX_DOFS_3D` (can only raise the cap),
+  `ME295_EVAL_TIMEOUT_MIN`.
+- Files changed for this (not in the results zip; copy them back by hand): `cavity/evaluate.py`,
+  `baselines/run_baseline.py` (`--label`, timeout variable), `run_remote.py` (`--max-dofs`,
+  `--gb-per-solve`, `--timeout-min`), `analysis/family_compare.py`, `tests/test_raised_cap.py`.

@@ -36,6 +36,50 @@ def load():
     return out
 
 
+def load_variants():
+    """Labelled variant sets from run_remote.py --max-dofs: {(label, fam, mode): [summaries]}."""
+    import re
+    out = {}
+    for p in sorted(RUNS.glob("D2cap*_*_s*/summary.json")):
+        m = re.match(r"D2(cap\d+k)_(bo|random)_(\w+)_s\d+$", p.parent.name)
+        if m and m.group(3) in FAMS:
+            out.setdefault((m.group(1), m.group(3), m.group(2)), []).append(json.loads(p.read_text()))
+    return out
+
+
+def _too_large(rs):
+    return sum(1 for r in rs for h in r["history"] if "mesh too large" in str(h.get("reason")))
+
+
+def raised_cap_section(data):
+    """Same seeds re-run with the mesh-size cap raised (a separate set; the tables above are the
+    default cap).  Random search draws the same 20 designs at either cap, so that row is an exact
+    pairing; Bayesian optimization diverges after the first design the default cap refused."""
+    var = load_variants()
+    if not var:
+        return []
+    md = ["", "## Raised mesh-size cap (separate set, not part of the comparison above)", "",
+          "The default cap (260 000 unknowns) was sized for a 7.7 GB machine; a design above it is "
+          "refused and scores 0. These runs repeat the same seeds on a larger machine with the cap "
+          "raised. Random search draws the same 20 designs at either cap.", "",
+          "| family | search | cap | seeds | best %: median (min-max) | per seed: default cap -> raised | "
+          "failed evals | of which too large | default cap: failed / too large |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for (label, fam, mode), rs in sorted(var.items(), key=lambda kv: (kv[0][0], list(FAMS).index(kv[0][1]), kv[0][2])):
+        base = {r["seed"]: r for r in data.get((fam, mode), [])}
+        bests = [r["best_dof"] for r in rs]
+        pairs = ", ".join("s%d %s -> %.1f" % (r["seed"], "%.1f" % base[r["seed"]]["best_dof"] if r["seed"] in base else "?",
+                                              r["best_dof"]) for r in rs)
+        fails = sum(1 for r in rs for h in r["history"] if not h["ok"])
+        n_ev = sum(len(r["history"]) for r in rs)
+        bs = [base[r["seed"]] for r in rs if r["seed"] in base]
+        md.append("| %s | %s | %s | %d | %.1f (%.1f-%.1f) | %s | %d / %d | %d | %d / %d |" % (
+            FAMS[fam][0], "Bayesian opt." if mode == "bo" else "random", label[3:], len(rs),
+            np.median(bests), min(bests), max(bests), pairs, fails, n_ev, _too_large(rs),
+            sum(1 for r in bs for h in r["history"] if not h["ok"]), _too_large(bs)))
+    return md
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     data = load()
@@ -101,6 +145,7 @@ def main():
         fig.tight_layout()
         fig.savefig(OUT / "D3_family_gallery.png", dpi=120)
         plt.close(fig)
+    md += raised_cap_section(data)
     (OUT / "D3_family_compare.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
