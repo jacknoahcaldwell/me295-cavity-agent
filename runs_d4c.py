@@ -1,4 +1,4 @@
-r"""D4c: repeat agent rounds on posts3 under D4 (run-to-run spread of the agent result).
+﻿r"""D4c: repeat agent rounds on posts3 under D4 (run-to-run spread of the agent result).
 
 Same prompt (v2), variant (full), effort (max), 12 extra calls and baselines as D4b's v2a rounds.
 Repeat r2 on seeds 0-4, then r3 on seeds 0-4. Each repeat's control BO gets its own seed
@@ -15,7 +15,7 @@ MAIN = ROOT / "me295-cavity-agent"
 PY = sys.executable
 RUNS = REPO / "runs"
 LOG = RUNS / "d4.log"
-DEADLINE = datetime(2026, 11, 25, 9, 0)
+DEADLINE = datetime(2026, 11, 30, 9, 0)
 MIN_FREE_GB = 3.0
 B = "D4"
 FAM = "loft3"
