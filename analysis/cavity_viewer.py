@@ -55,6 +55,8 @@ def collect(runs: Path, brief: str):
                         "%s %s s%s" % ("optimizer" if m.group(1) == "bo" else "random", m.group(2), m.group(3)), s["best"]))
     for p in sorted(runs.glob(brief + "_*_agent_*/round_summary.json")):
         r = json.loads(p.read_text())
+        if r.get("result_subtype") is None or r.get("control_best_dof") is None:
+            continue                                     # round did not finish (crash, timeout): not a result
         m = re.search(r"_bo_([a-z0-9]+)_s(\d+)_agent_(.+)$", r["run_id"])
         if not m:
             continue
