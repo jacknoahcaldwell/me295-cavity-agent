@@ -59,6 +59,27 @@ def make_sampler(template, bounds, brief):
     return sample_feasible
 
 
+def make_local_sampler(template, bounds, brief, tr):
+    """Feasible candidates inside the trust region: a box of side tr["L"] (unit cube) centred on tr["center"]."""
+    d = len(tpl.free_names(template))
+
+    def sample_local(n, rng, max_tries=80):
+        out = []
+        for k in range(max_tries):
+            L = tr["L"] * (2 ** (k // 20))            # widen if the box holds no feasible design
+            C = np.clip(tr["center"] + (rng.random((max(n, 64), d)) - 0.5) * L, 0.0, 1.0)
+            out += [c for c in C if feasible(tpl.instantiate(template, bounds, c), brief)]
+            if len(out) >= n:
+                break
+        if not out:
+            raise RuntimeError("no feasible design near the incumbent (cheap audit)")
+        return np.array(out[:n])
+    return sample_local
+
+
+TRUST = dict(L0=0.2, Lmin=0.05, Lmax=0.8, succ_tol=2, fail_tol=3)
+
+
 _CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate import evaluate; "
           "a=json.loads(sys.argv[1]); r=evaluate(a['spec'], a['brief'], log_path=Path(a['log']), run_tag=a['tag']); "
           "print('@@RESULT@@'+json.dumps(r, default=str))")
@@ -97,7 +118,7 @@ def evaluate_isolated(spec, brief, log, run_id, fn=None):
 
 
 def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=None,
-             out_dir=None, warm=None, verbose=True):
+             out_dir=None, warm=None, verbose=True, trust=None):
     """Spend `budget` solver calls on one family.  warm: optional list of (x_unit, objective)
     from earlier evaluations of the SAME template (not charged again).
     Returns a summary dict with the full history."""
@@ -109,14 +130,22 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
     out = Path(out_dir) if out_dir else REPO / "runs" / run_id
     out.mkdir(parents=True, exist_ok=True)
     log = out / "evals.jsonl"
-    sample = make_sampler(template, bounds, brief)
     X = [np.asarray(w[0], float) for w in (warm or [])]
     y = [float(w[1]) for w in (warm or [])]
     n_warm = len(X)
+    tr = None
+    if trust:                                         # local search: trust-region BO around the incumbent
+        if not X:
+            raise ValueError("trust-region search needs warm data (the incumbent)")
+        tr = dict(TRUST, **(trust if isinstance(trust, dict) else {}))
+        tr.update(center=X[int(np.argmax(y))].copy(), L=tr["L0"], succ=0, fail=0, best=max(y))
+        sample = make_local_sampler(template, bounds, brief, tr)
+    else:
+        sample = make_sampler(template, bounds, brief)
     seen, history, charged = set(), [], 0
     t0 = time.time()
     while charged < budget:
-        if mode == "random" or len(X) < n_init:
+        if mode == "random" or (len(X) < n_init and not tr):
             x = sample(1, rng)[0]; meta = {"mode": "random"}
         else:
             x, meta = propose(np.array(X), np.array(y), sample, rng, n_cand=600)
@@ -131,6 +160,16 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
         sc = res.get("score") or {}
         obj = objective(sc) if res.get("ok") else 0.0          # history "dof" = the brief's objective
         X.append(x); y.append(obj)
+        if tr:
+            meta["tr_L"] = round(tr["L"], 4)
+            if obj > tr["best"] + 1e-9:
+                tr.update(best=obj, center=np.asarray(x, float).copy(), succ=tr["succ"] + 1, fail=0)
+            else:
+                tr.update(succ=0, fail=tr["fail"] + 1)
+            if tr["succ"] >= tr["succ_tol"]:
+                tr.update(L=min(2 * tr["L"], tr["Lmax"]), succ=0)
+            if tr["fail"] >= tr["fail_tol"]:
+                tr.update(L=max(tr["L"] / 2, tr["Lmin"]), fail=0)
         history.append(dict(i=charged, spec=spec, ok=res.get("ok"), reason=res.get("reason"),
                             dof=objective(sc) if res.get("ok") else None, n_resolvable=sc.get("n_resolvable"),
                             n_trackable=sc.get("n_trackable_windows"), eval_id=res.get("eval_id"),
@@ -144,7 +183,8 @@ def optimize(template, bounds, brief, budget, seed, mode="bo", n_init=6, run_id=
                    template=template, bounds=bounds, best=history[ib], best_dof=ys[ib],
                    best_so_far=[float(np.max(ys[:i + 1])) for i in range(len(ys))],
                    history=history, x_unit=[list(map(float, x)) for x in X[n_warm:]],
-                   wall_s=round(time.time() - t0, 1))
+                   wall_s=round(time.time() - t0, 1),
+                   trust={k: v for k, v in tr.items() if k != "center"} if tr else None)
     (out / "summary.json").write_text(json.dumps(summary, indent=1))
     return summary
 
