@@ -1,0 +1,149 @@
+{
+ "run_id": "D4_bo_posts3_s0_local_box40_c100",
+ "baseline": "D4_bo_posts3_s0",
+ "method": "box",
+ "tag": "box40",
+ "seed": 100,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 44.26,
+ "best_dof": 34.24,
+ "best": {
+  "i": 3,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 23.6514,
+    "r_top": 21.5211
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.2338,
+     "angle_deg": 184.6176,
+     "post_r": 5.0512,
+     "post_len": 29.7879
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.9032,
+     "angle_deg": 38.3046,
+     "post_r": 5.4227,
+     "post_len": 47.2225
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.6341,
+     "angle_deg": 56.4043,
+     "post_r": 2.6846,
+     "post_len": 7.5267
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 34.24,
+  "n_resolvable": 16,
+  "n_trackable": 24,
+  "eval_id": "4d0ac46c1064ba0c",
+  "seconds": 236.33,
+  "cached": false,
+  "mode": "random"
+ },
+ "best_so_far": [
+  11.79,
+  25.54,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24,
+  34.24
+ ],
+ "n_failed": 1,
+ "wall_s": 2140.3,
+ "width": 0.4,
+ "free": [
+  "r_bot",
+  "r_top",
+  "rf0",
+  "th0",
+  "pr0",
+  "pl0",
+  "rf1",
+  "th1",
+  "pr1",
+  "pl1",
+  "rf2",
+  "th2",
+  "pr2",
+  "pl2"
+ ],
+ "n_free": 14,
+ "n_total": 14,
+ "bounds": {
+  "r_bot": [
+   18.543958,
+   27.343958
+  ],
+  "r_top": [
+   18.0,
+   26.8
+  ],
+  "rf0": [
+   0.153334,
+   0.553334
+  ],
+  "th0": [
+   90.920025,
+   234.920025
+  ],
+  "pr0": [
+   4.2,
+   6.0
+  ],
+  "pl0": [
+   18.124614,
+   40.124614
+  ],
+  "rf1": [
+   0.534592,
+   0.934592
+  ],
+  "th1": [
+   0.0,
+   144.0
+  ],
+  "pr1": [
+   4.2,
+   6.0
+  ],
+  "pl1": [
+   38.0,
+   60.0
+  ],
+  "rf2": [
+   0.276038,
+   0.676038
+  ],
+  "th2": [
+   51.387431,
+   195.387431
+  ],
+  "pr2": [
+   1.736052,
+   3.536052
+  ],
+  "pl2": [
+   5.0,
+   27.0
+  ]
+ }
+}

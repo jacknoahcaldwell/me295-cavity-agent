@@ -1,0 +1,11 @@
+
+==== START 12-02 14:07:39 attempt 1
+[D6_predgreedy_s0_b8]  1/8 explore  prims=3 obj=11.263 best=11.263
+[D6_predgreedy_s0_b8]  2/8 explore  prims=3 obj=10.431 best=11.263
+[D6_predgreedy_s0_b8]  3/8 explore  prims=3 obj=6.202 best=11.263
+[D6_predgreedy_s0_b8]  4/8 add      prims=4 obj=10.739 best=11.263
+[D6_predgreedy_s0_b8]  5/8 add      prims=4 obj=20.781 best=20.781
+[D6_predgreedy_s0_b8]  6/8 add      prims=5 obj=17.653 best=20.781
+[D6_predgreedy_s0_b8]  7/8 add      prims=5 obj=18.593 best=20.781
+[D6_predgreedy_s0_b8]  8/8 add      prims=5 obj=13.419 best=20.781
+{"run_id": "D6_predgreedy_s0_b8", "best_dof": 20.781, "best_nominal": 21.33, "best_n_prims": 4, "n_failed": 0, "n_free_fails": 0, "wall_s": 800.1}

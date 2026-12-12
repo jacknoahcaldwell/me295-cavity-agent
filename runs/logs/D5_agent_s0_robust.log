@@ -1,0 +1,101 @@
+   call  1  nominal   0.00  jitter mean   0.00  p10   0.00
+   call  2  nominal   0.00  jitter mean   0.00  p10   0.00
+   call  4  nominal   0.00  jitter mean   0.00  p10   0.00
+   call  5  nominal   0.00  jitter mean   0.00  p10   0.00
+   call  6  nominal   0.00  jitter mean   0.00  p10   0.00
+   call 13  nominal  20.54  jitter mean  19.05  p10  13.26
+   call 14  nominal  27.29  jitter mean  23.83  p10  18.93
+   call 16  nominal  24.89  jitter mean  13.21  p10   6.02
+   call 22  nominal  22.07  jitter mean  21.78  p10  16.25
+   call 23  nominal  35.60  jitter mean  24.55  p10  16.98
+   call 24  nominal  26.44  jitter mean  18.28  p10  10.29
+   call 26  nominal  24.25  jitter mean  16.94  p10   8.71
+   call 27  nominal  25.30  jitter mean  22.67  p10  18.31
+   call 28  nominal  29.12  jitter mean  28.33  p10  22.07
+   call 30  nominal  20.30  jitter mean  14.15  p10   9.08
+   call 32  nominal  28.21  jitter mean  19.68  p10  13.51
+   call 33  nominal  21.36  jitter mean  14.31  p10   7.18
+   call 34  nominal  29.16  jitter mean  26.10  p10  19.90
+   call 35  nominal  28.79  jitter mean  18.55  p10  13.34
+   call 40  nominal  20.59  jitter mean  19.93  p10  14.68
+   call 41  nominal  23.35  jitter mean  21.82  p10  18.14
+   call 43  nominal  31.00  jitter mean  23.64  p10  16.54
+   call 44  nominal  25.99  jitter mean  17.79  p10  11.52
+   call 47  nominal  25.99  jitter mean  24.74  p10  15.64
+   call 48  nominal  32.75  jitter mean  21.10  p10  11.30
+   tolerance copy 0: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 1: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 2: 36.13
+   tolerance copy 3: 26.28
+{"run": "D5_agent_s0", "nominal": 35.6, "jitter_mean": 24.552, "jitter_p10": 16.98, "robust_pick_i": 28, "robust_pick_mean": 28.334, "tolerance_mean": 31.205, "tolerance_min": 26.28}
+# D5: number and arrangement of pins free (1-6 pins), same budget for every arm
+
+Each run spends its whole budget of solver calls starting from nothing; the number is the brief's objective (percent of the fluid where a small heptane blob can be located), higher is better. A failed solve is charged and scores 0.
+
+Still running (solver calls logged so far, replays after a restart are counted again): D5_evo_s3 42, D5_evo_s4 32, D5_greedy_s4 22, D5_randstruct_s4 24
+
+## Best design per run (nominal score)
+
+| arm | runs | best of each run (by seed) | mean | median | pins in the best design | failed solves |
+|---|---|---|---|---|---|---|
+| agent structure + hill climb | 1 | 35.6 | 35.6 | 35.6 | 5 | 23 of 48 (48 %) |
+| fixed three pins | 5 | 44.2, 50.5, 36.1, 37.8, 38.1 | 41.3 | 38.1 | 3, 3, 3, 3, 3 | 48 of 240 (20 %) |
+| random structure | 4 | 47.1, 32.7, 32.4, 42.4 | 38.7 | 37.5 | 4, 4, 4, 5 | 66 of 192 (34 %) |
+| evolutionary search | 3 | 39.0, 27.7, 46.8 | 37.8 | 39.0 | 5, 6, 5 | 71 of 144 (49 %) |
+| greedy rule | 4 | 24.8, 25.9, 35.7, 32.9 | 29.8 | 29.4 | 6, 5, 4, 6 | 42 of 192 (22 %) |
+
+Paired by seed against fixed three pins (same seed, same budget):
+
+- agent structure + hill climb: -8.6; mean -8.6, ahead in 0 of 1
+- random structure: +3.0, -17.8, -3.7, +4.6; mean -3.5, ahead in 2 of 4
+- evolutionary search: -5.1, -22.8, +10.7; mean -5.7, ahead in 1 of 3
+- greedy rule: -19.4, -24.5, -0.4, -5.0; mean -12.3, ahead in 0 of 4
+
+## Agent rounds
+
+The agent proposes pin structures; every charged call goes through the same evaluator and hill climb as the other arms. Calls the agent left unspent are spent by the harness on a hill climb from the round's best design.
+
+| round | calls by agent | by harness | best before / after the harness calls | structures tried (pins: best score) | decision check |
+|---|---|---|---|---|---|
+| agent structure + hill climb s0 | 48 | 0 | 35.6 / 35.6 | 3: 16.6, 5: 35.6, 6: 23.2, 4: 7.8 | PASS |
+
+## Robustness of each run's best design
+
+- **jitter**: the same design rescored with every mode frequency moved by an independent 0.2 % rms error (32 draws, probe pair kept). No solver call. Mean and 10th percentile over the draws.
+- **robust pick**: the design of the same run with the highest jitter mean, i.e. what the run would have delivered had it been selecting on the jitter mean instead of the nominal score.
+- **tolerance**: the best design re-solved as print-tolerance copies (every dimension moved by N(0, 0.15 mm)); mean over the copies that solved, and the worst copy.
+
+| arm | runs | nominal | jitter mean | jitter p10 | robust pick: jitter mean | tolerance mean | tolerance worst | copies failed |
+|---|---|---|---|---|---|---|---|---|
+| agent structure + hill climb | 1 | 35.6 | 24.6 | 17.0 | 28.3 | 31.2 | 26.3 | 2 of 4 |
+| fixed three pins | 2 | 47.3 | 37.5 | 29.0 | 37.5 | 28.3 | 26.3 | 1 of 8 |
+| random structure | 2 | 39.9 | 28.0 | 19.9 | 33.7 | 28.1 | 24.7 | 0 of 8 |
+| evolutionary search | 1 | 39.0 | 33.4 | 29.8 | 33.4 | 35.2 | 35.2 | 3 of 4 |
+| greedy rule | 1 | 24.8 | 23.7 | 15.0 | 23.7 | 11.8 | 6.5 | 1 of 4 |
+
+Per run:
+
+| run | pins | nominal | jitter mean | jitter p10 | robust pick (call, pins, nominal, jitter mean) | tolerance copies |
+|---|---|---|---|---|---|---|
+| agent structure + hill climb s0 | 5 | 35.6 | 24.6 | 17.0 | call 28, 5 pins, 29.1, 28.3 | failed, failed, 36.1, 26.3 |
+| fixed three pins s0 | 3 | 44.2 | 33.1 | 25.1 | call 23, 3 pins, 44.2, 33.1 | 32.7, 33.1, 32.1, failed |
+| fixed three pins s1 | 3 | 50.5 | 41.9 | 32.8 | call 47, 3 pins, 50.5, 41.9 | 23.4, 26.5, 25.1, 20.4 |
+| random structure s0 | 4 | 47.1 | 37.7 | 28.5 | call 48, 4 pins, 41.8, 37.9 | 35.7, 35.8, 39.5, 32.2 |
+| random structure s1 | 4 | 32.7 | 18.4 | 11.3 | call 26, 4 pins, 31.4, 29.5 | 22.0, 22.1, 20.5, 17.2 |
+| evolutionary search s0 | 5 | 39.0 | 33.4 | 29.8 | call 48, 5 pins, 39.0, 33.4 | failed, failed, failed, 35.2 |
+| greedy rule s0 | 6 | 24.8 | 23.7 | 15.0 | call 43, 6 pins, 24.8, 23.7 | 11.8, 17.3, failed, 6.5 |
+
+## All charged solver calls, by number of pins (every arm together)
+
+| pins | calls | solved | median score of solved | best | median jitter mean | failures |
+|---|---|---|---|---|---|---|
+| 1 | 29 | 25 (86 %) | 0.7 | 2.0 | 0.5 | meshing failed 4 |
+| 2 | 43 | 33 (77 %) | 6.4 | 25.4 | 7.0 | mesher crash 1, meshing failed 9 |
+| 3 | 287 | 232 (81 %) | 23.4 | 50.5 | 20.0 | mesh too large 2, mesher crash 3, meshing failed 50 |
+| 4 | 165 | 122 (74 %) | 20.5 | 47.1 | 18.0 | mesh too large 4, mesher crash 3, meshing failed 36 |
+| 5 | 168 | 93 (55 %) | 27.2 | 46.8 | 18.8 | mesh too large 9, mesher crash 7, meshing failed 59 |
+| 6 | 124 | 61 (49 %) | 23.8 | 40.9 | 21.0 | mesh too large 14, mesher crash 4, meshing failed 45 |
+
+The pin counts are not sampled evenly (each arm decides where its calls go), so this table describes what the searches visited; it is not a controlled comparison of pin counts.
+
+Read it as: five seeds per arm is a small sample. A difference between arms smaller than the spread between seeds of one arm is not a result.

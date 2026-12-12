@@ -1,0 +1,146 @@
+
+==== START 12-03 14:49:23 attempt 1
+[D6_finish_fixed3_s2_c120]  1/120 start    prims=3 obj=38.964 best=38.964
+[D6_finish_fixed3_s2_c120]  2/120 climb    prims=3 obj=20.608 best=38.964
+[D6_finish_fixed3_s2_c120]  3/120 climb    prims=3 obj=12.316 best=38.964
+[D6_finish_fixed3_s2_c120]  4/120 climb    prims=3 obj=15.867 best=38.964
+[D6_finish_fixed3_s2_c120]  5/120 climb    prims=3 obj=21.316 best=38.964
+[D6_finish_fixed3_s2_c120]  6/120 climb    prims=3 obj=25.911 best=38.964
+[D6_finish_fixed3_s2_c120]  7/120 climb    prims=3 obj=30.208 best=38.964
+[D6_finish_fixed3_s2_c120]  8/120 climb    prims=3 obj=21.975 best=38.964
+[D6_finish_fixed3_s2_c120]  9/120 climb    prims=3 obj=23.334 best=38.964
+[D6_finish_fixed3_s2_c120] 10/120 climb    prims=3 obj=18.719 best=38.964
+[D6_finish_fixed3_s2_c120] 11/120 climb    prims=3 obj=14.966 best=38.964
+[D6_finish_fixed3_s2_c120] 12/120 climb    prims=3 obj=25.922 best=38.964
+[D6_finish_fixed3_s2_c120] 13/120 climb    prims=3 obj=29.615 best=38.964
+[D6_finish_fixed3_s2_c120] 14/120 climb    prims=3 obj=33.384 best=38.964
+[D6_finish_fixed3_s2_c120] 15/120 climb    prims=3 obj=34.034 best=38.964
+[D6_finish_fixed3_s2_c120] 15/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (1 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 15/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (2 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 16/120 climb    prims=3 obj=26.959 best=38.964
+   solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 16/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (3 of 20): solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 16/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (4 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 17/120 climb    prims=3 obj=29.696 best=38.964
+[D6_finish_fixed3_s2_c120] 18/120 climb    prims=3 obj=37.245 best=38.964
+[D6_finish_fixed3_s2_c120] 18/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (5 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 19/120 climb    prims=3 obj=28.625 best=38.964
+[D6_finish_fixed3_s2_c120] 20/120 climb    prims=3 obj=32.578 best=38.964
+[D6_finish_fixed3_s2_c120] 21/120 climb    prims=3 obj=24.667 best=38.964
+   solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 21/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (6 of 20): solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 21/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (7 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 21/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (8 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 22/120 climb    prims=3 obj=27.707 best=38.964
+[D6_finish_fixed3_s2_c120] 22/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (9 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 23/120 climb    prims=3 obj=36.973 best=38.964
+[D6_finish_fixed3_s2_c120] 24/120 climb    prims=3 obj=38.649 best=38.964
+[D6_finish_fixed3_s2_c120] 24/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (10 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 25/120 climb    prims=3 obj=28.083 best=38.964
+[D6_finish_fixed3_s2_c120] 26/120 climb    prims=3 obj=27.736 best=38.964
+[D6_finish_fixed3_s2_c120] 27/120 climb    prims=3 obj=35.455 best=38.964
+[D6_finish_fixed3_s2_c120] 27/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (11 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 27/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (12 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 28/120 climb    prims=3 obj=24.070 best=38.964
+[D6_finish_fixed3_s2_c120] 28/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (13 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 29/120 climb    prims=3 obj=35.962 best=38.964
+[D6_finish_fixed3_s2_c120] 29/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (14 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 30/120 climb    prims=3 obj=23.664 best=38.964
+[D6_finish_fixed3_s2_c120] 30/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (15 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+   solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 30/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (16 of 20): solver process crashed (exit 3221225477)
+[D6_finish_fixed3_s2_c120] 30/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (17 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 31/120 climb    prims=3 obj=28.325 best=38.964
+[D6_finish_fixed3_s2_c120] 32/120 climb    prims=3 obj=36.591 best=38.964
+[D6_finish_fixed3_s2_c120] 33/120 climb    prims=3 obj=27.856 best=38.964
+[D6_finish_fixed3_s2_c120] 34/120 climb    prims=3 obj=26.979 best=38.964
+[D6_finish_fixed3_s2_c120] 35/120 climb    prims=3 obj=36.341 best=38.964
+[D6_finish_fixed3_s2_c120] 36/120 climb    prims=3 obj=33.110 best=38.964
+[D6_finish_fixed3_s2_c120] 36/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (18 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 37/120 climb    prims=3 obj=33.381 best=38.964
+[D6_finish_fixed3_s2_c120] 38/120 climb    prims=3 obj=16.742 best=38.964
+[D6_finish_fixed3_s2_c120] 38/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (19 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 39/120 climb    prims=3 obj=28.061 best=38.964
+[D6_finish_fixed3_s2_c120] 40/120 climb    prims=3 obj=32.362 best=38.964
+[D6_finish_fixed3_s2_c120] 41/120 climb    prims=3 obj=20.644 best=38.964
+[D6_finish_fixed3_s2_c120] 42/120 climb    prims=3 obj=28.553 best=38.964
+[D6_finish_fixed3_s2_c120] 43/120 climb    prims=3 obj=36.177 best=38.964
+[D6_finish_fixed3_s2_c120] 44/120 climb    prims=3 obj=25.094 best=38.964
+[D6_finish_fixed3_s2_c120] 45/120 climb    prims=3 obj=21.716 best=38.964
+[D6_finish_fixed3_s2_c120] 46/120 climb    prims=3 obj=38.821 best=38.964
+[D6_finish_fixed3_s2_c120] 46/120 climb    prims=3 obj=0.000 best=38.964  FAILED, not charged (20 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 47/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 48/120 climb    prims=3 obj=27.598 best=38.964
+[D6_finish_fixed3_s2_c120] 49/120 climb    prims=3 obj=36.581 best=38.964
+[D6_finish_fixed3_s2_c120] 50/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 51/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 52/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 53/120 climb    prims=3 obj=22.942 best=38.964
+[D6_finish_fixed3_s2_c120] 54/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 55/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 56/120 climb    prims=3 obj=37.701 best=38.964
+[D6_finish_fixed3_s2_c120] 57/120 climb    prims=3 obj=31.671 best=38.964
+[D6_finish_fixed3_s2_c120] 58/120 climb    prims=3 obj=19.071 best=38.964
+[D6_finish_fixed3_s2_c120] 59/120 climb    prims=3 obj=38.416 best=38.964
+[D6_finish_fixed3_s2_c120] 60/120 climb    prims=3 obj=30.364 best=38.964
+[D6_finish_fixed3_s2_c120] 61/120 climb    prims=3 obj=18.544 best=38.964
+[D6_finish_fixed3_s2_c120] 62/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 63/120 climb    prims=3 obj=28.196 best=38.964
+[D6_finish_fixed3_s2_c120] 64/120 climb    prims=3 obj=16.332 best=38.964
+[D6_finish_fixed3_s2_c120] 65/120 climb    prims=3 obj=26.424 best=38.964
+[D6_finish_fixed3_s2_c120] 66/120 climb    prims=3 obj=26.529 best=38.964
+[D6_finish_fixed3_s2_c120] 67/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 68/120 climb    prims=3 obj=27.387 best=38.964
+[D6_finish_fixed3_s2_c120] 69/120 climb    prims=3 obj=28.695 best=38.964
+[D6_finish_fixed3_s2_c120] 70/120 climb    prims=3 obj=25.137 best=38.964
+[D6_finish_fixed3_s2_c120] 71/120 climb    prims=3 obj=38.336 best=38.964
+[D6_finish_fixed3_s2_c120] 72/120 climb    prims=3 obj=18.199 best=38.964
+[D6_finish_fixed3_s2_c120] 73/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 74/120 climb    prims=3 obj=36.234 best=38.964
+[D6_finish_fixed3_s2_c120] 75/120 climb    prims=3 obj=28.737 best=38.964
+[D6_finish_fixed3_s2_c120] 76/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 77/120 climb    prims=3 obj=28.897 best=38.964
+[D6_finish_fixed3_s2_c120] 78/120 climb    prims=3 obj=27.404 best=38.964
+[D6_finish_fixed3_s2_c120] 79/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 80/120 climb    prims=3 obj=36.341 best=38.964
+[D6_finish_fixed3_s2_c120] 81/120 climb    prims=3 obj=23.037 best=38.964
+[D6_finish_fixed3_s2_c120] 82/120 climb    prims=3 obj=30.547 best=38.964
+[D6_finish_fixed3_s2_c120] 83/120 climb    prims=3 obj=29.255 best=38.964
+[D6_finish_fixed3_s2_c120] 84/120 climb    prims=3 obj=20.923 best=38.964
+[D6_finish_fixed3_s2_c120] 85/120 climb    prims=3 obj=23.481 best=38.964
+[D6_finish_fixed3_s2_c120] 86/120 climb    prims=3 obj=35.558 best=38.964
+[D6_finish_fixed3_s2_c120] 87/120 climb    prims=3 obj=26.326 best=38.964
+[D6_finish_fixed3_s2_c120] 88/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 89/120 climb    prims=3 obj=30.124 best=38.964
+[D6_finish_fixed3_s2_c120] 90/120 climb    prims=3 obj=26.332 best=38.964
+[D6_finish_fixed3_s2_c120] 91/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 92/120 climb    prims=3 obj=36.514 best=38.964
+[D6_finish_fixed3_s2_c120] 93/120 climb    prims=3 obj=37.651 best=38.964
+[D6_finish_fixed3_s2_c120] 94/120 climb    prims=3 obj=22.909 best=38.964
+[D6_finish_fixed3_s2_c120] 95/120 climb    prims=3 obj=33.233 best=38.964
+[D6_finish_fixed3_s2_c120] 96/120 climb    prims=3 obj=34.879 best=38.964
+[D6_finish_fixed3_s2_c120] 97/120 climb    prims=3 obj=32.897 best=38.964
+[D6_finish_fixed3_s2_c120] 98/120 climb    prims=3 obj=23.004 best=38.964
+[D6_finish_fixed3_s2_c120] 99/120 climb    prims=3 obj=24.438 best=38.964
+[D6_finish_fixed3_s2_c120] 100/120 climb    prims=3 obj=36.506 best=38.964
+[D6_finish_fixed3_s2_c120] 101/120 climb    prims=3 obj=34.123 best=38.964
+[D6_finish_fixed3_s2_c120] 102/120 climb    prims=3 obj=30.119 best=38.964
+[D6_finish_fixed3_s2_c120] 103/120 climb    prims=3 obj=27.796 best=38.964
+[D6_finish_fixed3_s2_c120] 104/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 105/120 climb    prims=3 obj=33.742 best=38.964
+[D6_finish_fixed3_s2_c120] 106/120 climb    prims=3 obj=27.657 best=38.964
+[D6_finish_fixed3_s2_c120] 107/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 108/120 climb    prims=3 obj=27.905 best=38.964
+[D6_finish_fixed3_s2_c120] 109/120 climb    prims=3 obj=25.519 best=38.964
+[D6_finish_fixed3_s2_c120] 110/120 climb    prims=3 obj=28.943 best=38.964
+[D6_finish_fixed3_s2_c120] 111/120 climb    prims=3 obj=30.649 best=38.964
+[D6_finish_fixed3_s2_c120] 112/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 113/120 climb    prims=3 obj=26.071 best=38.964
+[D6_finish_fixed3_s2_c120] 114/120 climb    prims=3 obj=31.911 best=38.964
+[D6_finish_fixed3_s2_c120] 115/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 116/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 117/120 climb    prims=3 obj=35.330 best=38.964
+[D6_finish_fixed3_s2_c120] 118/120 climb    prims=3 obj=30.332 best=38.964
+[D6_finish_fixed3_s2_c120] 119/120 climb    prims=3 obj=0.000 best=38.964  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_fixed3_s2_c120] 120/120 climb    prims=3 obj=39.911 best=39.911
+{"run_id": "D6_finish_fixed3_s2_c120", "start": 38.964, "best_dof": 39.911, "best_nominal": 41.45, "kept": 1, "n_failed": 19, "n_free_fails": 20, "wall_s": 4621.6}

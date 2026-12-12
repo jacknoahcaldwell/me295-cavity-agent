@@ -1,0 +1,51 @@
+
+==== START 12-01 12:03:20 attempt 1
+[D5_greedy_s1]  1/48 init      pins=1 obj=0.220 best=0.220
+[D5_greedy_s1]  2/48 init      pins=1 obj=0.000 best=0.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1]  3/48 init      pins=1 obj=0.670 best=0.670
+[D5_greedy_s1]  4/48 init      pins=1 obj=0.870 best=0.870
+[D5_greedy_s1]  5/48 add       pins=2 obj=5.250 best=5.250
+[D5_greedy_s1]  6/48 climb     pins=2 obj=6.150 best=6.150
+[D5_greedy_s1]  7/48 climb     pins=2 obj=5.340 best=6.150
+[D5_greedy_s1]  8/48 climb     pins=2 obj=6.220 best=6.220
+[D5_greedy_s1]  9/48 climb     pins=2 obj=6.440 best=6.440
+[D5_greedy_s1] 10/48 climb     pins=2 obj=2.060 best=6.440
+[D5_greedy_s1] 11/48 climb     pins=2 obj=0.000 best=6.440  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 12/48 climb     pins=2 obj=3.360 best=6.440
+[D5_greedy_s1] 13/48 add       pins=3 obj=4.600 best=6.440
+[D5_greedy_s1] 14/48 climb     pins=3 obj=6.430 best=6.440
+[D5_greedy_s1] 15/48 climb     pins=3 obj=10.550 best=10.550
+[D5_greedy_s1] 16/48 climb     pins=3 obj=12.480 best=12.480
+[D5_greedy_s1] 17/48 climb     pins=3 obj=23.220 best=23.220
+[D5_greedy_s1] 18/48 climb     pins=3 obj=10.970 best=23.220
+[D5_greedy_s1] 19/48 climb     pins=3 obj=11.170 best=23.220
+[D5_greedy_s1] 20/48 climb     pins=3 obj=15.330 best=23.220
+[D5_greedy_s1] 21/48 add       pins=4 obj=14.960 best=23.220
+[D5_greedy_s1] 22/48 climb     pins=4 obj=7.560 best=23.220
+[D5_greedy_s1] 23/48 climb     pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 24/48 climb     pins=4 obj=11.340 best=23.220
+[D5_greedy_s1] 25/48 climb     pins=4 obj=14.770 best=23.220
+[D5_greedy_s1] 26/48 climb     pins=4 obj=12.120 best=23.220
+[D5_greedy_s1] 27/48 climb     pins=4 obj=17.890 best=23.220
+[D5_greedy_s1] 28/48 climb     pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 29/48 add       pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 30/48 climb     pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 31/48 climb     pins=4 obj=21.340 best=23.220
+[D5_greedy_s1] 32/48 climb     pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 33/48 climb     pins=4 obj=0.000 best=23.220  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 34/48 climb     pins=4 obj=14.640 best=23.220
+[D5_greedy_s1] 35/48 climb     pins=4 obj=17.230 best=23.220
+[D5_greedy_s1] 36/48 climb     pins=4 obj=23.380 best=23.380
+[D5_greedy_s1] 37/48 add       pins=5 obj=17.450 best=23.380
+[D5_greedy_s1] 38/48 climb     pins=5 obj=25.940 best=25.940
+[D5_greedy_s1] 39/48 climb     pins=5 obj=21.750 best=25.940
+[D5_greedy_s1] 40/48 climb     pins=5 obj=19.060 best=25.940
+[D5_greedy_s1] 41/48 climb     pins=5 obj=20.320 best=25.940
+[D5_greedy_s1] 42/48 climb     pins=5 obj=14.930 best=25.940
+[D5_greedy_s1] 43/48 climb     pins=5 obj=0.000 best=25.940  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 44/48 climb     pins=5 obj=0.000 best=25.940  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 45/48 add       pins=6 obj=19.250 best=25.940
+[D5_greedy_s1] 46/48 climb     pins=6 obj=0.000 best=25.940  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s1] 47/48 climb     pins=6 obj=18.600 best=25.940
+[D5_greedy_s1] 48/48 climb     pins=6 obj=0.000 best=25.940  FAILED: solver: NgException('Meshing failed!')
+{"run_id": "D5_greedy_s1", "best_dof": 25.94, "best_n_pins": 5, "n_failed": 12, "wall_s": 17542.7}

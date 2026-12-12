@@ -1,0 +1,78 @@
+{
+ "run_id": "F1_rand_s6",
+ "tol_mm": 0.15,
+ "copies": 6,
+ "designs": {
+  "76890ee140ede086": {
+   "objective": 46.57,
+   "structure": "grid 11x12 + rod x5, 3 rod, 1 bump, bump x6, 1 plate",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 42.913,
+     "nominal": 49.53,
+     "tracked": 31,
+     "eval_id": "8bddbb6b008f4688",
+     "n_dofs": 397899
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 32.158,
+     "nominal": 35.68,
+     "tracked": 26,
+     "eval_id": "321597ac03c59ddb",
+     "n_dofs": 415773
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 45.288,
+     "nominal": 46.48,
+     "tracked": 30,
+     "eval_id": "cd49759c0b8df127",
+     "n_dofs": 389511
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 46.431,
+     "nominal": 46.72,
+     "tracked": 30,
+     "eval_id": "d162041d5961291e",
+     "n_dofs": 398247
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 29.704,
+     "nominal": 35.44,
+     "tracked": 24,
+     "eval_id": "ec1165509a96a944",
+     "n_dofs": 423117
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 35.834,
+     "nominal": 45.61,
+     "tracked": 29,
+     "eval_id": "ccc1fb32f73db59b",
+     "n_dofs": 393429
+    }
+   ],
+   "n_ok": 6,
+   "mean": 38.721,
+   "sd": 7.111,
+   "min": 29.704,
+   "mean_failed_as_zero": 38.721
+  }
+ }
+}

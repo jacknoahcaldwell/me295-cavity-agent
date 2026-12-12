@@ -1,0 +1,9 @@
+
+==== START 12-01 11:28:28 attempt 1
+[D5_randstruct_s0_b6]  1/6 explore   pins=4 obj=45.030 best=45.030
+[D5_randstruct_s0_b6]  2/6 explore   pins=6 obj=0.000 best=45.030  FAILED: solver: ValueError('mesh too large for this machine: 358677 unknowns >
+[D5_randstruct_s0_b6]  3/6 explore   pins=6 obj=40.860 best=45.030
+[D5_randstruct_s0_b6]  4/6 explore   pins=4 obj=16.550 best=45.030
+[D5_randstruct_s0_b6]  5/6 explore   pins=3 obj=11.370 best=45.030
+[D5_randstruct_s0_b6]  6/6 explore   pins=4 obj=24.250 best=45.030
+{"run_id": "D5_randstruct_s0_b6", "best_dof": 45.03, "best_n_pins": 4, "n_failed": 1, "wall_s": 1072.5}

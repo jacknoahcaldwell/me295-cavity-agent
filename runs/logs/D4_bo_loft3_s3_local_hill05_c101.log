@@ -1,0 +1,17 @@
+
+==== START 11-28 19:21:16 attempt 1
+[D4_bo_loft3_s3_local_hill05_c101]  1/12 dof=12.670 sigma=0.050 
+[D4_bo_loft3_s3_local_hill05_c101]  2/12 dof=7.620 sigma=0.040 
+[D4_bo_loft3_s3_local_hill05_c101]  3/12 dof=19.620 sigma=0.032 ACCEPT
+   solver timed out after 20 min (killed)
+[D4_bo_loft3_s3_local_hill05_c101]  4/12 dof=0.000 sigma=0.048 
+   solver timed out after 20 min (killed)
+[D4_bo_loft3_s3_local_hill05_c101]  5/12 dof=0.000 sigma=0.038 
+[D4_bo_loft3_s3_local_hill05_c101]  6/12 dof=0.000 sigma=0.031 
+[D4_bo_loft3_s3_local_hill05_c101]  7/12 dof=6.210 sigma=0.025 
+[D4_bo_loft3_s3_local_hill05_c101]  8/12 dof=6.810 sigma=0.020 
+[D4_bo_loft3_s3_local_hill05_c101]  9/12 dof=18.930 sigma=0.016 
+[D4_bo_loft3_s3_local_hill05_c101] 10/12 dof=4.670 sigma=0.013 
+[D4_bo_loft3_s3_local_hill05_c101] 11/12 dof=19.360 sigma=0.010 
+[D4_bo_loft3_s3_local_hill05_c101] 12/12 dof=25.150 sigma=0.008 ACCEPT
+{"run_id": "D4_bo_loft3_s3_local_hill05_c101", "baseline_best_dof": 19.05, "best_dof": 25.15, "n_failed": 3, "wall_s": 2785.4}

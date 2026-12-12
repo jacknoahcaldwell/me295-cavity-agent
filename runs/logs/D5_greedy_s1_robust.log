@@ -1,0 +1,43 @@
+
+==== START 12-01 18:07:28 attempt 1
+   call  1  nominal   0.22  jitter mean   0.27  p10   0.18
+   call  3  nominal   0.67  jitter mean   0.73  p10   0.40
+   call  4  nominal   0.87  jitter mean   0.68  p10   0.50
+   call  5  nominal   5.25  jitter mean   5.46  p10   4.34
+   call  6  nominal   6.15  jitter mean   4.16  p10   2.33
+   call  7  nominal   5.34  jitter mean   4.10  p10   2.34
+   call  8  nominal   6.22  jitter mean   5.36  p10   4.69
+   call  9  nominal   6.44  jitter mean   4.98  p10   2.91
+   call 10  nominal   2.06  jitter mean   1.51  p10   1.19
+   call 12  nominal   3.36  jitter mean   2.70  p10   1.32
+   call 13  nominal   4.60  jitter mean   5.10  p10   4.55
+   call 14  nominal   6.43  jitter mean   4.11  p10   1.90
+   call 15  nominal  10.55  jitter mean   6.72  p10   3.57
+   call 16  nominal  12.48  jitter mean   8.65  p10   6.49
+   call 17  nominal  23.22  jitter mean  18.83  p10  14.71
+   call 18  nominal  10.97  jitter mean   7.78  p10   4.82
+   call 19  nominal  11.17  jitter mean   6.59  p10   3.94
+   call 20  nominal  15.33  jitter mean   9.22  p10   3.14
+   call 21  nominal  14.96  jitter mean  11.46  p10   8.23
+   call 22  nominal   7.56  jitter mean   7.96  p10   4.97
+   call 24  nominal  11.34  jitter mean   6.16  p10   2.29
+   call 25  nominal  14.77  jitter mean   9.95  p10   5.63
+   call 26  nominal  12.12  jitter mean   8.76  p10   3.14
+   call 27  nominal  17.89  jitter mean  18.66  p10  16.10
+   call 31  nominal  21.34  jitter mean  15.88  p10  10.23
+   call 34  nominal  14.64  jitter mean  11.39  p10   5.12
+   call 35  nominal  17.23  jitter mean  14.98  p10  11.38
+   call 36  nominal  23.38  jitter mean  20.59  p10  17.63
+   call 37  nominal  17.45  jitter mean  12.95  p10   6.74
+   call 38  nominal  25.94  jitter mean  21.66  p10  15.93
+   call 39  nominal  21.75  jitter mean  18.88  p10  13.57
+   call 40  nominal  19.06  jitter mean  16.32  p10  11.03
+   call 41  nominal  20.32  jitter mean  18.26  p10  15.32
+   call 42  nominal  14.93  jitter mean  13.96  p10  10.10
+   call 45  nominal  19.25  jitter mean  13.26  p10   8.58
+   call 47  nominal  18.60  jitter mean  17.37  p10  13.16
+   tolerance copy 0: 27.93
+   tolerance copy 1: 19.58
+   tolerance copy 2: 21.13
+   tolerance copy 3: 25.35
+{"run": "D5_greedy_s1", "nominal": 25.94, "jitter_mean": 21.662, "jitter_p10": 15.929, "robust_pick_i": 38, "robust_pick_mean": 21.662, "tolerance_mean": 23.498, "tolerance_min": 19.58}

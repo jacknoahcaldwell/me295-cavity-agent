@@ -1,0 +1,72 @@
+{
+ "run_id": "D4_bo_loft3_s4_local_hill05_c102",
+ "baseline": "D4_bo_loft3_s4",
+ "method": "hill",
+ "tag": "hill05",
+ "seed": 102,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 23.44,
+ "best_dof": 21.66,
+ "best": {
+  "i": 6,
+  "spec": {
+   "family": "loft",
+   "params": {
+    "sections": [
+     [
+      32.4398,
+      16.4484,
+      -0.5247,
+      4.3526,
+      64.1229
+     ],
+     [
+      24.4357,
+      25.7856,
+      -6.4754,
+      0.2993,
+      48.7991
+     ],
+     [
+      33.0501,
+      23.6744,
+      -0.2157,
+      -4.5498,
+      43.8532
+     ]
+    ]
+   }
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 21.66,
+  "n_resolvable": 12,
+  "n_trackable": 20,
+  "eval_id": "c2eca63bf6ba12be",
+  "seconds": 23.68,
+  "cached": false,
+  "mode": "hill",
+  "sigma": 0.01638,
+  "accepted": false
+ },
+ "best_so_far": [
+  12.22,
+  12.22,
+  12.22,
+  12.22,
+  12.22,
+  21.66,
+  21.66,
+  21.66,
+  21.66,
+  21.66,
+  21.66,
+  21.66
+ ],
+ "n_failed": 0,
+ "wall_s": 312.7,
+ "sigma0": 0.05,
+ "n_free": 15,
+ "n_total": 15
+}

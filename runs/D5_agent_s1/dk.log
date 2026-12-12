@@ -1,0 +1,69 @@
+== status
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 0, "post_r": 4, "post_len": 30}, {"type": "offaxis_post", "end": "top", "r_frac": 0.7, "angle_deg": 150, "post_r": 3, "post_len": 20}]}
+== check --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.55,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.6,"angle_deg":135,"post_r":3,"post_len":20},{"type":"offaxis_post","end":"bottom",
+== try --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.55,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.6,"angle_deg":135,"post_r":3,"post_len":20},{"type":"offaxis_post","end":"bottom","r
+[D5_agent_s1]  1/48 propose   pins=3 obj=6.820 best=6.820
+== check --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.55,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.6,"angle_deg":100,"post_r":3,"post_len":22},{"type":"offaxis_post","end":"bottom",
+== try --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.55,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.6,"angle_deg":100,"post_r":3,"post_len":22},{"type":"offaxis_post","end":"bottom","r
+[D5_agent_s1]  2/48 propose   pins=4 obj=8.560 best=8.560
+== check --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.75,"angle_deg":65,"post_r":2.5,"post_len":18},{"type":"offaxis_post","end":"bottom"
+== try --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.75,"angle_deg":65,"post_r":2.5,"post_len":18},{"type":"offaxis_post","end":"bottom","
+[D5_agent_s1]  3/48 propose   pins=6 obj=0.000 best=8.560  FAILED: solver: NgException('Meshing failed!')
+== check --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.7,"angle_deg":65,"post_r":2.5,"post_len":18},{"type":"offaxis_post","end":"bottom",
+== try --spec {"family":"frustum","params":{"r_bot":28,"r_top":22},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":3,"post_len":25},{"type":"offaxis_post","end":"top","r_frac":0.7,"angle_deg":65,"post_r":2.5,"post_len":18},{"type":"offaxis_post","end":"bottom","r
+[D5_agent_s1]  4/48 propose   pins=6 obj=8.800 best=8.800
+== climb --eval-id 7c5ba66764b1bfc0 --calls 6
+[D5_agent_s1]  5/48 climb     pins=4 obj=36.040 best=36.040
+[D5_agent_s1]  6/48 climb     pins=4 obj=15.770 best=36.040
+[D5_agent_s1]  7/48 climb     pins=4 obj=0.000 best=36.040  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1]  8/48 climb     pins=4 obj=24.150 best=36.040
+[D5_agent_s1]  9/48 climb     pins=4 obj=28.430 best=36.040
+[D5_agent_s1] 10/48 climb     pins=4 obj=17.500 best=36.040
+== show --eval-id 13161ccb64ad9057
+== show --eval-id ae7d6d8121db7f0c
+== check --spec {"family":"frustum","params":{"r_bot":28.8159,"r_top":21.7577},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5106,"angle_deg":357.8143,"post_r":2.8227,"post_len":25.8624},{"type":"offaxis_post","end":"top","r_frac":0.6961,"angle_deg":98.2769,"post_r":2.8869,"post_len":2
+== try --spec {"family":"frustum","params":{"r_bot":28.8159,"r_top":21.7577},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5106,"angle_deg":357.8143,"post_r":2.8227,"post_len":25.8624},{"type":"offaxis_post","end":"top","r_frac":0.6961,"angle_deg":98.2769,"post_r":2.8869,"post_len":25.
+[D5_agent_s1] 11/48 propose   pins=5 obj=26.330 best=36.040
+[D5_agent_s1] 12/48 climb     pins=5 obj=28.020 best=36.040
+[D5_agent_s1] 13/48 climb     pins=5 obj=0.000 best=36.040  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 14/48 climb     pins=5 obj=0.000 best=36.040  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 15/48 climb     pins=5 obj=0.000 best=36.040  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 16/48 climb     pins=5 obj=20.080 best=36.040
+== climb --eval-id c1c52544418493d7 --calls 10
+[D5_agent_s1] 17/48 climb     pins=4 obj=31.140 best=36.040
+[D5_agent_s1] 18/48 climb     pins=4 obj=16.090 best=36.040
+[D5_agent_s1] 19/48 climb     pins=4 obj=15.360 best=36.040
+[D5_agent_s1] 20/48 climb     pins=4 obj=40.110 best=40.110
+[D5_agent_s1] 21/48 climb     pins=4 obj=27.970 best=40.110
+[D5_agent_s1] 22/48 climb     pins=4 obj=43.830 best=43.830
+[D5_agent_s1] 23/48 climb     pins=4 obj=0.000 best=43.830  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 24/48 climb     pins=4 obj=26.690 best=43.830
+[D5_agent_s1] 25/48 climb     pins=4 obj=13.310 best=43.830
+[D5_agent_s1] 26/48 climb     pins=4 obj=0.000 best=43.830  FAILED: solver: NgException('Meshing failed!')
+== climb --eval-id add5f2a0ea6dcf99 --calls 12
+[D5_agent_s1] 27/48 climb     pins=4 obj=17.580 best=43.830
+[D5_agent_s1] 28/48 climb     pins=4 obj=16.970 best=43.830
+[D5_agent_s1] 29/48 climb     pins=4 obj=17.240 best=43.830
+[D5_agent_s1] 30/48 climb     pins=4 obj=0.000 best=43.830  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 31/48 climb     pins=4 obj=14.830 best=43.830
+[D5_agent_s1] 32/48 climb     pins=4 obj=36.350 best=43.830
+[D5_agent_s1] 33/48 climb     pins=4 obj=31.900 best=43.830
+[D5_agent_s1] 34/48 climb     pins=4 obj=23.010 best=43.830
+[D5_agent_s1] 35/48 climb     pins=4 obj=34.840 best=43.830
+[D5_agent_s1] 36/48 climb     pins=4 obj=39.740 best=43.830
+[D5_agent_s1] 37/48 climb     pins=4 obj=0.000 best=43.830  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 38/48 climb     pins=4 obj=24.840 best=43.830
+== show --eval-id a192975792c5f90e
+== climb --eval-id add5f2a0ea6dcf99 --calls 10
+[D5_agent_s1] 39/48 climb     pins=4 obj=13.170 best=43.830
+[D5_agent_s1] 40/48 climb     pins=4 obj=0.000 best=43.830  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s1] 41/48 climb     pins=4 obj=20.150 best=43.830
+[D5_agent_s1] 42/48 climb     pins=4 obj=33.240 best=43.830
+[D5_agent_s1] 43/48 climb     pins=4 obj=27.270 best=43.830
+[D5_agent_s1] 44/48 climb     pins=4 obj=26.270 best=43.830
+[D5_agent_s1] 45/48 climb     pins=4 obj=18.630 best=43.830
+[D5_agent_s1] 46/48 climb     pins=4 obj=30.660 best=43.830
+[D5_agent_s1] 47/48 climb     pins=4 obj=44.900 best=44.900
+[D5_agent_s1] 48/48 climb     pins=4 obj=0.000 best=44.900  FAILED: solver: NgException('Meshing failed!')
+== status
+== validate --decision {"decision":"deliver","diagnosis":"First solve (3 pins: 2 standing, 1 hanging) scored 6.82: 18 of 27 windows tracked, 9 dark; ambiguous_3d 0.8998 with same-height-ring twins 0.268 and max first azimuthal harmonic 0.2645; bottom height fifth 0.0; axial zones 0.00-0.08 and 0.92-1.0

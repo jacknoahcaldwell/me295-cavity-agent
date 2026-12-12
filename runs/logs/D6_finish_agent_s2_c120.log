@@ -1,0 +1,142 @@
+
+==== START 12-03 16:06:29 attempt 1
+[D6_finish_agent_s2_c120]  1/120 start    prims=6 obj=32.019 best=32.019
+[D6_finish_agent_s2_c120]  2/120 climb    prims=6 obj=21.276 best=32.019
+[D6_finish_agent_s2_c120]  3/120 climb    prims=6 obj=30.224 best=32.019
+[D6_finish_agent_s2_c120]  4/120 climb    prims=6 obj=31.006 best=32.019
+[D6_finish_agent_s2_c120]  5/120 climb    prims=6 obj=23.553 best=32.019
+[D6_finish_agent_s2_c120]  6/120 climb    prims=6 obj=17.631 best=32.019
+[D6_finish_agent_s2_c120]  7/120 climb    prims=6 obj=22.301 best=32.019
+[D6_finish_agent_s2_c120]  7/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (1 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_agent_s2_c120]  8/120 climb    prims=6 obj=16.452 best=32.019
+[D6_finish_agent_s2_c120]  9/120 climb    prims=6 obj=22.394 best=32.019
+[D6_finish_agent_s2_c120] 10/120 climb    prims=6 obj=27.159 best=32.019
+[D6_finish_agent_s2_c120] 11/120 climb    prims=6 obj=23.795 best=32.019
+[D6_finish_agent_s2_c120] 12/120 climb    prims=6 obj=30.098 best=32.019
+[D6_finish_agent_s2_c120] 12/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (2 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_agent_s2_c120] 13/120 climb    prims=6 obj=24.470 best=32.019
+[D6_finish_agent_s2_c120] 14/120 climb    prims=6 obj=27.613 best=32.019
+[D6_finish_agent_s2_c120] 14/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (3 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_agent_s2_c120] 15/120 climb    prims=6 obj=27.409 best=32.019
+[D6_finish_agent_s2_c120] 16/120 climb    prims=6 obj=27.708 best=32.019
+[D6_finish_agent_s2_c120] 17/120 climb    prims=6 obj=30.926 best=32.019
+[D6_finish_agent_s2_c120] 18/120 climb    prims=6 obj=20.117 best=32.019
+[D6_finish_agent_s2_c120] 18/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (4 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_agent_s2_c120] 18/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (5 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_agent_s2_c120] 19/120 climb    prims=6 obj=24.406 best=32.019
+   solver process crashed (exit 3221225477)
+[D6_finish_agent_s2_c120] 19/120 climb    prims=6 obj=0.000 best=32.019  FAILED, not charged (6 of 20): solver process crashed (exit 3221225477)
+[D6_finish_agent_s2_c120] 20/120 climb    prims=6 obj=33.974 best=33.974
+[D6_finish_agent_s2_c120] 21/120 climb    prims=6 obj=26.639 best=33.974
+[D6_finish_agent_s2_c120] 22/120 climb    prims=6 obj=22.532 best=33.974
+   solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 22/120 climb    prims=6 obj=0.000 best=33.974  FAILED, not charged (7 of 20): solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 23/120 climb    prims=6 obj=26.105 best=33.974
+[D6_finish_agent_s2_c120] 24/120 climb    prims=6 obj=23.908 best=33.974
+[D6_finish_agent_s2_c120] 25/120 climb    prims=6 obj=21.656 best=33.974
+[D6_finish_agent_s2_c120] 26/120 climb    prims=6 obj=29.086 best=33.974
+[D6_finish_agent_s2_c120] 27/120 climb    prims=6 obj=36.369 best=36.369
+[D6_finish_agent_s2_c120] 28/120 climb    prims=6 obj=23.756 best=36.369
+[D6_finish_agent_s2_c120] 29/120 climb    prims=6 obj=21.193 best=36.369
+[D6_finish_agent_s2_c120] 30/120 climb    prims=6 obj=25.737 best=36.369
+[D6_finish_agent_s2_c120] 31/120 climb    prims=6 obj=23.557 best=36.369
+[D6_finish_agent_s2_c120] 32/120 climb    prims=6 obj=31.758 best=36.369
+[D6_finish_agent_s2_c120] 33/120 climb    prims=6 obj=23.908 best=36.369
+[D6_finish_agent_s2_c120] 34/120 climb    prims=6 obj=32.539 best=36.369
+[D6_finish_agent_s2_c120] 35/120 climb    prims=6 obj=21.008 best=36.369
+[D6_finish_agent_s2_c120] 36/120 climb    prims=6 obj=24.904 best=36.369
+[D6_finish_agent_s2_c120] 37/120 climb    prims=6 obj=27.843 best=36.369
+[D6_finish_agent_s2_c120] 38/120 climb    prims=6 obj=27.002 best=36.369
+[D6_finish_agent_s2_c120] 39/120 climb    prims=6 obj=28.569 best=36.369
+[D6_finish_agent_s2_c120] 39/120 climb    prims=6 obj=0.000 best=36.369  FAILED, not charged (8 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_agent_s2_c120] 40/120 climb    prims=6 obj=24.752 best=36.369
+[D6_finish_agent_s2_c120] 41/120 climb    prims=6 obj=23.741 best=36.369
+[D6_finish_agent_s2_c120] 42/120 climb    prims=6 obj=25.688 best=36.369
+[D6_finish_agent_s2_c120] 43/120 climb    prims=6 obj=18.123 best=36.369
+[D6_finish_agent_s2_c120] 44/120 climb    prims=6 obj=22.249 best=36.369
+[D6_finish_agent_s2_c120] 45/120 climb    prims=6 obj=28.542 best=36.369
+[D6_finish_agent_s2_c120] 46/120 climb    prims=6 obj=27.832 best=36.369
+[D6_finish_agent_s2_c120] 47/120 climb    prims=6 obj=19.236 best=36.369
+[D6_finish_agent_s2_c120] 48/120 climb    prims=6 obj=22.883 best=36.369
+[D6_finish_agent_s2_c120] 49/120 climb    prims=6 obj=18.489 best=36.369
+   solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 49/120 climb    prims=6 obj=0.000 best=36.369  FAILED, not charged (9 of 20): solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 50/120 climb    prims=6 obj=24.570 best=36.369
+[D6_finish_agent_s2_c120] 51/120 climb    prims=6 obj=27.451 best=36.369
+[D6_finish_agent_s2_c120] 52/120 climb    prims=6 obj=25.824 best=36.369
+[D6_finish_agent_s2_c120] 53/120 climb    prims=6 obj=30.619 best=36.369
+[D6_finish_agent_s2_c120] 54/120 climb    prims=6 obj=28.529 best=36.369
+[D6_finish_agent_s2_c120] 55/120 climb    prims=6 obj=34.889 best=36.369
+[D6_finish_agent_s2_c120] 56/120 climb    prims=6 obj=21.765 best=36.369
+[D6_finish_agent_s2_c120] 57/120 climb    prims=6 obj=27.038 best=36.369
+[D6_finish_agent_s2_c120] 58/120 climb    prims=6 obj=23.888 best=36.369
+[D6_finish_agent_s2_c120] 59/120 climb    prims=6 obj=23.710 best=36.369
+[D6_finish_agent_s2_c120] 60/120 climb    prims=6 obj=30.171 best=36.369
+[D6_finish_agent_s2_c120] 61/120 climb    prims=6 obj=24.562 best=36.369
+[D6_finish_agent_s2_c120] 62/120 climb    prims=6 obj=15.896 best=36.369
+[D6_finish_agent_s2_c120] 63/120 climb    prims=6 obj=24.612 best=36.369
+   solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 63/120 climb    prims=6 obj=0.000 best=36.369  FAILED, not charged (10 of 20): solver process crashed (exit 3221226356)
+[D6_finish_agent_s2_c120] 64/120 climb    prims=6 obj=11.972 best=36.369
+[D6_finish_agent_s2_c120] 65/120 climb    prims=6 obj=25.144 best=36.369
+[D6_finish_agent_s2_c120] 66/120 climb    prims=6 obj=22.458 best=36.369
+[D6_finish_agent_s2_c120] 67/120 climb    prims=6 obj=28.340 best=36.369
+[D6_finish_agent_s2_c120] 67/120 climb    prims=6 obj=0.000 best=36.369  FAILED, not charged (11 of 20): solver: NgException('Meshing failed!')
+[D6_finish_agent_s2_c120] 68/120 climb    prims=6 obj=18.894 best=36.369
+[D6_finish_agent_s2_c120] 69/120 climb    prims=6 obj=12.059 best=36.369
+[D6_finish_agent_s2_c120] 70/120 climb    prims=6 obj=23.346 best=36.369
+[D6_finish_agent_s2_c120] 71/120 climb    prims=6 obj=19.678 best=36.369
+[D6_finish_agent_s2_c120] 72/120 climb    prims=6 obj=27.381 best=36.369
+[D6_finish_agent_s2_c120] 73/120 climb    prims=6 obj=24.951 best=36.369
+[D6_finish_agent_s2_c120] 74/120 climb    prims=6 obj=29.731 best=36.369
+   solver process crashed (exit 3221225477)
+[D6_finish_agent_s2_c120] 74/120 climb    prims=6 obj=0.000 best=36.369  FAILED, not charged (12 of 20): solver process crashed (exit 3221225477)
+[D6_finish_agent_s2_c120] 75/120 climb    prims=6 obj=25.499 best=36.369
+[D6_finish_agent_s2_c120] 76/120 climb    prims=6 obj=20.829 best=36.369
+[D6_finish_agent_s2_c120] 77/120 climb    prims=6 obj=24.534 best=36.369
+[D6_finish_agent_s2_c120] 78/120 climb    prims=6 obj=33.446 best=36.369
+[D6_finish_agent_s2_c120] 79/120 climb    prims=6 obj=14.132 best=36.369
+[D6_finish_agent_s2_c120] 80/120 climb    prims=6 obj=19.438 best=36.369
+[D6_finish_agent_s2_c120] 81/120 climb    prims=6 obj=30.323 best=36.369
+[D6_finish_agent_s2_c120] 82/120 climb    prims=6 obj=20.289 best=36.369
+[D6_finish_agent_s2_c120] 83/120 climb    prims=6 obj=26.733 best=36.369
+[D6_finish_agent_s2_c120] 84/120 climb    prims=6 obj=21.598 best=36.369
+[D6_finish_agent_s2_c120] 85/120 climb    prims=6 obj=28.002 best=36.369
+[D6_finish_agent_s2_c120] 86/120 climb    prims=6 obj=31.881 best=36.369
+[D6_finish_agent_s2_c120] 87/120 climb    prims=6 obj=29.824 best=36.369
+[D6_finish_agent_s2_c120] 88/120 climb    prims=6 obj=20.292 best=36.369
+[D6_finish_agent_s2_c120] 89/120 climb    prims=6 obj=27.812 best=36.369
+[D6_finish_agent_s2_c120] 90/120 climb    prims=6 obj=24.516 best=36.369
+[D6_finish_agent_s2_c120] 91/120 climb    prims=6 obj=36.385 best=36.385
+[D6_finish_agent_s2_c120] 92/120 climb    prims=6 obj=26.874 best=36.385
+[D6_finish_agent_s2_c120] 93/120 climb    prims=6 obj=30.912 best=36.385
+[D6_finish_agent_s2_c120] 94/120 climb    prims=6 obj=34.644 best=36.385
+[D6_finish_agent_s2_c120] 95/120 climb    prims=6 obj=27.681 best=36.385
+[D6_finish_agent_s2_c120] 96/120 climb    prims=6 obj=32.658 best=36.385
+[D6_finish_agent_s2_c120] 97/120 climb    prims=6 obj=27.134 best=36.385
+[D6_finish_agent_s2_c120] 98/120 climb    prims=6 obj=28.932 best=36.385
+[D6_finish_agent_s2_c120] 99/120 climb    prims=6 obj=25.802 best=36.385
+[D6_finish_agent_s2_c120] 100/120 climb    prims=6 obj=21.996 best=36.385
+[D6_finish_agent_s2_c120] 101/120 climb    prims=6 obj=25.522 best=36.385
+[D6_finish_agent_s2_c120] 102/120 climb    prims=6 obj=27.924 best=36.385
+[D6_finish_agent_s2_c120] 103/120 climb    prims=6 obj=21.367 best=36.385
+[D6_finish_agent_s2_c120] 104/120 climb    prims=6 obj=19.106 best=36.385
+[D6_finish_agent_s2_c120] 105/120 climb    prims=6 obj=27.317 best=36.385
+[D6_finish_agent_s2_c120] 105/120 climb    prims=6 obj=0.000 best=36.385  FAILED, not charged (13 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_agent_s2_c120] 106/120 climb    prims=6 obj=37.944 best=37.944
+[D6_finish_agent_s2_c120] 107/120 climb    prims=6 obj=12.383 best=37.944
+[D6_finish_agent_s2_c120] 108/120 climb    prims=6 obj=24.353 best=37.944
+[D6_finish_agent_s2_c120] 109/120 climb    prims=6 obj=24.163 best=37.944
+[D6_finish_agent_s2_c120] 109/120 climb    prims=6 obj=0.000 best=37.944  FAILED, not charged (14 of 20): solver: NgException('Meshing failed!')
+[D6_finish_agent_s2_c120] 110/120 climb    prims=6 obj=25.716 best=37.944
+[D6_finish_agent_s2_c120] 111/120 climb    prims=6 obj=34.016 best=37.944
+[D6_finish_agent_s2_c120] 112/120 climb    prims=6 obj=27.097 best=37.944
+[D6_finish_agent_s2_c120] 113/120 climb    prims=6 obj=21.707 best=37.944
+[D6_finish_agent_s2_c120] 114/120 climb    prims=6 obj=21.041 best=37.944
+[D6_finish_agent_s2_c120] 115/120 climb    prims=6 obj=29.957 best=37.944
+[D6_finish_agent_s2_c120] 116/120 climb    prims=6 obj=28.404 best=37.944
+[D6_finish_agent_s2_c120] 117/120 climb    prims=6 obj=37.331 best=37.944
+[D6_finish_agent_s2_c120] 118/120 climb    prims=6 obj=24.245 best=37.944
+[D6_finish_agent_s2_c120] 119/120 climb    prims=6 obj=23.941 best=37.944
+[D6_finish_agent_s2_c120] 120/120 climb    prims=6 obj=33.197 best=37.944
+{"run_id": "D6_finish_agent_s2_c120", "start": 32.019, "best_dof": 37.944, "best_nominal": 41.02, "kept": 4, "n_failed": 0, "n_free_fails": 14, "wall_s": 6879.6}

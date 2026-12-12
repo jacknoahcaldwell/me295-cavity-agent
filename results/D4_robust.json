@@ -1,0 +1,994 @@
+{
+ "s0.002_n32": {
+  "01d881f8f0955466": {
+   "nominal": 23.8,
+   "mean": 13.129,
+   "p10": 8.48,
+   "min": 7.06,
+   "max": 23.8,
+   "tracked_nominal": 24,
+   "tracked_mean": 21.06
+  },
+  "0274e915a273fcb5": {
+   "nominal": 48.84,
+   "mean": 31.709,
+   "p10": 18.049,
+   "min": 12.46,
+   "max": 47.15,
+   "tracked_nominal": 29,
+   "tracked_mean": 24.84
+  },
+  "033c73be864dc06d": {
+   "nominal": 45.31,
+   "mean": 37.138,
+   "p10": 29.193,
+   "min": 23.57,
+   "max": 50.85,
+   "tracked_nominal": 27,
+   "tracked_mean": 24.97
+  },
+  "087c456b65e7edbb": {
+   "nominal": 39.02,
+   "mean": 31.788,
+   "p10": 20.872,
+   "min": 20.37,
+   "max": 39.3,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.19
+  },
+  "08fc085d80d2dc6e": {
+   "nominal": 35.95,
+   "mean": 29.827,
+   "p10": 23.177,
+   "min": 19.33,
+   "max": 36.09,
+   "tracked_nominal": 27,
+   "tracked_mean": 25.09
+  },
+  "0915f546f58acf71": {
+   "nominal": 13.46,
+   "mean": 3.825,
+   "p10": 1.04,
+   "min": 0.54,
+   "max": 12.29,
+   "tracked_nominal": 20,
+   "tracked_mean": 17.72
+  },
+  "0b0a7725e317e2ef": {
+   "nominal": 42.79,
+   "mean": 38.453,
+   "p10": 34.143,
+   "min": 27.15,
+   "max": 46.44,
+   "tracked_nominal": 27,
+   "tracked_mean": 26.0
+  },
+  "0ba2bffa04b704e0": {
+   "nominal": 29.8,
+   "mean": 18.989,
+   "p10": 14.01,
+   "min": 11.99,
+   "max": 29.71,
+   "tracked_nominal": 24,
+   "tracked_mean": 21.88
+  },
+  "0d6f465fe816e87b": {
+   "nominal": 42.09,
+   "mean": 33.127,
+   "p10": 24.262,
+   "min": 22.7,
+   "max": 43.03,
+   "tracked_nominal": 28,
+   "tracked_mean": 26.16
+  },
+  "0da4cf1009d7bffe": {
+   "nominal": 41.51,
+   "mean": 33.589,
+   "p10": 22.608,
+   "min": 21.3,
+   "max": 41.56,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.69
+  },
+  "0ebd97f81f61a111": {
+   "nominal": 34.09,
+   "mean": 24.797,
+   "p10": 18.743,
+   "min": 13.86,
+   "max": 39.21,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.28
+  },
+  "0f6f50af9a6e824a": {
+   "nominal": 39.29,
+   "mean": 30.572,
+   "p10": 23.272,
+   "min": 18.2,
+   "max": 39.29,
+   "tracked_nominal": 25,
+   "tracked_mean": 22.97
+  },
+  "108e68066e3c7d76": {
+   "nominal": 18.62,
+   "mean": 12.639,
+   "p10": 7.09,
+   "min": 0.76,
+   "max": 18.75,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.84
+  },
+  "13aa254fcf355a3a": {
+   "nominal": 33.0,
+   "mean": 27.157,
+   "p10": 20.016,
+   "min": 10.44,
+   "max": 34.09,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.97
+  },
+  "19baab07be7afca9": {
+   "nominal": 25.8,
+   "mean": 19.299,
+   "p10": 2.74,
+   "min": 0.13,
+   "max": 25.98,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.97
+  },
+  "1d34f3e1e83b5178": {
+   "nominal": 13.51,
+   "mean": 7.016,
+   "p10": 2.096,
+   "min": 0.94,
+   "max": 17.46,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.22
+  },
+  "2493e28e497865a4": {
+   "nominal": 13.2,
+   "mean": 9.845,
+   "p10": 4.305,
+   "min": 1.75,
+   "max": 19.93,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.78
+  },
+  "255401c404011a3e": {
+   "nominal": 29.67,
+   "mean": 27.263,
+   "p10": 19.815,
+   "min": 15.3,
+   "max": 39.16,
+   "tracked_nominal": 24,
+   "tracked_mean": 23.31
+  },
+  "292c0359e0dca378": {
+   "nominal": 23.46,
+   "mean": 20.322,
+   "p10": 11.984,
+   "min": 8.15,
+   "max": 23.59,
+   "tracked_nominal": 22,
+   "tracked_mean": 21.44
+  },
+  "2b92c18cbb0605a6": {
+   "nominal": 38.99,
+   "mean": 37.55,
+   "p10": 33.813,
+   "min": 29.54,
+   "max": 39.23,
+   "tracked_nominal": 26,
+   "tracked_mean": 25.59
+  },
+  "2c06f9937c58857c": {
+   "nominal": 23.23,
+   "mean": 11.642,
+   "p10": 5.575,
+   "min": 2.11,
+   "max": 21.61,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.12
+  },
+  "3094e80fbee4d7d5": {
+   "nominal": 18.0,
+   "mean": 12.874,
+   "p10": 2.416,
+   "min": 0.67,
+   "max": 24.96,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.62
+  },
+  "3459be1b6e88214e": {
+   "nominal": 18.6,
+   "mean": 9.375,
+   "p10": 0.04,
+   "min": 0.0,
+   "max": 18.74,
+   "tracked_nominal": 21,
+   "tracked_mean": 18.78
+  },
+  "34cbc71c6b360051": {
+   "nominal": 37.81,
+   "mean": 31.067,
+   "p10": 24.336,
+   "min": 16.3,
+   "max": 41.04,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.25
+  },
+  "353a2f7220523125": {
+   "nominal": 33.63,
+   "mean": 33.363,
+   "p10": 25.253,
+   "min": 23.98,
+   "max": 39.84,
+   "tracked_nominal": 23,
+   "tracked_mean": 23.16
+  },
+  "35c64d580b140421": {
+   "nominal": 34.64,
+   "mean": 29.131,
+   "p10": 23.413,
+   "min": 18.21,
+   "max": 34.64,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.97
+  },
+  "3b00c8fa5bdd7967": {
+   "nominal": 33.49,
+   "mean": 27.566,
+   "p10": 19.961,
+   "min": 13.07,
+   "max": 33.49,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.59
+  },
+  "3b244e4f00c6e6c3": {
+   "nominal": 36.43,
+   "mean": 26.305,
+   "p10": 18.859,
+   "min": 10.72,
+   "max": 36.43,
+   "tracked_nominal": 25,
+   "tracked_mean": 22.47
+  },
+  "3c0da588726fe8c6": {
+   "nominal": 25.15,
+   "mean": 22.013,
+   "p10": 16.445,
+   "min": 3.65,
+   "max": 25.28,
+   "tracked_nominal": 21,
+   "tracked_mean": 20.44
+  },
+  "3d043522a6da1ab9": {
+   "nominal": 11.29,
+   "mean": 4.975,
+   "p10": 0.517,
+   "min": 0.09,
+   "max": 11.2,
+   "tracked_nominal": 19,
+   "tracked_mean": 17.25
+  },
+  "3fba45d9f5ec7c4b": {
+   "nominal": 35.79,
+   "mean": 28.962,
+   "p10": 20.944,
+   "min": 9.01,
+   "max": 41.49,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.56
+  },
+  "3fc1ff4dcbde28e2": {
+   "nominal": 29.04,
+   "mean": 17.703,
+   "p10": 9.21,
+   "min": 5.95,
+   "max": 29.08,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.28
+  },
+  "41e7818c7574a174": {
+   "nominal": 35.23,
+   "mean": 20.082,
+   "p10": 8.891,
+   "min": 1.92,
+   "max": 35.23,
+   "tracked_nominal": 23,
+   "tracked_mean": 20.22
+  },
+  "44a46c9ffe4321f1": {
+   "nominal": 42.19,
+   "mean": 30.023,
+   "p10": 18.204,
+   "min": 14.45,
+   "max": 48.9,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.09
+  },
+  "45544db069eae0f5": {
+   "nominal": 38.46,
+   "mean": 31.361,
+   "p10": 26.995,
+   "min": 20.29,
+   "max": 38.46,
+   "tracked_nominal": 23,
+   "tracked_mean": 21.56
+  },
+  "459fe13b558956e3": {
+   "nominal": 28.16,
+   "mean": 18.576,
+   "p10": 12.649,
+   "min": 7.83,
+   "max": 28.11,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.31
+  },
+  "460da3cc3cc431a9": {
+   "nominal": 27.47,
+   "mean": 16.902,
+   "p10": 8.1,
+   "min": 1.79,
+   "max": 27.52,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.38
+  },
+  "4725e44cb5517ab7": {
+   "nominal": 42.74,
+   "mean": 34.235,
+   "p10": 27.452,
+   "min": 25.02,
+   "max": 42.74,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.34
+  },
+  "4d0ac46c1064ba0c": {
+   "nominal": 34.24,
+   "mean": 24.029,
+   "p10": 14.475,
+   "min": 11.16,
+   "max": 36.64,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.03
+  },
+  "4ea6cd179456bd94": {
+   "nominal": 36.53,
+   "mean": 26.282,
+   "p10": 16.944,
+   "min": 10.36,
+   "max": 36.53,
+   "tracked_nominal": 26,
+   "tracked_mean": 22.78
+  },
+  "4edbf1af140f857b": {
+   "nominal": 16.68,
+   "mean": 9.694,
+   "p10": 2.37,
+   "min": 0.18,
+   "max": 16.82,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.94
+  },
+  "50989560064f1e95": {
+   "nominal": 30.45,
+   "mean": 24.565,
+   "p10": 18.147,
+   "min": 14.81,
+   "max": 30.45,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.16
+  },
+  "54abee93d1a519cc": {
+   "nominal": 32.02,
+   "mean": 29.35,
+   "p10": 23.055,
+   "min": 14.22,
+   "max": 38.96,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.78
+  },
+  "554914585efec454": {
+   "nominal": 45.63,
+   "mean": 37.451,
+   "p10": 33.384,
+   "min": 19.45,
+   "max": 45.68,
+   "tracked_nominal": 28,
+   "tracked_mean": 26.0
+  },
+  "55ae93f9dcc2620f": {
+   "nominal": 36.83,
+   "mean": 24.269,
+   "p10": 17.737,
+   "min": 10.31,
+   "max": 34.48,
+   "tracked_nominal": 25,
+   "tracked_mean": 22.12
+  },
+  "5791a64d6ab9b315": {
+   "nominal": 12.41,
+   "mean": 4.199,
+   "p10": 0.81,
+   "min": 0.09,
+   "max": 17.34,
+   "tracked_nominal": 20,
+   "tracked_mean": 17.97
+  },
+  "58c9d7ec7df6a09a": {
+   "nominal": 39.92,
+   "mean": 29.37,
+   "p10": 20.268,
+   "min": 12.44,
+   "max": 40.43,
+   "tracked_nominal": 25,
+   "tracked_mean": 22.88
+  },
+  "5a09fa3ace221653": {
+   "nominal": 39.42,
+   "mean": 33.962,
+   "p10": 26.543,
+   "min": 15.0,
+   "max": 44.64,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.66
+  },
+  "5e130cf2691c2505": {
+   "nominal": 42.4,
+   "mean": 33.287,
+   "p10": 25.799,
+   "min": 16.33,
+   "max": 43.67,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.34
+  },
+  "5f4e2075439b6b2f": {
+   "nominal": 23.44,
+   "mean": 16.604,
+   "p10": 10.13,
+   "min": 3.44,
+   "max": 23.53,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.91
+  },
+  "632e116c90f554ef": {
+   "nominal": 26.5,
+   "mean": 12.94,
+   "p10": 6.065,
+   "min": 3.8,
+   "max": 26.37,
+   "tracked_nominal": 20,
+   "tracked_mean": 17.75
+  },
+  "67aae84699e9ce9a": {
+   "nominal": 36.47,
+   "mean": 20.405,
+   "p10": 13.648,
+   "min": 10.39,
+   "max": 31.74,
+   "tracked_nominal": 26,
+   "tracked_mean": 22.09
+  },
+  "688bed1a78117f44": {
+   "nominal": 18.69,
+   "mean": 14.864,
+   "p10": 10.04,
+   "min": 3.56,
+   "max": 20.67,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.97
+  },
+  "692f39a937b186a4": {
+   "nominal": 34.51,
+   "mean": 21.937,
+   "p10": 13.457,
+   "min": 9.33,
+   "max": 32.58,
+   "tracked_nominal": 25,
+   "tracked_mean": 21.69
+  },
+  "6a1d7f408a8912e9": {
+   "nominal": 27.01,
+   "mean": 25.204,
+   "p10": 20.525,
+   "min": 15.88,
+   "max": 32.64,
+   "tracked_nominal": 22,
+   "tracked_mean": 21.94
+  },
+  "6b242d264417845f": {
+   "nominal": 21.42,
+   "mean": 13.582,
+   "p10": 5.356,
+   "min": 4.28,
+   "max": 22.09,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.66
+  },
+  "6bc9d302aa95d4f3": {
+   "nominal": 37.54,
+   "mean": 32.163,
+   "p10": 25.46,
+   "min": 24.02,
+   "max": 40.5,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.69
+  },
+  "6c3d557ff73a224f": {
+   "nominal": 32.3,
+   "mean": 21.956,
+   "p10": 15.54,
+   "min": 10.58,
+   "max": 31.54,
+   "tracked_nominal": 24,
+   "tracked_mean": 21.91
+  },
+  "6c59bf532d86965c": {
+   "nominal": 32.75,
+   "mean": 31.803,
+   "p10": 28.185,
+   "min": 23.33,
+   "max": 32.89,
+   "tracked_nominal": 23,
+   "tracked_mean": 22.81
+  },
+  "6e79a621c0434443": {
+   "nominal": 31.32,
+   "mean": 20.551,
+   "p10": 13.919,
+   "min": 9.18,
+   "max": 32.81,
+   "tracked_nominal": 23,
+   "tracked_mean": 20.91
+  },
+  "6f94844d38bf11a8": {
+   "nominal": 38.3,
+   "mean": 34.228,
+   "p10": 28.284,
+   "min": 22.54,
+   "max": 38.44,
+   "tracked_nominal": 24,
+   "tracked_mean": 23.19
+  },
+  "705b481b8f5946ac": {
+   "nominal": 24.7,
+   "mean": 12.694,
+   "p10": 7.813,
+   "min": 3.71,
+   "max": 24.7,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.28
+  },
+  "71aaf9b4fa630ebc": {
+   "nominal": 23.32,
+   "mean": 18.772,
+   "p10": 14.01,
+   "min": 13.92,
+   "max": 23.63,
+   "tracked_nominal": 22,
+   "tracked_mean": 21.47
+  },
+  "7291f99ee2dfd238": {
+   "nominal": 33.74,
+   "mean": 19.901,
+   "p10": 10.335,
+   "min": 5.93,
+   "max": 33.92,
+   "tracked_nominal": 23,
+   "tracked_mean": 20.03
+  },
+  "7544ad2e8837c084": {
+   "nominal": 34.86,
+   "mean": 31.764,
+   "p10": 26.6,
+   "min": 22.88,
+   "max": 38.83,
+   "tracked_nominal": 26,
+   "tracked_mean": 25.22
+  },
+  "7f16f771cec38fec": {
+   "nominal": 40.14,
+   "mean": 29.54,
+   "p10": 21.132,
+   "min": 17.71,
+   "max": 44.27,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.44
+  },
+  "7fb39c9b2416d43e": {
+   "nominal": 17.1,
+   "mean": 10.882,
+   "p10": 2.343,
+   "min": 1.97,
+   "max": 22.69,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.91
+  },
+  "8757f00cc0b68f66": {
+   "nominal": 41.72,
+   "mean": 35.424,
+   "p10": 28.046,
+   "min": 22.01,
+   "max": 41.72,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.31
+  },
+  "8a1f73b997517861": {
+   "nominal": 33.03,
+   "mean": 21.564,
+   "p10": 15.103,
+   "min": 12.45,
+   "max": 33.07,
+   "tracked_nominal": 24,
+   "tracked_mean": 21.44
+  },
+  "8bf03a7eb06421df": {
+   "nominal": 18.75,
+   "mean": 10.218,
+   "p10": 3.324,
+   "min": 1.03,
+   "max": 18.75,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.34
+  },
+  "97155746725bfa22": {
+   "nominal": 42.28,
+   "mean": 34.308,
+   "p10": 27.547,
+   "min": 24.65,
+   "max": 44.62,
+   "tracked_nominal": 28,
+   "tracked_mean": 26.06
+  },
+  "9832e1fc0199d89b": {
+   "nominal": 30.86,
+   "mean": 27.189,
+   "p10": 22.316,
+   "min": 17.8,
+   "max": 35.83,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.75
+  },
+  "9d8b2913ae106b94": {
+   "nominal": 28.95,
+   "mean": 20.824,
+   "p10": 16.149,
+   "min": 12.72,
+   "max": 25.45,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.12
+  },
+  "9e1779016f94a168": {
+   "nominal": 21.4,
+   "mean": 11.608,
+   "p10": 3.686,
+   "min": 0.9,
+   "max": 21.44,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.16
+  },
+  "9f6e80d148016e38": {
+   "nominal": 23.58,
+   "mean": 14.199,
+   "p10": 6.679,
+   "min": 1.03,
+   "max": 23.67,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.47
+  },
+  "a4018e1308494155": {
+   "nominal": 26.91,
+   "mean": 11.384,
+   "p10": 1.844,
+   "min": 1.61,
+   "max": 26.95,
+   "tracked_nominal": 22,
+   "tracked_mean": 19.84
+  },
+  "a8b74c68e43176d0": {
+   "nominal": 22.76,
+   "mean": 11.83,
+   "p10": 1.728,
+   "min": 0.27,
+   "max": 26.68,
+   "tracked_nominal": 21,
+   "tracked_mean": 17.62
+  },
+  "ab277363bea3d7e9": {
+   "nominal": 19.05,
+   "mean": 12.382,
+   "p10": 5.699,
+   "min": 3.99,
+   "max": 24.29,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.81
+  },
+  "abbed29821ba5829": {
+   "nominal": 14.38,
+   "mean": 8.31,
+   "p10": 3.029,
+   "min": 0.9,
+   "max": 14.42,
+   "tracked_nominal": 21,
+   "tracked_mean": 18.91
+  },
+  "ae1fdeaa4ed41510": {
+   "nominal": 13.32,
+   "mean": 11.818,
+   "p10": 7.935,
+   "min": 2.05,
+   "max": 13.41,
+   "tracked_nominal": 20,
+   "tracked_mean": 19.62
+  },
+  "af918f00d76602e8": {
+   "nominal": 36.8,
+   "mean": 31.151,
+   "p10": 25.013,
+   "min": 16.78,
+   "max": 36.85,
+   "tracked_nominal": 23,
+   "tracked_mean": 21.59
+  },
+  "b075424b58eaa30c": {
+   "nominal": 36.1,
+   "mean": 25.555,
+   "p10": 18.389,
+   "min": 14.73,
+   "max": 40.52,
+   "tracked_nominal": 26,
+   "tracked_mean": 22.84
+  },
+  "b2853ce32adfd61b": {
+   "nominal": 13.89,
+   "mean": 8.741,
+   "p10": 3.602,
+   "min": 1.21,
+   "max": 20.01,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.66
+  },
+  "b34877ac77ac79a3": {
+   "nominal": 36.04,
+   "mean": 26.715,
+   "p10": 19.101,
+   "min": 12.04,
+   "max": 36.09,
+   "tracked_nominal": 25,
+   "tracked_mean": 22.62
+  },
+  "b712f3dd455bc72a": {
+   "nominal": 40.9,
+   "mean": 25.136,
+   "p10": 15.245,
+   "min": 9.3,
+   "max": 37.25,
+   "tracked_nominal": 28,
+   "tracked_mean": 24.31
+  },
+  "b92e4fb9a0404f4b": {
+   "nominal": 36.49,
+   "mean": 29.391,
+   "p10": 21.413,
+   "min": 17.73,
+   "max": 36.49,
+   "tracked_nominal": 27,
+   "tracked_mean": 25.12
+  },
+  "c16304d3a82c4fb5": {
+   "nominal": 12.27,
+   "mean": 5.161,
+   "p10": 1.548,
+   "min": 0.67,
+   "max": 12.27,
+   "tracked_nominal": 17,
+   "tracked_mean": 15.41
+  },
+  "c2eca63bf6ba12be": {
+   "nominal": 21.66,
+   "mean": 17.103,
+   "p10": 8.088,
+   "min": 2.83,
+   "max": 21.79,
+   "tracked_nominal": 20,
+   "tracked_mean": 19.22
+  },
+  "c6f5a3e026ba7ddc": {
+   "nominal": 38.15,
+   "mean": 35.366,
+   "p10": 30.221,
+   "min": 27.22,
+   "max": 43.45,
+   "tracked_nominal": 25,
+   "tracked_mean": 24.75
+  },
+  "c9af722e5d95fd28": {
+   "nominal": 42.65,
+   "mean": 37.62,
+   "p10": 32.874,
+   "min": 28.72,
+   "max": 44.04,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.66
+  },
+  "cb3a89fb4c63ac51": {
+   "nominal": 21.28,
+   "mean": 11.522,
+   "p10": 5.458,
+   "min": 2.43,
+   "max": 21.19,
+   "tracked_nominal": 20,
+   "tracked_mean": 18.16
+  },
+  "cc981a809101a503": {
+   "nominal": 17.43,
+   "mean": 14.749,
+   "p10": 9.707,
+   "min": 6.53,
+   "max": 17.57,
+   "tracked_nominal": 21,
+   "tracked_mean": 20.75
+  },
+  "cdb93421763fceb7": {
+   "nominal": 19.69,
+   "mean": 14.057,
+   "p10": 6.16,
+   "min": 2.29,
+   "max": 19.82,
+   "tracked_nominal": 22,
+   "tracked_mean": 21.12
+  },
+  "d0d39b221f45a85f": {
+   "nominal": 21.89,
+   "mean": 14.592,
+   "p10": 5.722,
+   "min": 1.35,
+   "max": 27.32,
+   "tracked_nominal": 23,
+   "tracked_mean": 21.31
+  },
+  "d1527c97b2b215bd": {
+   "nominal": 26.44,
+   "mean": 13.975,
+   "p10": 6.31,
+   "min": 0.04,
+   "max": 26.44,
+   "tracked_nominal": 23,
+   "tracked_mean": 20.25
+  },
+  "d7515190c4343b59": {
+   "nominal": 44.26,
+   "mean": 37.942,
+   "p10": 28.326,
+   "min": 21.44,
+   "max": 44.4,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.72
+  },
+  "d82ce5309ba0b11f": {
+   "nominal": 40.59,
+   "mean": 34.704,
+   "p10": 25.038,
+   "min": 18.12,
+   "max": 44.74,
+   "tracked_nominal": 27,
+   "tracked_mean": 25.47
+  },
+  "d9ae397469ce1676": {
+   "nominal": 42.34,
+   "mean": 31.245,
+   "p10": 23.334,
+   "min": 18.92,
+   "max": 38.88,
+   "tracked_nominal": 26,
+   "tracked_mean": 23.41
+  },
+  "db0f33cf2976c165": {
+   "nominal": 41.13,
+   "mean": 36.243,
+   "p10": 34.22,
+   "min": 19.13,
+   "max": 41.13,
+   "tracked_nominal": 25,
+   "tracked_mean": 24.06
+  },
+  "dbff5647833487f1": {
+   "nominal": 35.52,
+   "mean": 29.388,
+   "p10": 20.925,
+   "min": 17.96,
+   "max": 39.07,
+   "tracked_nominal": 27,
+   "tracked_mean": 25.59
+  },
+  "dc8d2f478ceed8b7": {
+   "nominal": 14.15,
+   "mean": 8.936,
+   "p10": 3.625,
+   "min": 2.82,
+   "max": 16.52,
+   "tracked_nominal": 19,
+   "tracked_mean": 17.62
+  },
+  "e86c6dbb5b453a98": {
+   "nominal": 16.41,
+   "mean": 10.598,
+   "p10": 6.552,
+   "min": 1.3,
+   "max": 16.54,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.88
+  },
+  "ea6e9ca3b4058058": {
+   "nominal": 32.17,
+   "mean": 21.154,
+   "p10": 11.584,
+   "min": 5.02,
+   "max": 32.26,
+   "tracked_nominal": 23,
+   "tracked_mean": 21.16
+  },
+  "ecbd0b56dddf2521": {
+   "nominal": 32.58,
+   "mean": 26.985,
+   "p10": 21.059,
+   "min": 16.77,
+   "max": 36.21,
+   "tracked_nominal": 26,
+   "tracked_mean": 24.62
+  },
+  "edf46bc4fdca91a9": {
+   "nominal": 36.02,
+   "mean": 28.837,
+   "p10": 21.755,
+   "min": 15.7,
+   "max": 36.17,
+   "tracked_nominal": 25,
+   "tracked_mean": 23.5
+  },
+  "f262cfa2b638ca36": {
+   "nominal": 20.31,
+   "mean": 15.027,
+   "p10": 7.34,
+   "min": 4.68,
+   "max": 20.4,
+   "tracked_nominal": 22,
+   "tracked_mean": 20.97
+  },
+  "f31850352e07bbbf": {
+   "nominal": 28.13,
+   "mean": 19.837,
+   "p10": 11.752,
+   "min": 7.39,
+   "max": 38.71,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.5
+  },
+  "f36272e84097c935": {
+   "nominal": 17.37,
+   "mean": 7.631,
+   "p10": 2.647,
+   "min": 0.05,
+   "max": 17.37,
+   "tracked_nominal": 20,
+   "tracked_mean": 17.84
+  },
+  "f4a35eb2168eba8b": {
+   "nominal": 39.25,
+   "mean": 31.597,
+   "p10": 28.41,
+   "min": 22.75,
+   "max": 39.3,
+   "tracked_nominal": 29,
+   "tracked_mean": 26.81
+  },
+  "f4a41bd8feae5f09": {
+   "nominal": 42.6,
+   "mean": 38.112,
+   "p10": 32.901,
+   "min": 27.38,
+   "max": 42.74,
+   "tracked_nominal": 27,
+   "tracked_mean": 25.88
+  }
+ }
+}

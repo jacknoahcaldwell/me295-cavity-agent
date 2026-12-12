@@ -1,0 +1,29 @@
+
+==== START 12-01 17:58:06 attempt 1
+   call  1  nominal   6.72  jitter mean   6.39  p10   5.39
+   call  2  nominal  20.87  jitter mean  17.15  p10  12.47
+   call  4  nominal  25.60  jitter mean  20.52  p10  13.71
+   call  5  nominal  24.72  jitter mean  21.75  p10  15.65
+   call  6  nominal   1.14  jitter mean   1.09  p10   0.82
+   call  8  nominal   3.84  jitter mean   3.25  p10   2.42
+   call  9  nominal  19.30  jitter mean  17.08  p10  13.41
+   call 17  nominal  27.69  jitter mean  23.48  p10  18.19
+   call 20  nominal  14.76  jitter mean  13.86  p10   9.63
+   call 23  nominal  20.03  jitter mean  17.28  p10  12.50
+   call 25  nominal  16.71  jitter mean  14.74  p10  11.51
+   call 27  nominal  20.96  jitter mean  17.40  p10  10.85
+   call 28  nominal  25.37  jitter mean  21.80  p10  14.19
+   call 29  nominal  19.61  jitter mean  17.24  p10  13.21
+   call 31  nominal  17.48  jitter mean  17.40  p10  14.19
+   call 32  nominal  16.70  jitter mean  14.58  p10  11.59
+   call 33  nominal  20.96  jitter mean  17.78  p10  15.14
+   call 36  nominal  12.84  jitter mean  12.45  p10   9.83
+   call 41  nominal  21.13  jitter mean  17.74  p10  14.37
+   call 43  nominal  19.80  jitter mean  18.95  p10  15.54
+   call 47  nominal  19.50  jitter mean  17.15  p10  12.59
+   call 48  nominal  22.04  jitter mean  20.33  p10  17.22
+   tolerance copy 0: 16.54
+   tolerance copy 1: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 2: FAILED solver: ValueError('mesh too large for this machine: 338118 unknowns > 330000 (thin or long pins and large volumes refine the mesh; use a thicker/shorter pin or less volume)')
+   tolerance copy 3: 17.81
+{"run": "D5_evo_s1", "nominal": 27.69, "jitter_mean": 23.48, "jitter_p10": 18.188, "robust_pick_i": 17, "robust_pick_mean": 23.48, "tolerance_mean": 17.175, "tolerance_min": 16.54}

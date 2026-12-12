@@ -1,0 +1,152 @@
+{
+ "run_id": "F1_free_s0_b10",
+ "seed": 0,
+ "budget": 10,
+ "returncode": 0,
+ "wall_s": 972.0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "agent_host": "WSAMZN-C0D4EPIR",
+ "cost_usd": 1.351944,
+ "usage": {
+  "input_tokens": 56,
+  "cache_creation_input_tokens": 97070,
+  "cache_read_input_tokens": 1275300,
+  "output_tokens": 16005,
+  "output_tokens_details": {
+   "thinking_tokens": 3559
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 97070,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2121,
+    "cache_read_input_tokens": 94844,
+    "cache_creation_input_tokens": 2226,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2226
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 30,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "deliver",
+  "summary": "10 charged calls: 6 concepts each solved once (calls 1-6), then a 4-call climb of the metal only on the baffle plus posts combination (calls 7-10). A bare twisted lobed bent tube scored 7.212 (nominal 11.56). Body-only alternatives were worse: an irregular 5x8 grid body scored 2.28 and a near-cylinder with seven helical wall bumps scored 0.641. Adding metal to the lobed body helped most: two slanted end posts gave 12.218 (nominal 16.17, jitter p10 9.25), and one inclined mid-height baffle plate gave 15.322 (nominal 21.57, but jitter std 8.98 and p10 5.08). Baffle plus both posts gave 15.632 (nominal 18.81, p10 9.925). The first climb step on its metal raised it to 28.464 (nominal 38.01, 26 tracked lines, localizable_3d 0.38, p10 19.255). The other three climb steps (24.941, 15.878, 16.873) were rejected. Round best: b1794fd6ca843c3f.",
+  "concepts": [
+   {
+    "eval_id": "b1794fd6ca843c3f",
+    "name": "Lobed tube + mid baffle + two end posts (climbed)",
+    "idea": "The mid-height inclined plate splits the cavity into two coupled halves and makes the field depend on height and side. The upward-slanted posts near each end pull modes down into re-entrant, strongly top/bottom-asymmetric low lines and spread the lines apart, which makes them robust to jitter.",
+    "evidence": "Objective 28.464, nominal 38.01, jitter p10 19.255, std 6.735. 26 of 30 windows tracked, 4 dark, 0 crowded, 0 doublets. 21 windows with top/bottom asymmetry above 0.05. Twins: mirror_top_bottom 0.005, same_height_ring 0.10. Localizable_3d by height fifth 0.238/0.461/0.292/0.502/0.192. Still blind in axial zones 0-0.08 and 0.92-1.0."
+   },
+   {
+    "eval_id": "f32aede651e3c2d4",
+    "name": "Lobed tube + single mid-height baffle plate",
+    "idea": "One inclined plate fixed to the wall at mid height acts as a partial iris between upper and lower sub-cavities, so line shifts depend strongly on which half the blob is in.",
+    "evidence": "Objective 15.322 with nominal 21.57: the best nominal of the single-solve designs, but fragile (jitter std 8.977, p10 5.08). A near-degenerate pair at 4.165/4.1664 GHz (1.37 MHz apart). Localizable_3d 0.2157. Weakest in the bottom height fifth (0.022)."
+   },
+   {
+    "eval_id": "ff1ac9f0ba8825cd",
+    "name": "Lobed tube + two slanted end posts",
+    "idea": "Re-entrant metal posts slanted upward from the wall near the bottom and top break the top/bottom symmetry and create low-frequency post modes.",
+    "evidence": "Objective 12.218, nominal 16.17, p10 9.25 (robust). Lowest lines moved down to 2.10/2.19 GHz with top/bottom asymmetry 0.757/0.737. 22 of 29 windows tracked. The bottom height fifth was still 0.0 localizable."
+   },
+   {
+    "eval_id": "e99caf58cbab19b0",
+    "name": "Bare twisted lobed bent tube",
+    "idea": "Chiral m=3 lobes twisted 120 deg, plus ribs and a bent centreline, break the rotational and mirror symmetries with the wall shape alone.",
+    "evidence": "Objective 7.212, nominal 11.56, jitter std 3.563. 22 of 25 windows tracked. Localizable_3d 0.1156. Axial zones 0-0.08 and 0.92-1.0 below 3 sigma."
+   },
+   {
+    "eval_id": "fb05e294429c2080",
+    "name": "Irregular free-grid body (5x8)",
+    "idea": "Random-looking per-station radii and centre offsets, to break every symmetry without metal.",
+    "evidence": "Objective 2.28, nominal 5.01. 12 m0-type windows, 9 dark lines, only 17 tracked. Localizable_3d 0.0501. Top height fifth 0.0."
+   },
+   {
+    "eval_id": "5f5fe274fcfec1d7",
+    "name": "Near-cylinder + helical bump train",
+    "idea": "Seven small metal bumps on a helix, meant to perturb the modes of a smooth tube at every height.",
+    "evidence": "Objective 0.641, nominal 1.11. Only 6 windows with top/bottom asymmetry above 0.05, 7 dark lines, 17 tracked. Localizable_3d 0.0111. The small bumps barely break the symmetry."
+   }
+  ],
+  "best_eval_id": "b1794fd6ca843c3f",
+  "lessons": "Wall shaping alone (lobes, twist, grid irregularity) gave at most 7.2. Wall-mounted metal that reaches into the volume (posts, a baffle) gave the large gains, by splitting degenerate lines, adding top/bottom asymmetry and creating low re-entrant lines. Small bumps did nothing. The posts mainly bought robustness (jitter p10), the baffle mainly bought nominal score, and combining them kept both. Even a few climb steps on the metal alone almost doubled the objective (15.6 to 28.5), so the metal geometry is very sensitive and worth a longer climb. Print rules: rods need free length/diameter of 10 or less, and slanted metal must rise at 45 deg or more on its underside. Long axial vanes fail on thin gaps against the curved, bent wall. Next: a 15-25 call climb on b1794fd6ca843c3f, more posts or baffles aimed at the still-blind end zones (t<0.08, t>0.92), and baffle plus posts on a less extreme body."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "calls_by_agent": 10,
+ "uncharged_failures": 0,
+ "charged_failures": 0,
+ "free_cmds": {
+  "status": 2,
+  "check": 17,
+  "show": 1,
+  "validate": 1
+ },
+ "best_dof": 28.464,
+ "best_nominal": 38.01,
+ "best_eval_id": "b1794fd6ca843c3f",
+ "best_structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+ "structures": [
+  {
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "calls": 5,
+   "solved": 5,
+   "best_objective": 28.464,
+   "best_eval_id": "b1794fd6ca843c3f"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 15.322,
+   "best_eval_id": "f32aede651e3c2d4"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 2 rod",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 12.218,
+   "best_eval_id": "ff1ac9f0ba8825cd"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3)",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 7.212,
+   "best_eval_id": "e99caf58cbab19b0"
+  },
+  {
+   "structure": "grid 5x8",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 2.28,
+   "best_eval_id": "fb05e294429c2080"
+  },
+  {
+   "structure": "tube (bent x3, radius x3) + bump x7",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 0.641,
+   "best_eval_id": "5f5fe274fcfec1d7"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+
+==== START 12-01 18:40:35 attempt 1
+   call  2  nominal  13.62  jitter mean   9.25  p10   5.49
+   call  3  nominal   6.78  jitter mean   7.06  p10   5.30
+   call  4  nominal  28.00  jitter mean  25.92  p10  22.73
+   call  5  nominal  15.03  jitter mean  11.97  p10   7.22
+   call  6  nominal  33.54  jitter mean  23.37  p10  16.63
+   call  7  nominal  26.72  jitter mean  24.01  p10  21.08
+   call  8  nominal   0.73  jitter mean   0.50  p10   0.32
+   call  9  nominal  25.10  jitter mean  18.57  p10  12.86
+   call 10  nominal  37.16  jitter mean  31.57  p10  27.87
+   call 11  nominal  42.39  jitter mean  31.43  p10  21.56
+   call 12  nominal   0.54  jitter mean   0.47  p10   0.14
+   call 13  nominal   4.60  jitter mean   3.79  p10   2.50
+   call 14  nominal  21.48  jitter mean  14.48  p10   7.99
+   call 15  nominal  13.46  jitter mean  10.10  p10   6.43
+   call 16  nominal   0.00  jitter mean   0.00  p10   0.00
+   call 17  nominal  40.18  jitter mean  33.27  p10  26.23
+   call 18  nominal  28.48  jitter mean  23.59  p10  19.30
+   call 20  nominal  27.21  jitter mean  22.45  p10  18.09
+   call 21  nominal  30.15  jitter mean  17.82  p10  12.58
+   call 24  nominal  41.68  jitter mean  25.88  p10  15.99
+   call 25  nominal  28.07  jitter mean  23.18  p10  18.82
+   call 27  nominal  37.35  jitter mean  28.63  p10  20.21
+   call 29  nominal  41.53  jitter mean  32.75  p10  24.34
+   call 30  nominal  25.05  jitter mean  21.16  p10  15.85
+   call 33  nominal  29.56  jitter mean  24.82  p10  18.44
+   call 34  nominal  31.32  jitter mean  24.97  p10  16.14
+   call 37  nominal  36.79  jitter mean  29.71  p10  21.30
+   call 38  nominal  28.83  jitter mean  23.32  p10  20.00
+   call 40  nominal  30.88  jitter mean  20.70  p10  15.12
+   call 43  nominal  36.56  jitter mean  31.57  p10  26.34
+   call 44  nominal  41.60  jitter mean  29.79  p10  21.39
+   call 47  nominal  34.50  jitter mean  29.50  p10  24.50
+   call 48  nominal  38.88  jitter mean  26.00  p10  17.90
+   tolerance copy 0: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 1: 24.39
+   tolerance copy 2: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 3: 33.66
+{"run": "D5_randstruct_s3", "nominal": 42.39, "jitter_mean": 31.432, "jitter_p10": 21.557, "robust_pick_i": 17, "robust_pick_mean": 33.271, "tolerance_mean": 29.025, "tolerance_min": 24.39}

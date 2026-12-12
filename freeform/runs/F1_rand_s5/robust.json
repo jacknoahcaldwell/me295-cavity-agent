@@ -1,0 +1,78 @@
+{
+ "run_id": "F1_rand_s5",
+ "tol_mm": 0.15,
+ "copies": 6,
+ "designs": {
+  "0b48fc719ebff6d1": {
+   "objective": 39.694,
+   "structure": "tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump, 1 plate, rod x2",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 35.459,
+     "nominal": 37.93,
+     "tracked": 26,
+     "eval_id": "25861ef584faeeea",
+     "n_dofs": 284415
+    },
+    {
+     "k": 1,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "0660ebe19e0429bc",
+     "n_dofs": null
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 36.168,
+     "nominal": 40.87,
+     "tracked": 26,
+     "eval_id": "8e7f145da94b5f10",
+     "n_dofs": 215655
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 27.927,
+     "nominal": 30.02,
+     "tracked": 24,
+     "eval_id": "5cf07d52076d829f",
+     "n_dofs": 213609
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 23.624,
+     "nominal": 24.72,
+     "tracked": 22,
+     "eval_id": "b74631775bc924fd",
+     "n_dofs": 220017
+    },
+    {
+     "k": 5,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 5.83 mL of metal, the design has 9.43 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "6912bf0940d6d0af",
+     "n_dofs": null
+    }
+   ],
+   "n_ok": 4,
+   "mean": 30.794,
+   "sd": 6.063,
+   "min": 23.624,
+   "mean_failed_as_zero": 20.53
+  }
+ }
+}

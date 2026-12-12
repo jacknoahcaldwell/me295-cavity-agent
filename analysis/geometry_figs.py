@@ -330,7 +330,8 @@ def main():
     built = []
     for label, kind, spec, dof, nres, eid in items:
         try:
-            prof, posts, info, issues = solid3d.audit(spec, brief_volume(spec, a.brief))
+            from cavity.briefs import print_rules
+            prof, posts, info, issues = solid3d.audit(spec, brief_volume(spec, a.brief), rules=print_rules(a.brief))
         except (ValueError, KeyError, TypeError) as e:
             print("skip %s: %s" % (label, e)); continue
         ev = load_eval(a.cache, eid)

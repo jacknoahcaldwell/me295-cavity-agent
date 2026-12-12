@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_s1_d7f67221_metal_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "d8a3262a6d8a8623": {
+   "objective": 50.898,
+   "structure": "tube (radius x2) + 8 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 39.862,
+     "nominal": 50.0,
+     "tracked": 30,
+     "eval_id": "8fedb50910f21fed",
+     "n_dofs": 358200
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 43.803,
+     "nominal": 52.93,
+     "tracked": 32,
+     "eval_id": "2f4ef91a9ce99fd9",
+     "n_dofs": 368271
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 36.829,
+     "nominal": 48.01,
+     "tracked": 30,
+     "eval_id": "a5d43ab67f2bc70a",
+     "n_dofs": 346257
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 45.976,
+     "nominal": 51.56,
+     "tracked": 33,
+     "eval_id": "dface655990869ca",
+     "n_dofs": 358326
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 36.383,
+     "nominal": 50.71,
+     "tracked": 31,
+     "eval_id": "585497f313358d63",
+     "n_dofs": 360201
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 37.973,
+     "nominal": 42.71,
+     "tracked": 27,
+     "eval_id": "40fde917a84b6093",
+     "n_dofs": 370833
+    },
+    {
+     "k": 6,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 23.57 mL of metal, the design has 23.97 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "be05e8b50e4f3fc1",
+     "n_dofs": null
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 47.535,
+     "nominal": 57.07,
+     "tracked": 35,
+     "eval_id": "dfd912403452e899",
+     "n_dofs": 368304
+    },
+    {
+     "k": 8,
+     "ok": true,
+     "reason": null,
+     "objective": 42.454,
+     "nominal": 44.19,
+     "tracked": 30,
+     "eval_id": "2b58d94302101bb9",
+     "n_dofs": 352071
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 35.296,
+     "nominal": 46.02,
+     "tracked": 29,
+     "eval_id": "153b575ef1966a82",
+     "n_dofs": 354993
+    }
+   ],
+   "n_ok": 9,
+   "mean": 40.679,
+   "sd": 4.447,
+   "min": 35.296,
+   "mean_failed_as_zero": 36.611
+  }
+ }
+}

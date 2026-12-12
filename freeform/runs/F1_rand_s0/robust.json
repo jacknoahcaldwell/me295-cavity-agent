@@ -1,0 +1,78 @@
+{
+ "run_id": "F1_rand_s0",
+ "tol_mm": 0.15,
+ "copies": 6,
+ "designs": {
+  "4737873cabba275a": {
+   "objective": 37.079,
+   "structure": "tube (radius x3, dimple, dimple) + 2 bump, 2 plate, plate x5",
+   "copies": [
+    {
+     "k": 0,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 4.71 mL of metal, the design has 6.63 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "6214e1ee789f1f96",
+     "n_dofs": null
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 30.549,
+     "nominal": 33.99,
+     "tracked": 27,
+     "eval_id": "03661baefa120b53",
+     "n_dofs": 74757
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 33.286,
+     "nominal": 35.65,
+     "tracked": 28,
+     "eval_id": "090175bed6fba4e6",
+     "n_dofs": 70323
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 31.492,
+     "nominal": 37.82,
+     "tracked": 29,
+     "eval_id": "269faf277652bb47",
+     "n_dofs": 72963
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 26.685,
+     "nominal": 38.9,
+     "tracked": 29,
+     "eval_id": "49dffb59910ef3a8",
+     "n_dofs": 75771
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 23.906,
+     "nominal": 30.92,
+     "tracked": 24,
+     "eval_id": "c92cf6a15e017d0f",
+     "n_dofs": 74742
+    }
+   ],
+   "n_ok": 5,
+   "mean": 29.184,
+   "sd": 3.812,
+   "min": 23.906,
+   "mean_failed_as_zero": 24.32
+  }
+ }
+}

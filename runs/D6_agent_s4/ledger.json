@@ -1,0 +1,6132 @@
+{
+ "brief": "D6",
+ "budget": 48,
+ "seed": 4,
+ "variant": "full",
+ "n_cmd": 14,
+ "used": 48,
+ "free_fails": 6,
+ "history": [
+  {
+   "i": 1,
+   "call": 1,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 22.224,
+   "nominal": 27.64,
+   "n_trackable": 21,
+   "eval_id": "107405c36729ce64",
+   "seconds": 57.15,
+   "cached": false,
+   "n_dofs": 293247,
+   "failed_stage": null,
+   "n_prims": 4,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut"
+   ],
+   "mode": "agent",
+   "cmd": 0,
+   "by": "agent",
+   "free_gb_at_start": 26.6,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "frustum + 2 rod, 1 cut, 1 bump"
+  },
+  {
+   "i": 2,
+   "call": 2,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8,
+       1.0,
+       30.0
+      ],
+      "r": 6.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 27.727,
+   "nominal": 30.01,
+   "n_trackable": 23,
+   "eval_id": "8bd8930f52d00cca",
+   "seconds": 47.92,
+   "cached": false,
+   "n_dofs": 203979,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 1,
+   "by": "agent",
+   "free_gb_at_start": 26.0,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump"
+  },
+  {
+   "i": 3,
+   "call": 3,
+   "charged": true,
+   "spec": {
+    "family": "wall",
+    "params": {
+     "knots": [
+      30.0,
+      34.0,
+      30.0,
+      21.0
+     ]
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.35,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.68,
+       1.0,
+       30.0
+      ],
+      "r": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.334,
+   "nominal": 19.22,
+   "n_trackable": 19,
+   "eval_id": "a847c1c373ec0c01",
+   "seconds": 32.1,
+   "cached": false,
+   "n_dofs": 190371,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 2,
+   "by": "agent",
+   "free_gb_at_start": 25.2,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "wall + 2 rod, 1 plate, 1 cut, 2 bump"
+  },
+  {
+   "i": 4,
+   "call": 4,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8,
+       1.0,
+       30.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.2,
+       0.5,
+       0.0
+      ],
+      "b": [
+       0.8,
+       0.2,
+       40.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.25,
+       1.0,
+       120.0
+      ],
+      "r": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 17.774,
+   "nominal": 20.65,
+   "n_trackable": 20,
+   "eval_id": "d351888cbba5b79a",
+   "seconds": 46.35,
+   "cached": false,
+   "n_dofs": 254292,
+   "failed_stage": null,
+   "n_prims": 8,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump",
+    "rod",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 3,
+   "by": "agent",
+   "free_gb_at_start": 27.6,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "frustum + 3 rod, 1 plate, 1 cut, 3 bump"
+  },
+  {
+   "i": 5,
+   "call": 5,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 31.3716,
+     "r_top": 22.0307
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0529,
+       0.609,
+       4.2366
+      ],
+      "b": [
+       0.5227,
+       0.3078,
+       52.5435
+      ],
+      "ra": 3.4701,
+      "rb": 2.5169
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.9333,
+       0.6557,
+       115.8175
+      ],
+      "b": [
+       0.4128,
+       0.5857,
+       191.1752
+      ],
+      "ra": 3.6714,
+      "rb": 3.0652
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.503,
+       1.0058,
+       266.3628
+      ],
+      "r": 4.6453
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 29.5959,
+      "toward_deg": 267.3864
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.3174,
+       1.0597,
+       181.0606
+      ],
+      "b": [
+       0.773,
+       1.0689,
+       158.8799
+      ],
+      "width": 17.9745,
+      "thick": 3.145,
+      "roll_deg": 13.0808
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.9587,
+       1.07,
+       34.0579
+      ],
+      "r": 5.406
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.807,
+   "nominal": 13.83,
+   "n_trackable": 19,
+   "eval_id": "9a1a764ee0828e48",
+   "seconds": 35.0,
+   "cached": false,
+   "n_dofs": 195483,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 22.6,
+   "waited_for_ram_s": 30,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 6,
+   "call": 6,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6035,
+     "r_top": 24.5833
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0448,
+       0.5174,
+       359.0286
+      ],
+      "b": [
+       0.3922,
+       0.2694,
+       49.4532
+      ],
+      "ra": 3.8142,
+      "rb": 2.0068
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0724,
+       0.6107,
+       151.5492
+      ],
+      "b": [
+       0.4915,
+       0.4853,
+       168.2836
+      ],
+      "ra": 3.094,
+      "rb": 2.3456
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5123,
+       1.0379,
+       268.3475
+      ],
+      "r": 5.8543
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 22.9587,
+      "toward_deg": 313.2482
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.2766,
+       1.0838,
+       189.2046
+      ],
+      "b": [
+       0.9179,
+       1.198,
+       202.7658
+      ],
+      "width": 20.0044,
+      "thick": 4.2048,
+      "roll_deg": 6.7979
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8118,
+       1.045,
+       12.2967
+      ],
+      "r": 5.6933
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.183,
+   "nominal": 15.11,
+   "n_trackable": 19,
+   "eval_id": "19f4edb5df361043",
+   "seconds": 40.94,
+   "cached": false,
+   "n_dofs": 199320,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 23.6,
+   "waited_for_ram_s": 30,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 7,
+   "call": 7,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.4247,
+     "r_top": 23.8312
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       -0.0225,
+       0.4263,
+       13.5946
+      ],
+      "b": [
+       0.5599,
+       0.3339,
+       43.2537
+      ],
+      "ra": 3.7907,
+      "rb": 2.7938
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0086,
+       0.6227,
+       132.0115
+      ],
+      "b": [
+       0.4633,
+       0.4909,
+       186.7949
+      ],
+      "ra": 2.812,
+      "rb": 2.7875
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.4553,
+       1.0121,
+       266.6542
+      ],
+      "r": 5.9694
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0097,
+      "tilt_deg": 23.8359,
+      "toward_deg": 308.4521
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.3222,
+       1.0962,
+       205.5032
+      ],
+      "b": [
+       0.7648,
+       1.1148,
+       203.5783
+      ],
+      "width": 19.0967,
+      "thick": 4.1039,
+      "roll_deg": 3.6392
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7561,
+       1.0848,
+       26.5016
+      ],
+      "r": 5.6379
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.469,
+   "nominal": 24.13,
+   "n_trackable": 23,
+   "eval_id": "c7394cd2f40fb874",
+   "seconds": 39.16,
+   "cached": false,
+   "n_dofs": 210624,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 23.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 8,
+   "call": 8,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.7142,
+     "r_top": 23.6511
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       -0.0671,
+       0.5023,
+       33.506
+      ],
+      "b": [
+       0.5454,
+       0.2832,
+       44.1825
+      ],
+      "ra": 3.3369,
+      "rb": 2.5141
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0562,
+       0.6155,
+       137.8998
+      ],
+      "b": [
+       0.5323,
+       0.3903,
+       177.4511
+      ],
+      "ra": 2.9145,
+      "rb": 2.6871
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.4906,
+       0.9928,
+       246.901
+      ],
+      "r": 6.1264
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 26.1583,
+      "toward_deg": 300.816
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.316,
+       1.0439,
+       187.645
+      ],
+      "b": [
+       0.9446,
+       1.1139,
+       199.4278
+      ],
+      "width": 19.4758,
+      "thick": 4.1584,
+      "roll_deg": 178.8543
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8602,
+       0.9886,
+       24.171
+      ],
+      "r": 6.2083
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.48,
+   "nominal": 19.15,
+   "n_trackable": 21,
+   "eval_id": "079f82f660e4d5a9",
+   "seconds": 41.56,
+   "cached": false,
+   "n_dofs": 193659,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 22.9,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 9,
+   "call": 9,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.3306,
+     "r_top": 23.2085
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0115,
+       0.5025,
+       12.6292
+      ],
+      "b": [
+       0.6087,
+       0.3313,
+       39.165
+      ],
+      "ra": 3.3882,
+      "rb": 2.8221
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.9687,
+       0.5586,
+       161.7857
+      ],
+      "b": [
+       0.4615,
+       0.4097,
+       167.0167
+      ],
+      "ra": 3.0164,
+      "rb": 2.4797
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.533,
+       1.0124,
+       259.8934
+      ],
+      "r": 5.9921
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 23.4473,
+      "toward_deg": 310.4643
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.1861,
+       1.0698,
+       200.8045
+      ],
+      "b": [
+       0.932,
+       1.1371,
+       210.1094
+      ],
+      "width": 19.5047,
+      "thick": 4.008,
+      "roll_deg": 0.6796
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8483,
+       0.9913,
+       33.9644
+      ],
+      "r": 5.9714
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 9.329,
+   "nominal": 9.07,
+   "n_trackable": 18,
+   "eval_id": "7ae489fb14b00260",
+   "seconds": 38.84,
+   "cached": false,
+   "n_dofs": 206406,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 23.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 10,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.9323,
+     "r_top": 24.0556
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0087,
+       0.4886,
+       17.3005
+      ],
+      "b": [
+       0.5937,
+       0.295,
+       54.1737
+      ],
+      "ra": 3.4363,
+      "rb": 2.5486
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0074,
+       0.5779,
+       153.6014
+      ],
+      "b": [
+       0.487,
+       0.4588,
+       182.4682
+      ],
+      "ra": 3.0848,
+      "rb": 2.567
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5539,
+       0.9847,
+       254.3784
+      ],
+      "r": 5.9924
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0207,
+      "tilt_deg": 25.7533,
+      "toward_deg": 299.5368
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.2384,
+       1.0917,
+       196.8161
+      ],
+      "b": [
+       0.7705,
+       1.0912,
+       209.2651
+      ],
+      "width": 20.0747,
+      "thick": 3.9409,
+      "roll_deg": 175.0502
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8611,
+       1.0003,
+       26.9595
+      ],
+      "r": 5.9344
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: RuntimeError('Standard_OutOfRange: ')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "ad71f9b5bc3c8812",
+   "seconds": 12.633,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 27.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01638,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 11,
+   "call": 10,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.1296,
+     "r_top": 24.0642
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       -0.0292,
+       0.5375,
+       23.3889
+      ],
+      "b": [
+       0.5623,
+       0.335,
+       47.7452
+      ],
+      "ra": 3.4873,
+      "rb": 2.4567
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.9905,
+       0.629,
+       157.7924
+      ],
+      "b": [
+       0.4322,
+       0.4583,
+       175.9692
+      ],
+      "ra": 2.9001,
+      "rb": 2.5136
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5286,
+       1.0024,
+       258.0766
+      ],
+      "r": 5.8399
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 24.5546,
+      "toward_deg": 302.5461
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.2653,
+       1.0832,
+       200.8447
+      ],
+      "b": [
+       0.8417,
+       1.1155,
+       202.3552
+      ],
+      "width": 19.6519,
+      "thick": 3.9862,
+      "roll_deg": 176.2404
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8444,
+       0.9945,
+       24.7965
+      ],
+      "r": 6.0953
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.043,
+   "nominal": 16.75,
+   "n_trackable": 19,
+   "eval_id": "c707c25886e360de",
+   "seconds": 36.3,
+   "cached": false,
+   "n_dofs": 194910,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 27.5,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01311,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 12,
+   "call": 11,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.7749,
+     "r_top": 24.0698
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0091,
+       0.509,
+       19.5977
+      ],
+      "b": [
+       0.5559,
+       0.3547,
+       50.9942
+      ],
+      "ra": 3.486,
+      "rb": 2.4568
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.9851,
+       0.6027,
+       144.1306
+      ],
+      "b": [
+       0.4643,
+       0.4807,
+       177.309
+      ],
+      "ra": 2.9193,
+      "rb": 2.4138
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5061,
+       1.023,
+       253.2228
+      ],
+      "r": 6.1003
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 24.5695,
+      "toward_deg": 303.0657
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.2511,
+       1.089,
+       201.9303
+      ],
+      "b": [
+       0.8496,
+       1.0938,
+       200.2827
+      ],
+      "width": 20.2161,
+      "thick": 3.9933,
+      "roll_deg": 177.1428
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7944,
+       1.0125,
+       24.4415
+      ],
+      "r": 6.1363
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.054,
+   "nominal": 16.61,
+   "n_trackable": 19,
+   "eval_id": "131f0801b266282a",
+   "seconds": 37.97,
+   "cached": false,
+   "n_dofs": 215430,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 30.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01049,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 13,
+   "call": 12,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.9871,
+     "r_top": 23.5419
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0009,
+       0.5153,
+       21.4493
+      ],
+      "b": [
+       0.5473,
+       0.3357,
+       51.7799
+      ],
+      "ra": 3.4708,
+      "rb": 2.5171
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0218,
+       0.6007,
+       149.1258
+      ],
+      "b": [
+       0.4494,
+       0.4466,
+       175.3509
+      ],
+      "ra": 3.0145,
+      "rb": 2.5551
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5035,
+       1.0089,
+       257.68
+      ],
+      "r": 5.9045
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 24.4113,
+      "toward_deg": 296.6582
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.2566,
+       1.1014,
+       201.2594
+      ],
+      "b": [
+       0.8471,
+       1.0825,
+       198.158
+      ],
+      "width": 19.7802,
+      "thick": 3.9063,
+      "roll_deg": 2.8741
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8237,
+       1.0075,
+       33.5838
+      ],
+      "r": 5.9582
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.381,
+   "nominal": 15.46,
+   "n_trackable": 19,
+   "eval_id": "d85b9beea16285b8",
+   "seconds": 38.7,
+   "cached": false,
+   "n_dofs": 213777,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 4,
+   "by": "agent",
+   "free_gb_at_start": 30.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.00839,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 14,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5278,
+       1.0588,
+       286.5933
+      ],
+      "r": 6.0724
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.737,
+       1.068,
+       23.2674
+      ],
+      "r": 6.1585
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('OCC-Triangulation could not be built for face 6')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "497cb69e00feb4ca",
+   "seconds": 3.775,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 5,
+   "by": "agent",
+   "free_gb_at_start": 30.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 15,
+   "call": 13,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.4395,
+       1.0596,
+       266.9952
+      ],
+      "r": 5.7205
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8131,
+       1.036,
+       64.7087
+      ],
+      "r": 5.6648
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 27.011,
+   "nominal": 31.02,
+   "n_trackable": 24,
+   "eval_id": "7aca8a193c0803f8",
+   "seconds": 32.39,
+   "cached": false,
+   "n_dofs": 197340,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 5,
+   "by": "agent",
+   "free_gb_at_start": 30.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 16,
+   "call": 14,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.4818,
+       1.0133,
+       255.7332
+      ],
+      "r": 6.4359
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.745,
+       0.9695,
+       24.8615
+      ],
+      "r": 5.6305
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.03,
+   "nominal": 15.11,
+   "n_trackable": 18,
+   "eval_id": "b4e1ecacfbb7e3a7",
+   "seconds": 39.0,
+   "cached": false,
+   "n_dofs": 205728,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 5,
+   "by": "agent",
+   "free_gb_at_start": 27.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 17,
+   "call": 15,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5432,
+       0.9933,
+       253.4689
+      ],
+      "r": 5.8531
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8683,
+       1.0205,
+       27.2553
+      ],
+      "r": 6.1718
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.293,
+   "nominal": 20.95,
+   "n_trackable": 20,
+   "eval_id": "2823062182e12972",
+   "seconds": 33.01,
+   "cached": false,
+   "n_dofs": 205908,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 5,
+   "by": "agent",
+   "free_gb_at_start": 30.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 18,
+   "call": 16,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5277,
+       1.0233,
+       259.585
+      ],
+      "r": 5.8195
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8569,
+       1.0155,
+       37.2651
+      ],
+      "r": 5.728
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 25.627,
+   "nominal": 28.17,
+   "n_trackable": 21,
+   "eval_id": "5f2e30b529521db3",
+   "seconds": 32.57,
+   "cached": false,
+   "n_dofs": 201780,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 5,
+   "by": "agent",
+   "free_gb_at_start": 29.8,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 19,
+   "call": 17,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8,
+       1.0,
+       30.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.25,
+       1.0,
+       120.0
+      ],
+      "r": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 20.338,
+   "nominal": 20.32,
+   "n_trackable": 19,
+   "eval_id": "eaebffda86b9bebe",
+   "seconds": 35.47,
+   "cached": false,
+   "n_dofs": 203109,
+   "failed_stage": null,
+   "n_prims": 7,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 6,
+   "by": "agent",
+   "free_gb_at_start": 29.3,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 3 bump"
+  },
+  {
+   "i": 20,
+   "call": 18,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8073,
+       1.0351,
+       8.9425
+      ],
+      "r": 5.1234
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.476,
+   "nominal": 22.17,
+   "n_trackable": 20,
+   "eval_id": "f76e7601260be669",
+   "seconds": 33.18,
+   "cached": false,
+   "n_dofs": 205872,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 29.3,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 21,
+   "call": 19,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 31.965,
+   "nominal": 35.12,
+   "n_trackable": 25,
+   "eval_id": "ecf4bcf6017c8ce6",
+   "seconds": 38.71,
+   "cached": false,
+   "n_dofs": 209904,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 25.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": true
+  },
+  {
+   "i": 22,
+   "call": 20,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.746,
+       1.0325,
+       23.5986
+      ],
+      "r": 6.4831
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 17.796,
+   "nominal": 19.53,
+   "n_trackable": 20,
+   "eval_id": "3eeaa96e09f81b90",
+   "seconds": 29.12,
+   "cached": false,
+   "n_dofs": 194652,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 29.8,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.06,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 23,
+   "call": 21,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.6506,
+       0.9819,
+       24.606
+      ],
+      "r": 5.4155
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.064,
+   "nominal": 16.95,
+   "n_trackable": 21,
+   "eval_id": "a4afd62dce3e0d6f",
+   "seconds": 34.36,
+   "cached": false,
+   "n_dofs": 205890,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 29.3,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 24,
+   "call": 22,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.6966,
+       1.0231,
+       23.2171
+      ],
+      "r": 5.979
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 30.101,
+   "nominal": 34.96,
+   "n_trackable": 25,
+   "eval_id": "c9c46fa0955ac4a1",
+   "seconds": 41.72,
+   "cached": false,
+   "n_dofs": 194775,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 28.8,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0384,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 25,
+   "call": 23,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.666,
+       1.0949,
+       21.8523
+      ],
+      "r": 5.4907
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.196,
+   "nominal": 17.7,
+   "n_trackable": 19,
+   "eval_id": "3829403ff887d922",
+   "seconds": 58.04,
+   "cached": false,
+   "n_dofs": 206718,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 7,
+   "by": "agent",
+   "free_gb_at_start": 21.8,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.03072,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 26,
+   "call": 24,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7068,
+       1.0748,
+       51.5808
+      ],
+      "r": 4.8041
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.533,
+   "nominal": 14.44,
+   "n_trackable": 19,
+   "eval_id": "70b1d67273970145",
+   "seconds": 52.64,
+   "cached": false,
+   "n_dofs": 209460,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 21.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 27,
+   "call": 25,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.8386,
+       1.1093,
+       27.2875
+      ],
+      "r": 5.6873
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.337,
+   "nominal": 22.34,
+   "n_trackable": 20,
+   "eval_id": "dd01454a5498aefb",
+   "seconds": 90.07,
+   "cached": false,
+   "n_dofs": 207882,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 29.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 28,
+   "call": 26,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7631,
+       1.0323,
+       25.6398
+      ],
+      "r": 5.7596
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 23.303,
+   "nominal": 25.34,
+   "n_trackable": 20,
+   "eval_id": "9c727b785426f954",
+   "seconds": 57.15,
+   "cached": false,
+   "n_dofs": 216450,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 24.9,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 29,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.6814,
+       1.0385,
+       22.3342
+      ],
+      "r": 5.2118
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver process crashed (exit 3221225477)",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": null,
+   "seconds": null,
+   "cached": null,
+   "n_dofs": null,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 26.4,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 30,
+   "call": 27,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7557,
+       1.0197,
+       32.2051
+      ],
+      "r": 5.2133
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 25.49,
+   "nominal": 23.91,
+   "n_trackable": 23,
+   "eval_id": "f56cfe8b4c0cd7ef",
+   "seconds": 67.41,
+   "cached": false,
+   "n_dofs": 223164,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 26.9,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 31,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7874,
+       1.0404,
+       21.9275
+      ],
+      "r": 5.3838
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('OCC-Triangulation could not be built for face 14')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "2f4b388593f61e38",
+   "seconds": 7.672,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 26.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01638,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 32,
+   "call": 28,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7733,
+       1.0274,
+       20.1774
+      ],
+      "r": 5.0428
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.461,
+   "nominal": 34.52,
+   "n_trackable": 25,
+   "eval_id": "7cc99b41acc9203a",
+   "seconds": 58.82,
+   "cached": false,
+   "n_dofs": 201753,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 25.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01311,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 33,
+   "call": 29,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7408,
+       1.0237,
+       31.6963
+      ],
+      "r": 5.3247
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.23,
+   "nominal": 22.06,
+   "n_trackable": 20,
+   "eval_id": "502aefb363a46744",
+   "seconds": 54.06,
+   "cached": false,
+   "n_dofs": 210513,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 8,
+   "by": "agent",
+   "free_gb_at_start": 23.3,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01049,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 34,
+   "call": 30,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.6891
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.4174
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.114,
+   "nominal": 22.01,
+   "n_trackable": 20,
+   "eval_id": "e333997e895fcb23",
+   "seconds": 50.25,
+   "cached": false,
+   "n_dofs": 203499,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 9,
+   "by": "agent",
+   "free_gb_at_start": 26.8,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 35,
+   "call": 31,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.1478
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.243
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.157,
+   "nominal": 32.28,
+   "n_trackable": 24,
+   "eval_id": "c73fb58438787e1d",
+   "seconds": 50.08,
+   "cached": false,
+   "n_dofs": 205983,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 9,
+   "by": "agent",
+   "free_gb_at_start": 23.5,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 36,
+   "call": 32,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.7397
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.2118
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.207,
+   "nominal": 23.74,
+   "n_trackable": 23,
+   "eval_id": "54aec5d67a2099eb",
+   "seconds": 44.33,
+   "cached": false,
+   "n_dofs": 212766,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 9,
+   "by": "agent",
+   "free_gb_at_start": 31.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 37,
+   "call": 33,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.1303
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.3332
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.021,
+   "nominal": 32.57,
+   "n_trackable": 24,
+   "eval_id": "a3575e0df70d76a1",
+   "seconds": 58.28,
+   "cached": false,
+   "n_dofs": 207594,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 9,
+   "by": "agent",
+   "free_gb_at_start": 28.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 38,
+   "call": 34,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.1795
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.3615
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.773,
+   "nominal": 22.37,
+   "n_trackable": 21,
+   "eval_id": "576e750007008cf3",
+   "seconds": 57.89,
+   "cached": false,
+   "n_dofs": 229719,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 9,
+   "by": "agent",
+   "free_gb_at_start": 26.3,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 39,
+   "call": 35,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       5.62
+      ],
+      "b": [
+       0.55,
+       0.35,
+       35.62
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       135.62
+      ],
+      "b": [
+       0.45,
+       0.45,
+       165.62
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       245.62
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 285.62
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       185.62
+      ],
+      "b": [
+       0.85,
+       1.1,
+       185.62
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       13.3219
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 27.012,
+   "nominal": 27.26,
+   "n_trackable": 22,
+   "eval_id": "c6edfea28f4cd602",
+   "seconds": 58.25,
+   "cached": false,
+   "n_dofs": 190479,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 24.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 40,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       15.9753
+      ],
+      "b": [
+       0.55,
+       0.35,
+       45.9753
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       145.9753
+      ],
+      "b": [
+       0.45,
+       0.45,
+       175.9753
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       255.9753
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 295.9753
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       195.9753
+      ],
+      "b": [
+       0.85,
+       1.1,
+       195.9753
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       23.6772
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('OCC-Triangulation could not be built for face 6')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "6c7e7c65473c4e81",
+   "seconds": 5.42,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 25.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 41,
+   "call": 36,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       38.8079
+      ],
+      "b": [
+       0.55,
+       0.35,
+       68.8079
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       168.8079
+      ],
+      "b": [
+       0.45,
+       0.45,
+       198.8079
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       278.8079
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 318.8079
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       218.8079
+      ],
+      "b": [
+       0.85,
+       1.1,
+       218.8079
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       46.5098
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 20.381,
+   "nominal": 22.59,
+   "n_trackable": 20,
+   "eval_id": "1006ba8378297a26",
+   "seconds": 55.23,
+   "cached": false,
+   "n_dofs": 201768,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 27.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 42,
+   "call": 37,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       29.2326
+      ],
+      "b": [
+       0.55,
+       0.35,
+       59.2326
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       159.2326
+      ],
+      "b": [
+       0.45,
+       0.45,
+       189.2326
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       269.2326
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 309.2326
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       209.2326
+      ],
+      "b": [
+       0.85,
+       1.1,
+       209.2326
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       36.9345
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 30.876,
+   "nominal": 31.58,
+   "n_trackable": 23,
+   "eval_id": "4492454002e83557",
+   "seconds": 47.16,
+   "cached": false,
+   "n_dofs": 199626,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 24.1,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 43,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       15.9971
+      ],
+      "b": [
+       0.55,
+       0.35,
+       45.9971
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       145.9971
+      ],
+      "b": [
+       0.45,
+       0.45,
+       175.9971
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       255.9971
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 295.9971
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       195.9971
+      ],
+      "b": [
+       0.85,
+       1.1,
+       195.9971
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       23.699
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('OCC-Triangulation could not be built for face 6')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "4ee10d2519acec65",
+   "seconds": 6.931,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 25.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 44,
+   "call": 38,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       12.0818
+      ],
+      "b": [
+       0.55,
+       0.35,
+       42.0818
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       142.0818
+      ],
+      "b": [
+       0.45,
+       0.45,
+       172.0818
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       252.0818
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 292.0818
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       192.0818
+      ],
+      "b": [
+       0.85,
+       1.1,
+       192.0818
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       19.7837
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.622,
+   "nominal": 18.11,
+   "n_trackable": 19,
+   "eval_id": "b740216f1dc98ab4",
+   "seconds": 56.08,
+   "cached": false,
+   "n_dofs": 202125,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 25.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01638,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 45,
+   "call": 39,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       21.4918
+      ],
+      "b": [
+       0.55,
+       0.35,
+       51.4918
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       151.4918
+      ],
+      "b": [
+       0.45,
+       0.45,
+       181.4918
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       261.4918
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 301.4918
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       201.4918
+      ],
+      "b": [
+       0.85,
+       1.1,
+       201.4918
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       29.1937
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.252,
+   "nominal": 14.03,
+   "n_trackable": 19,
+   "eval_id": "73756455135daf4c",
+   "seconds": 57.08,
+   "cached": false,
+   "n_dofs": 206832,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 24.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01311,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 46,
+   "call": 40,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.1579
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.1579
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.1579
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.1579
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.1579
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.1579
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.1579
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.1579
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.8598
+      ],
+      "r": 5.3253
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 20.1,
+   "nominal": 21.44,
+   "n_trackable": 20,
+   "eval_id": "4a5b579f6e3bc6f1",
+   "seconds": 53.46,
+   "cached": false,
+   "n_dofs": 203544,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 10,
+   "by": "agent",
+   "free_gb_at_start": 26.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01049,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 47,
+   "call": 41,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.0
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.3253
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.92,
+       1.0,
+       315.0
+      ],
+      "r": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 17.398,
+   "nominal": 20.11,
+   "n_trackable": 21,
+   "eval_id": "ed293f6ad949123e",
+   "seconds": 54.16,
+   "cached": false,
+   "n_dofs": 227223,
+   "failed_stage": null,
+   "n_prims": 7,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 11,
+   "by": "agent",
+   "free_gb_at_start": 28.5,
+   "waited_for_ram_s": 0,
+   "phase": "propose",
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 3 bump"
+  },
+  {
+   "i": 48,
+   "call": 42,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.2423
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.4962
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.551,
+   "nominal": 21.99,
+   "n_trackable": 20,
+   "eval_id": "51ba78728410daf9",
+   "seconds": 52.0,
+   "cached": false,
+   "n_dofs": 202851,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 30.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.05,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 49,
+   "call": 43,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.9462
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 6.1366
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.523,
+   "nominal": 17.99,
+   "n_trackable": 19,
+   "eval_id": "ebe63ba7873280ac",
+   "seconds": 42.88,
+   "cached": false,
+   "n_dofs": 193959,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 27.2,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.04,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 50,
+   "call": 44,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.4033
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.6569
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.31,
+   "nominal": 21.8,
+   "n_trackable": 20,
+   "eval_id": "03d6b4a50f3c1d6b",
+   "seconds": 58.96,
+   "cached": false,
+   "n_dofs": 205704,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 26.3,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.032,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 51,
+   "call": 45,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.8575
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 4.9075
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.874,
+   "nominal": 25.12,
+   "n_trackable": 22,
+   "eval_id": "761c24e9a12c6fbf",
+   "seconds": 52.12,
+   "cached": false,
+   "n_dofs": 202893,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 24.0,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.0256,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 52,
+   "call": 46,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 6.1203
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.5031
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.818,
+   "nominal": 21.43,
+   "n_trackable": 20,
+   "eval_id": "abb6c811495e8452",
+   "seconds": 59.73,
+   "cached": false,
+   "n_dofs": 208911,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 26.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.02048,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 53,
+   "call": 47,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.7445
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.0889
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 26.696,
+   "nominal": 27.26,
+   "n_trackable": 23,
+   "eval_id": "70a2d74a84dc1e4d",
+   "seconds": 68.22,
+   "cached": false,
+   "n_dofs": 208506,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 28.7,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01638,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  },
+  {
+   "i": 54,
+   "call": 48,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.0,
+     "r_top": 24.0
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5,
+       20.0
+      ],
+      "b": [
+       0.55,
+       0.35,
+       50.0
+      ],
+      "ra": 3.5,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6,
+       150.0
+      ],
+      "b": [
+       0.45,
+       0.45,
+       180.0
+      ],
+      "ra": 3.0,
+      "rb": 2.5
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.5,
+       1.0,
+       260.0
+      ],
+      "r": 5.6866
+     },
+     {
+      "type": "cut",
+      "end": "bottom",
+      "t": 0.0,
+      "tilt_deg": 25.0,
+      "toward_deg": 300.0
+     },
+     {
+      "type": "plate",
+      "a": [
+       0.25,
+       1.1,
+       200.0
+      ],
+      "b": [
+       0.85,
+       1.1,
+       200.0
+      ],
+      "width": 20.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "bump",
+      "c": [
+       0.7647,
+       1.0287,
+       27.7019
+      ],
+      "r": 5.1925
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.456,
+   "nominal": 28.11,
+   "n_trackable": 22,
+   "eval_id": "1dc6e5b68166fde3",
+   "seconds": 51.14,
+   "cached": false,
+   "n_dofs": 212229,
+   "failed_stage": null,
+   "n_prims": 6,
+   "kinds": [
+    "rod",
+    "rod",
+    "bump",
+    "cut",
+    "plate",
+    "bump"
+   ],
+   "mode": "agent",
+   "cmd": 12,
+   "by": "agent",
+   "free_gb_at_start": 27.6,
+   "waited_for_ram_s": 0,
+   "phase": "climb",
+   "sigma": 0.01311,
+   "structure": "frustum + 2 rod, 1 plate, 1 cut, 2 bump",
+   "accepted": false
+  }
+ ],
+ "free_cmds": {
+  "status": 2,
+  "check": 13,
+  "maps": 2,
+  "predict": 4,
+  "show": 14,
+  "validate": 1
+ }
+}

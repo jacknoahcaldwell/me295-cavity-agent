@@ -1,0 +1,72 @@
+
+==== START 12-02 14:59:54 attempt 1
+[D6_randgram_s0]  1/48 explore  prims=4 obj=11.845 best=11.845
+[D6_randgram_s0]  2/48 explore  prims=2 obj=5.491 best=11.845
+[D6_randgram_s0]  3/48 explore  prims=4 obj=10.649 best=11.845
+[D6_randgram_s0]  4/48 explore  prims=3 obj=7.860 best=11.845
+[D6_randgram_s0]  5/48 explore  prims=1 obj=1.016 best=11.845
+[D6_randgram_s0]  6/48 explore  prims=4 obj=9.551 best=11.845
+[D6_randgram_s0]  7/48 explore  prims=7 obj=19.905 best=19.905
+[D6_randgram_s0]  8/48 explore  prims=1 obj=0.577 best=19.905
+[D6_randgram_s0]  9/48 explore  prims=3 obj=11.211 best=19.905
+[D6_randgram_s0] 10/48 explore  prims=8 obj=7.894 best=19.905
+[D6_randgram_s0] 10/48 explore  prims=8 obj=0.000 best=19.905  FAILED, not charged (1 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 11/48 explore  prims=2 obj=1.156 best=19.905
+[D6_randgram_s0] 12/48 explore  prims=6 obj=6.516 best=19.905
+[D6_randgram_s0] 13/48 explore  prims=5 obj=12.135 best=19.905
+[D6_randgram_s0] 14/48 explore  prims=7 obj=3.763 best=19.905
+[D6_randgram_s0] 15/48 explore  prims=8 obj=22.290 best=22.290
+[D6_randgram_s0] 16/48 explore  prims=2 obj=4.398 best=22.290
+[D6_randgram_s0] 17/48 climb    prims=8 obj=12.214 best=22.290
+[D6_randgram_s0] 17/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (2 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 17/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (3 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 18/48 climb    prims=8 obj=20.308 best=22.290
+[D6_randgram_s0] 18/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (4 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 18/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (5 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 18/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (6 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 19/48 climb    prims=8 obj=18.537 best=22.290
+[D6_randgram_s0] 19/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (7 of 20): solver: NgException('Meshing failed!')
+[D6_randgram_s0] 19/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (8 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 19/48 climb    prims=8 obj=0.000 best=22.290  FAILED, not charged (9 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 20/48 climb    prims=8 obj=22.569 best=22.569
+[D6_randgram_s0] 20/48 climb    prims=8 obj=0.000 best=22.569  FAILED, not charged (10 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 21/48 climb    prims=8 obj=28.477 best=28.477
+[D6_randgram_s0] 21/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (11 of 20): solver: NgException('Meshing failed!')
+[D6_randgram_s0] 21/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (12 of 20): solver: NgException('Meshing failed!')
+[D6_randgram_s0] 22/48 climb    prims=8 obj=15.558 best=28.477
+[D6_randgram_s0] 22/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (13 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 22/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (14 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 22/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (15 of 20): solver: NgException('Meshing failed!')
+[D6_randgram_s0] 22/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (16 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 23/48 climb    prims=8 obj=27.874 best=28.477
+[D6_randgram_s0] 23/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (17 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 24/48 climb    prims=8 obj=8.794 best=28.477
+   solver process crashed (exit 3221225477)
+[D6_randgram_s0] 24/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (18 of 20): solver process crashed (exit 3221225477)
+[D6_randgram_s0] 25/48 climb    prims=8 obj=19.957 best=28.477
+[D6_randgram_s0] 25/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (19 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 25/48 climb    prims=8 obj=0.000 best=28.477  FAILED, not charged (20 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 26/48 climb    prims=8 obj=16.324 best=28.477
+[D6_randgram_s0] 27/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 28/48 climb    prims=8 obj=16.057 best=28.477
+[D6_randgram_s0] 29/48 climb    prims=8 obj=15.933 best=28.477
+[D6_randgram_s0] 30/48 climb    prims=8 obj=12.213 best=28.477
+[D6_randgram_s0] 31/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 32/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 33/48 climb    prims=8 obj=19.263 best=28.477
+[D6_randgram_s0] 34/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 35/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: NgException('Meshing failed!')
+[D6_randgram_s0] 36/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 37/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 38/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 39/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 40/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 41/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 42/48 climb    prims=8 obj=24.014 best=28.477
+[D6_randgram_s0] 43/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 44/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 45/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s0] 46/48 climb    prims=8 obj=25.508 best=28.477
+[D6_randgram_s0] 47/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_randgram_s0] 48/48 climb    prims=8 obj=0.000 best=28.477  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+{"run_id": "D6_randgram_s0", "best_dof": 28.477, "best_nominal": 30.56, "best_n_prims": 8, "n_failed": 16, "n_free_fails": 20, "wall_s": 14466.1}

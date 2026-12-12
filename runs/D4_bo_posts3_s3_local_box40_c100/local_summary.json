@@ -1,0 +1,149 @@
+{
+ "run_id": "D4_bo_posts3_s3_local_box40_c100",
+ "baseline": "D4_bo_posts3_s3",
+ "method": "box",
+ "tag": "box40",
+ "seed": 100,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 36.53,
+ "best_dof": 36.8,
+ "best": {
+  "i": 3,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 23.1075,
+    "r_top": 21.6813
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6404,
+     "angle_deg": 309.6976,
+     "post_r": 2.476,
+     "post_len": 49.6633
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.3686,
+     "angle_deg": 53.8727,
+     "post_r": 5.4227,
+     "post_len": 19.4201
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.7555,
+     "angle_deg": 96.0762,
+     "post_r": 5.1485,
+     "post_len": 25.3344
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 36.8,
+  "n_resolvable": 17,
+  "n_trackable": 23,
+  "eval_id": "af918f00d76602e8",
+  "seconds": 100.32,
+  "cached": false,
+  "mode": "random"
+ },
+ "best_so_far": [
+  22.11,
+  23.16,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8,
+  36.8
+ ],
+ "n_failed": 4,
+ "wall_s": 2466.7,
+ "width": 0.4,
+ "free": [
+  "r_bot",
+  "r_top",
+  "rf0",
+  "th0",
+  "pr0",
+  "pl0",
+  "rf1",
+  "th1",
+  "pr1",
+  "pl1",
+  "rf2",
+  "th2",
+  "pr2",
+  "pl2"
+ ],
+ "n_free": 14,
+ "n_total": 14,
+ "bounds": {
+  "r_bot": [
+   18.0,
+   26.8
+  ],
+  "r_top": [
+   18.160208,
+   26.960208
+  ],
+  "rf0": [
+   0.559906,
+   0.959906
+  ],
+  "th0": [
+   216.0,
+   360.0
+  ],
+  "pr0": [
+   1.624824,
+   3.424824
+  ],
+  "pl0": [
+   38.0,
+   60.0
+  ],
+  "rf1": [
+   0.0,
+   0.4
+  ],
+  "th1": [
+   15.568067,
+   159.568067
+  ],
+  "pr1": [
+   4.2,
+   6.0
+  ],
+  "pl1": [
+   10.19756,
+   32.19756
+  ],
+  "rf2": [
+   0.397395,
+   0.797395
+  ],
+  "th2": [
+   91.059358,
+   235.059358
+  ],
+  "pr2": [
+   4.2,
+   6.0
+  ],
+  "pl2": [
+   22.807678,
+   44.807678
+  ]
+ }
+}

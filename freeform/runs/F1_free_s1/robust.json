@@ -1,0 +1,433 @@
+{
+ "run_id": "F1_free_s1",
+ "tol_mm": 0.15,
+ "copies": 6,
+ "designs": {
+  "d7f672210d436874": {
+   "objective": 47.298,
+   "structure": "tube (radius x2) + 8 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 41.285,
+     "nominal": 46.61,
+     "tracked": 31,
+     "eval_id": "e1b1e0cdd2990b88",
+     "n_dofs": 355746
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 32.429,
+     "nominal": 38.68,
+     "tracked": 25,
+     "eval_id": "55d958cd76300af9",
+     "n_dofs": 363042
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 34.995,
+     "nominal": 45.18,
+     "tracked": 28,
+     "eval_id": "0a44fa8416e63597",
+     "n_dofs": 371295
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 42.364,
+     "nominal": 45.84,
+     "tracked": 30,
+     "eval_id": "7c03d1824cce20e0",
+     "n_dofs": 372717
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 43.416,
+     "nominal": 54.29,
+     "tracked": 33,
+     "eval_id": "720feb0a5e78727a",
+     "n_dofs": 372999
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 41.819,
+     "nominal": 48.44,
+     "tracked": 30,
+     "eval_id": "564a9597ad30944d",
+     "n_dofs": 361338
+    }
+   ],
+   "n_ok": 6,
+   "mean": 39.385,
+   "sd": 4.524,
+   "min": 32.429,
+   "mean_failed_as_zero": 39.385
+  },
+  "ebb5c35bef082fd3": {
+   "objective": 45.849,
+   "structure": "tube (bent x3, radius x2) + 8 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 37.004,
+     "nominal": 37.63,
+     "tracked": 26,
+     "eval_id": "028c159c5770b233",
+     "n_dofs": 385509
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 44.561,
+     "nominal": 46.2,
+     "tracked": 32,
+     "eval_id": "ce26c283bbac0d0c",
+     "n_dofs": 389694
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 28.693,
+     "nominal": 34.31,
+     "tracked": 25,
+     "eval_id": "78b74e1bbf0c4440",
+     "n_dofs": 393996
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 38.649,
+     "nominal": 44.74,
+     "tracked": 31,
+     "eval_id": "cdf1974c2bc26120",
+     "n_dofs": 386007
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 41.33,
+     "nominal": 50.14,
+     "tracked": 35,
+     "eval_id": "176eec2848bfd8c9",
+     "n_dofs": 400848
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 41.067,
+     "nominal": 45.5,
+     "tracked": 30,
+     "eval_id": "26155e75d3812f31",
+     "n_dofs": 388470
+    }
+   ],
+   "n_ok": 6,
+   "mean": 38.551,
+   "sd": 5.473,
+   "min": 28.693,
+   "mean_failed_as_zero": 38.551
+  },
+  "a8c431926c91c796": {
+   "objective": 43.092,
+   "structure": "tube (radius x2) + 6 plate",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 27.395,
+     "nominal": 38.14,
+     "tracked": 27,
+     "eval_id": "a5fe32fdb6d3b667",
+     "n_dofs": 67323
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 31.369,
+     "nominal": 37.3,
+     "tracked": 26,
+     "eval_id": "cab3b4df4b178323",
+     "n_dofs": 70614
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 32.134,
+     "nominal": 36.8,
+     "tracked": 25,
+     "eval_id": "03b95591cb829d6f",
+     "n_dofs": 72630
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 37.032,
+     "nominal": 42.01,
+     "tracked": 27,
+     "eval_id": "71cd7e0510ee8e79",
+     "n_dofs": 69561
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 26.957,
+     "nominal": 33.68,
+     "tracked": 23,
+     "eval_id": "3b5115616c698ce3",
+     "n_dofs": 70740
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 38.934,
+     "nominal": 44.67,
+     "tracked": 29,
+     "eval_id": "02899b4b59e82cee",
+     "n_dofs": 72516
+    }
+   ],
+   "n_ok": 6,
+   "mean": 32.303,
+   "sd": 4.897,
+   "min": 26.957,
+   "mean_failed_as_zero": 32.303
+  },
+  "ca4e72fa4c7afb81": {
+   "objective": 43.06,
+   "structure": "tube (radius x2) + 8 rod, bump x6",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 37.845,
+     "nominal": 46.96,
+     "tracked": 30,
+     "eval_id": "52c5ea145e7d4ff0",
+     "n_dofs": 380949
+    },
+    {
+     "k": 1,
+     "ok": false,
+     "reason": "solver process crashed (exit 3221225477)",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": null,
+     "n_dofs": null
+    },
+    {
+     "k": 2,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: NgException('Meshing failed!')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "cecbad0dd60dc2d5",
+     "n_dofs": null
+    },
+    {
+     "k": 3,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: NgException('Meshing failed!')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "1e90c311d97cc220",
+     "n_dofs": null
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 44.664,
+     "nominal": 45.86,
+     "tracked": 31,
+     "eval_id": "37d891762c3b4bad",
+     "n_dofs": 378501
+    },
+    {
+     "k": 5,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "8cbc8c5901bb39ed",
+     "n_dofs": null
+    }
+   ],
+   "n_ok": 2,
+   "mean": 41.255,
+   "sd": 4.822,
+   "min": 37.845,
+   "mean_failed_as_zero": 13.752
+  },
+  "48ebc82cf5fddb21": {
+   "objective": 39.562,
+   "structure": "tube (radius x2, ribs n7) + 8 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "3d2d8fbb092d4ab0",
+     "n_dofs": null
+    },
+    {
+     "k": 1,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "187c6a28d4cff4ad",
+     "n_dofs": null
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 34.629,
+     "nominal": 39.57,
+     "tracked": 24,
+     "eval_id": "92a37c55805e0de7",
+     "n_dofs": 509952
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 37.496,
+     "nominal": 41.1,
+     "tracked": 26,
+     "eval_id": "40bbc180ddef83cd",
+     "n_dofs": 494763
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 38.9,
+     "nominal": 47.24,
+     "tracked": 30,
+     "eval_id": "1b10af04865bfc45",
+     "n_dofs": 507618
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 44.386,
+     "nominal": 49.53,
+     "tracked": 30,
+     "eval_id": "07dfb7252199c563",
+     "n_dofs": 500949
+    }
+   ],
+   "n_ok": 4,
+   "mean": 38.853,
+   "sd": 4.095,
+   "min": 34.629,
+   "mean_failed_as_zero": 25.902
+  },
+  "e965cac47d86fcbc": {
+   "objective": 1.956,
+   "structure": "tube (bent x4, radius x4, lobes m2)",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 4.074,
+     "nominal": 5.83,
+     "tracked": 19,
+     "eval_id": "60f671e67464196f",
+     "n_dofs": 44640
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 4.906,
+     "nominal": 9.55,
+     "tracked": 22,
+     "eval_id": "a66e0eb39615a402",
+     "n_dofs": 47481
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 1.971,
+     "nominal": 2.24,
+     "tracked": 19,
+     "eval_id": "789bf35e412313c4",
+     "n_dofs": 44844
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 5.552,
+     "nominal": 9.62,
+     "tracked": 21,
+     "eval_id": "a9e03ec1fa398dce",
+     "n_dofs": 43047
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 6.549,
+     "nominal": 10.74,
+     "tracked": 20,
+     "eval_id": "a188fddf97faffa0",
+     "n_dofs": 45930
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 2.541,
+     "nominal": 9.52,
+     "tracked": 22,
+     "eval_id": "e46303b024c75cbb",
+     "n_dofs": 45999
+    }
+   ],
+   "n_ok": 6,
+   "mean": 4.266,
+   "sd": 1.764,
+   "min": 1.971,
+   "mean_failed_as_zero": 4.266
+  }
+ }
+}

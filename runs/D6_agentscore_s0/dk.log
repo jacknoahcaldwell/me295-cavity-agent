@@ -1,0 +1,108 @@
+== 12-03 20:17:04  status
+== 12-03 20:18:31  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": []}
+== 12-03 20:19:07  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.2, 1.0, 100], "ra": 3, "rb": 3}, {"type": "cut", "end": "bottom", "t": 0.1, "tilt_deg": 25, "toward_deg": 200}, {"type": "bump", "c": [0.5, 1.0, 250], "r": 6}, {"type": "pl
+== 12-03 20:19:54  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 0.7, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "plate", "a": [0.15, 1.0, 270], "b": [0.85,
+== 12-03 20:20:20  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 0.7, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "plate", "a": [0.15, 1.0, 270], "b": [0.85, 1
+[D6_agentscore_s0]  1/48 propose  prims=6 obj=14.928 best=14.928
+== 12-03 20:21:17  show --eval-id 6db24cc380fac8ff
+== 12-03 20:22:03  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": 0.05, "tilt_deg": 25, "toward_deg": 60}, {"type": "cut", "end": "top", "t": 0.95, "tilt_deg": 55, "toward_deg": 200}, {"type": "bump", "c": [0.3, 1.0, 320], "r": 5}, {"type": "bum
+== 12-03 20:22:19  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.2, 1.0, 180], "b": [1.15, 1.0, 250], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 0.7, 150], "b": [0.45
+== 12-03 20:23:06  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": -0.25, "tilt_deg": 30, "toward_deg": 140}, {"type": "bump", "c": [0.2, 1.0, 330], "r": 6}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 6}, {"type": "bump", "c": [0.85, 1.0, 200], 
+== 12-03 20:23:26  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 20, "toward_deg": 140}, {"type": "bump", "c": [0.2, 1.0, 330], "r": 6}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 6}, {"type": "bump", "c": [0.85, 1.0, 200], "r
+== 12-03 20:23:42  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "bump", "c": [0.2, 1.0, 330], "r": 6}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 6}, {"type": "bump", "c": [0.85, 1.0, 200], "r": 5}, {"type": "bump", "c": [-0.3, 1.0, 140], "r": 7}]}
+== 12-03 20:24:02  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 20, "toward_deg": 140}, {"type": "bump", "c": [0.2, 1.0, 330], "r": 6}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 6}, {"type": "bump", "c": [0.85, 1.0, 200], "r":
+[D6_agentscore_s0]  1/48 propose  prims=4 obj=0.000 best=14.928  FAILED, not charged (1 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+== 12-03 20:24:34  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": 0.04, "tilt_deg": 20, "toward_deg": 140}, {"type": "bump", "c": [0.25, 1.0, 330], "r": 5.5}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 5.5}, {"type": "bump", "c": [0.85, 1.0, 20
+== 12-03 20:24:49  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "cut", "end": "bottom", "t": 0.04, "tilt_deg": 20, "toward_deg": 140}, {"type": "bump", "c": [0.25, 1.0, 330], "r": 5.5}, {"type": "bump", "c": [0.55, 1.0, 80], "r": 5.5}, {"type": "bump", "c": [0.85, 1.0, 200]
+[D6_agentscore_s0]  2/48 propose  prims=4 obj=2.474 best=14.928
+== 12-03 20:25:46  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:26:02  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.
+[D6_agentscore_s0]  3/48 propose  prims=7 obj=30.576 best=30.576
+== 12-03 20:28:28  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:28:49  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.
+[D6_agentscore_s0]  4/48 propose  prims=8 obj=28.480 best=30.576
+== 12-03 20:31:29  check --spec {"family": "frustum", "params": {"r_bot": 24, "r_top": 18}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:31:45  check --spec {"family": "frustum", "params": {"r_bot": 40, "r_top": 33}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:32:11  check --spec {"family": "frustum", "params": {"r_bot": 24, "r_top": 18}, "metal": [{"type": "rod", "a": [-0.15, 1.0, 0], "b": [1.1, 1.0, 110], "ra": 6, "rb": 6}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.4,
+== 12-03 20:32:38  check --spec {"family": "frustum", "params": {"r_bot": 24, "r_top": 18}, "metal": [{"type": "rod", "a": [-0.15, 1.0, 0], "b": [1.1, 1.0, 160], "ra": 6, "rb": 6}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.6,
+== 12-03 20:33:15  check --spec {"family": "frustum", "params": {"r_bot": 24, "r_top": 18}, "metal": [{"type": "rod", "a": [-0.2, 0.5, 0], "b": [1.1, 1.0, 160], "ra": 6, "rb": 6}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.6, 
+== 12-03 20:34:16  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:34:26  check --spec {"family": "frustum", "params": {"r_bot": 36, "r_top": 26}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:34:49  try --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.
+[D6_agentscore_s0]  5/48 propose  prims=7 obj=24.182 best=30.576
+== 12-03 20:37:47  check --spec {"family": "frustum", "params": {"r_bot": 36, "r_top": 26}, "metal": [{"type": "rod", "a": [-0.5, 0.8, 0], "b": [1.5, 0.8, 90], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 0.75, 180], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.
+== 12-03 20:38:08  try --spec {"family": "frustum", "params": {"r_bot": 36, "r_top": 26}, "metal": [{"type": "rod", "a": [-0.5, 0.8, 0], "b": [1.5, 0.8, 90], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 0.75, 180], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.4,
+[D6_agentscore_s0]  6/48 propose  prims=7 obj=10.273 best=30.576
+== 12-03 20:40:16  check --spec {"family": "frustum", "params": {"r_bot": 34, "r_top": 24}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:40:32  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 
+== 12-03 20:40:55  try --spec {"family": "frustum", "params": {"r_bot": 34, "r_top": 24}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.45, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.
+[D6_agentscore_s0]  7/48 propose  prims=7 obj=14.932 best=30.576
+== 12-03 20:47:32  climb --eval-id 16d0021749126bab --calls 10
+[D6_agentscore_s0]  8/48 climb    prims=7 obj=20.203 best=30.576
+[D6_agentscore_s0]  9/48 climb    prims=7 obj=10.539 best=30.576
+[D6_agentscore_s0] 10/48 climb    prims=7 obj=20.412 best=30.576
+[D6_agentscore_s0] 11/48 climb    prims=7 obj=29.837 best=30.576
+[D6_agentscore_s0] 12/48 climb    prims=7 obj=23.318 best=30.576
+[D6_agentscore_s0] 13/48 climb    prims=7 obj=17.183 best=30.576
+[D6_agentscore_s0] 14/48 climb    prims=7 obj=28.287 best=30.576
+[D6_agentscore_s0] 15/48 climb    prims=7 obj=28.906 best=30.576
+[D6_agentscore_s0] 16/48 climb    prims=7 obj=31.221 best=31.221
+[D6_agentscore_s0] 17/48 climb    prims=7 obj=12.517 best=31.221
+== 12-03 21:23:38  climb --eval-id e0a928cda7815ca5 --calls 5 --free metal[5],metal[6]
+[D6_agentscore_s0] 18/48 climb    prims=7 obj=16.991 best=31.221
+   solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 18/48 climb    prims=7 obj=0.000 best=31.221  FAILED, not charged (2 of 20): solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 19/48 climb    prims=7 obj=13.906 best=31.221
+[D6_agentscore_s0] 20/48 climb    prims=7 obj=19.392 best=31.221
+[D6_agentscore_s0] 21/48 climb    prims=7 obj=29.310 best=31.221
+[D6_agentscore_s0] 22/48 climb    prims=7 obj=27.584 best=31.221
+== 12-03 21:43:10  climb --eval-id bbed27859c60d054 --calls 5
+[D6_agentscore_s0] 23/48 climb    prims=8 obj=14.957 best=31.221
+[D6_agentscore_s0] 24/48 climb    prims=8 obj=16.255 best=31.221
+[D6_agentscore_s0] 25/48 climb    prims=8 obj=24.212 best=31.221
+[D6_agentscore_s0] 26/48 climb    prims=8 obj=21.788 best=31.221
+[D6_agentscore_s0] 27/48 climb    prims=8 obj=23.543 best=31.221
+== 12-03 22:03:13  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.6, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.55, 335], "ra": 4, "rb": 3}, {"type": "plate", "a": [0.15, 1.0, 270], "b": [0.85, 
+== 12-03 22:03:36  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.3, 1.05, 150], "b": [0.45, 0.6, 205], "ra": 4, "rb": 3}, {"type": "rod", "a": [1.3, 1.05, 300], "b": [0.55, 0.55, 335], "ra": 4, "rb": 3}, {"type": "plate", "a": [0.15, 1.0, 270], "b": [0.85, 1.
+[D6_agentscore_s0] 28/48 propose  prims=8 obj=15.959 best=31.221
+[D6_agentscore_s0] 29/48 climb    prims=8 obj=13.013 best=31.221
+[D6_agentscore_s0] 30/48 climb    prims=8 obj=27.079 best=31.221
+[D6_agentscore_s0] 31/48 climb    prims=8 obj=11.883 best=31.221
+== 12-03 22:23:20  show --eval-id 179c48c53696d2f7
+== 12-03 22:23:30  show --eval-id fe0d4d3edaa6655a
+== 12-03 22:23:41  show --eval-id bea21750ee811392
+== 12-03 22:24:33  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.25, 1.0, 205], "b": [1.2, 1.0, 290], "ra": 4, "rb": 3.5}, {"type": "rod", "a": [-0.1, 1.0, 120], "b": [1.1, 1
+== 12-03 22:24:54  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [-0.2, 1.0, 0], "b": [1.15, 1.0, 110], "ra": 4.5, "rb": 4.5}, {"type": "rod", "a": [-0.25, 1.0, 205], "b": [1.2, 1.0, 290], "ra": 4, "rb": 3.5}, {"type": "rod", "a": [-0.1, 1.0, 120], "b": [1.1, 1.0
+[D6_agentscore_s0] 32/48 propose  prims=8 obj=28.649 best=31.221
+[D6_agentscore_s0] 33/48 climb    prims=8 obj=35.479 best=35.479
+[D6_agentscore_s0] 34/48 climb    prims=8 obj=22.537 best=35.479
+[D6_agentscore_s0] 35/48 climb    prims=8 obj=17.938 best=35.479
+== 12-03 22:42:38  status
+== 12-03 22:43:04  show --eval-id 7c891725eb5bbd71
+== 12-03 22:43:26  climb --eval-id 7c891725eb5bbd71 --calls 13
+[D6_agentscore_s0] 35/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (3 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_agentscore_s0] 36/48 climb    prims=8 obj=26.923 best=35.479
+[D6_agentscore_s0] 37/48 climb    prims=8 obj=29.941 best=35.479
+[D6_agentscore_s0] 38/48 climb    prims=8 obj=30.370 best=35.479
+   solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 38/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (4 of 20): solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 38/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (5 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_agentscore_s0] 39/48 climb    prims=8 obj=25.327 best=35.479
+   solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 39/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (6 of 20): solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 40/48 climb    prims=8 obj=29.230 best=35.479
+   solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 40/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (7 of 20): solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 41/48 climb    prims=8 obj=22.291 best=35.479
+   solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 41/48 climb    prims=8 obj=0.000 best=35.479  FAILED, not charged (8 of 20): solver process crashed (exit 3221225477)
+[D6_agentscore_s0] 42/48 climb    prims=8 obj=24.707 best=35.479
+[D6_agentscore_s0] 43/48 climb    prims=8 obj=34.466 best=35.479
+[D6_agentscore_s0] 44/48 climb    prims=8 obj=36.214 best=36.214
+[D6_agentscore_s0] 45/48 climb    prims=8 obj=31.832 best=36.214
+[D6_agentscore_s0] 46/48 climb    prims=8 obj=27.522 best=36.214
+[D6_agentscore_s0] 47/48 climb    prims=8 obj=38.112 best=38.112
+[D6_agentscore_s0] 48/48 climb    prims=8 obj=32.331 best=38.112
+== 12-03 23:39:47  status
+== 12-03 23:40:09  show --eval-id ef8d27ee18aef189
+== 12-03 23:42:11  validate --decision {"decision": "deliver", "diagnosis": "This round returned scores only (objective and nominal), so every reading comes from those two numbers. (1) Internal metal is required: wall-only symmetry breaking (tilted bottom cut plus 3 wall bumps) scored 2.474 (nominal 6.04). The cut plu

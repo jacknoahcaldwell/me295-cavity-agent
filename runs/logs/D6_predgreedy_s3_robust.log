@@ -1,0 +1,8 @@
+
+==== START 12-03 00:50:19 attempt 1
+   solver process crashed (exit 3221225477)
+   tolerance copy 0: FAILED solver process crashed (exit 3221225477)
+   tolerance copy 1: 10.80
+   tolerance copy 2: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 3: 16.83
+{"run": "D6_predgreedy_s3", "best": 17.814, "tolerance_mean": 13.814, "tolerance_min": 10.801}

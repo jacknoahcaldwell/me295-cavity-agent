@@ -1,0 +1,42 @@
+
+==== START 11-28 17:31:10 attempt 1
+[D4_bo_posts3_s3_local_hill05_c100]  1/12 dof=0.000 sigma=0.050 
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\me295_desktop_20261128\SweepProject\me295-d4\baselines\local_search.py", line 174, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\me295_desktop_20261128\SweepProject\me295-d4\baselines\local_search.py", line 162, in main
+    s, info = run_hill(base, a.sigma, a.extra, a.seed, rid, out)
+              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\me295_desktop_20261128\SweepProject\me295-d4\baselines\local_search.py", line 116, in run_hill
+    res = rb.evaluate_isolated(spec, brief, log, run_id, fn=rb.evaluate)
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\me295_desktop_20261128\SweepProject\me295-d4\baselines\run_baseline.py", line 84, in evaluate_isolated
+    out, _ = p.communicate(timeout=EVAL_TIMEOUT_S)
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1640, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1092, in join
+    self._handle.join(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt
+
+==== START 11-28 17:34:20 attempt 1
+[D4_bo_posts3_s3_local_hill05_c100]  1/12 dof=0.000 sigma=0.050 
+[D4_bo_posts3_s3_local_hill05_c100]  2/12 dof=16.420 sigma=0.040 
+[D4_bo_posts3_s3_local_hill05_c100]  3/12 dof=28.670 sigma=0.032 
+[D4_bo_posts3_s3_local_hill05_c100]  4/12 dof=0.000 sigma=0.026 
+[D4_bo_posts3_s3_local_hill05_c100]  5/12 dof=28.980 sigma=0.020 
+[D4_bo_posts3_s3_local_hill05_c100]  6/12 dof=17.910 sigma=0.016 
+[D4_bo_posts3_s3_local_hill05_c100]  7/12 dof=26.350 sigma=0.013 
+[D4_bo_posts3_s3_local_hill05_c100]  8/12 dof=27.590 sigma=0.010 
+[D4_bo_posts3_s3_local_hill05_c100]  9/12 dof=34.510 sigma=0.008 
+[D4_bo_posts3_s3_local_hill05_c100] 10/12 dof=29.130 sigma=0.007 
+[D4_bo_posts3_s3_local_hill05_c100] 11/12 dof=24.690 sigma=0.005 
+[D4_bo_posts3_s3_local_hill05_c100] 12/12 dof=24.470 sigma=0.005 
+{"run_id": "D4_bo_posts3_s3_local_hill05_c100", "baseline_best_dof": 36.53, "best_dof": 34.51, "n_failed": 2, "wall_s": 2626.8}

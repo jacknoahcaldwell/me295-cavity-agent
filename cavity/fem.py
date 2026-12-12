@@ -51,15 +51,41 @@ def _csr(mat):
                          shape=(mat.height, mat.width))
 
 
+RESID_MAX = 1e-6        # an eigen residual above this from the fast factorisation -> solve again with the default
+
+
+def inverse_type():
+    """Direct factorisation of the shifted matrix: "" = NGSolve's default (a general, serial LU here;
+    every solve up to 2026-12-03 used it), or an NGSolve inverse name.  "sparsecholesky" (symmetric,
+    multithreaded) gives the same eigenpairs several times faster with a third of the memory
+    (D6_DESIGN.md, "Equivalence check"); it does not pivot and the shifted matrix is indefinite, hence
+    the residual check and the fallback in solve_solid.  Set by ME295_INVERSE, or by the one-line file
+    cavity/solver_inverse.txt, which also reaches runs whose environment is already fixed (every
+    solve is a new process).  "default" or an empty value mean the default."""
+    v = os.environ.get("ME295_INVERSE")
+    if v is None:
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver_inverse.txt"), encoding="utf-8") as fh:
+                v = fh.read()
+        except OSError:
+            v = ""
+    v = v.strip()
+    return "" if v == "default" else v
+
+
 def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
-                fmax_oil=FMAX_OIL, extra_pts_mm=None, verbose=False, max_dofs=None):
+                fmax_oil=FMAX_OIL, extra_pts_mm=None, verbose=False, max_dofs=None, with_curl=False, on_meshed=None):
     """Eigenmodes of the void `solid` (OCC, metres) in [fmin_oil, fmax_oil] GHz (oil frame).
 
     pts_mm: (N, 3) sample points inside the void (mm); fields are sampled there and each
     mode is normalised to unit discrete energy, sum |E|^2 dV = 1.  extra_pts_mm (optional,
     e.g. probe tips) are sampled with the same normalisation and returned as E_extra.
     Returns a basis dict: pts_mm, dV_mm3, E (M,N,3) float32, freq_GHz (oil), freq_vac_GHz,
-    eps_bg, n_tets, n_dofs, solve_s, eigen_residual_max (and E_extra if requested)."""
+    eps_bg, n_tets, n_dofs, solve_s, eigen_residual_max, inverse (and E_extra if requested).
+    with_curl=True adds H (M,N,3) float32 = curl E / k at the same points with the same
+    normalisation, so that sum |H|^2 dV is 1 as well (equal electric and magnetic energy).
+    on_meshed(n_dofs) is called once the mesh exists and is within max_dofs, i.e. just before the
+    expensive part (assembly, factorisation, eigen solve) starts."""
     import ngsolve
     from netgen.occ import OCCGeometry
     from ngsolve import Mesh, HCurl, BilinearForm, curl, dx, GridFunction
@@ -75,6 +101,8 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
         raise ValueError("mesh too large for this machine: %d unknowns > %d (thin or long pins "
                          "and large volumes refine the mesh; use a thicker/shorter pin or less volume)"
                          % (fes.ndof, max_dofs))
+    if on_meshed is not None:
+        on_meshed(int(fes.ndof))
     u, v = fes.TnT()
     lam_lo = (2 * np.pi * fmin_oil * np.sqrt(EPS_OIL) * 1e9 / C0) ** 2
     lam_hi = (2 * np.pi * fmax_oil * np.sqrt(EPS_OIL) * 1e9 / C0) ** 2
@@ -89,35 +117,65 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
             ngsolve.SetNumThreads(_threads)
         except Exception:
             pass
+    inverse = inverse_type()
     with ngsolve.TaskManager():
         a.Assemble(); m.Assemble(); ks.Assemble()
-        inv = ks.mat.Inverse(fes.FreeDofs())
+        try:
+            inv = ks.mat.Inverse(fes.FreeDofs(), inverse=inverse) if inverse else ks.mat.Inverse(fes.FreeDofs())
+        except Exception:
+            if not inverse:
+                raise
+            inverse, inv = "default (fallback: no %s)" % inverse, ks.mat.Inverse(fes.FreeDofs())
     free = np.fromiter((bool(b) for b in fes.FreeDofs()), bool, count=fes.ndof)
     A = _csr(a.mat)[free][:, free]
     M = _csr(m.mat)[free][:, free]
     nfree = int(free.sum())
-    rhs, sol = ks.mat.CreateColVector(), ks.mat.CreateColVector()
 
-    def opinv(xv):
-        rhs.FV().NumPy()[:] = 0.0
-        rhs.FV().NumPy()[free] = xv
-        sol.data = inv * rhs
-        return sol.FV().NumPy()[free].copy()
+    def spectrum(inv, threaded):
+        """Eigenpairs in the window by shift-invert Lanczos.  threaded: the back-solves of the fast
+        factorisation only run in parallel inside the TaskManager (outside it they are slower than
+        the default's)."""
+        rhs, sol = ks.mat.CreateColVector(), ks.mat.CreateColVector()
 
-    OP = LinearOperator((nfree, nfree), matvec=opinv, dtype=float)
-    k = 36
-    while True:
-        w, V = eigsh(A, k=k, M=M, sigma=sigma, which="LM", OPinv=OP, tol=1e-9)
-        phys = w > 0.02 * lam_hi
-        if (np.abs(w - sigma).max() >= radius) or (not phys.all()) or k >= K_MAX:
-            break
-        k = min(K_MAX, int(k * 1.6))
-    keep = phys & (w >= lam_lo * 0.98) & (w <= lam_hi * 1.0)
-    w, V = w[keep], V[:, keep]
-    o = np.argsort(w)
-    w, V = w[o], V[:, o]
-    resid = [float(np.linalg.norm(A @ V[:, j] - w[j] * (M @ V[:, j])) /
-                   max(np.linalg.norm(A @ V[:, j]), 1e-300)) for j in range(len(w))]
+        def opinv(xv):
+            rhs.FV().NumPy()[:] = 0.0
+            rhs.FV().NumPy()[free] = xv
+            sol.data = inv * rhs
+            return sol.FV().NumPy()[free].copy()
+
+        OP = LinearOperator((nfree, nfree), matvec=opinv, dtype=float)
+        k = 36
+        while True:
+            if threaded:
+                with ngsolve.TaskManager():
+                    w, V = eigsh(A, k=k, M=M, sigma=sigma, which="LM", OPinv=OP, tol=1e-9)
+            else:
+                w, V = eigsh(A, k=k, M=M, sigma=sigma, which="LM", OPinv=OP, tol=1e-9)
+            phys = w > 0.02 * lam_hi
+            if (np.abs(w - sigma).max() >= radius) or (not phys.all()) or k >= K_MAX:
+                break
+            k = min(K_MAX, int(k * 1.6))
+        keep = phys & (w >= lam_lo * 0.98) & (w <= lam_hi * 1.0)
+        w, V = w[keep], V[:, keep]
+        o = np.argsort(w)
+        w, V = w[o], V[:, o]
+        resid = [float(np.linalg.norm(A @ V[:, j] - w[j] * (M @ V[:, j])) /
+                       max(np.linalg.norm(A @ V[:, j]), 1e-300)) for j in range(len(w))]
+        return w, V, resid, k
+
+    fast = bool(inverse) and not inverse.startswith("default")
+    try:
+        w, V, resid, k = spectrum(inv, fast)
+        redo = fast and bool(resid) and max(resid) > RESID_MAX
+    except Exception:
+        if not fast:
+            raise
+        redo = True
+    if redo:                                                    # the unpivoted factorisation failed on this matrix
+        inverse = "default (fallback from %s)" % inverse
+        with ngsolve.TaskManager():
+            inv = ks.mat.Inverse(fes.FreeDofs())
+        w, V, resid, k = spectrum(inv, False)
     t_solve = time.time() - t0
     f_vac = C0 * np.sqrt(w) / (2 * np.pi) / 1e9
     if verbose:
@@ -135,6 +193,7 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
     pts, mp = pts[ok], mp[ok]
     gf = GridFunction(fes)
     E = np.empty((len(w), len(pts), 3), np.float32)
+    H = np.empty((len(w), len(pts), 3), np.float32) if with_curl else None
     nrm = np.empty(len(w))
     for j in range(len(w)):
         gf.vec.FV().NumPy()[:] = 0.0
@@ -142,9 +201,14 @@ def solve_solid(solid, pts_mm, dV_mm3, maxh_mm=5.0, order=2, fmin_oil=FMIN_OIL,
         val = np.asarray(gf(mp), float)
         nrm[j] = np.sqrt((val ** 2).sum() * dV_mm3) or 1.0
         E[j] = val / nrm[j]
+        if with_curl:
+            H[j] = np.asarray(curl(gf)(mp), float) / (np.sqrt(w[j]) * nrm[j])
     out = dict(pts_mm=pts, dV_mm3=float(dV_mm3), E=E, freq_GHz=f_vac / np.sqrt(EPS_OIL),
                freq_vac_GHz=f_vac, eps_bg=EPS_OIL, n_tets=int(mesh.ne), n_dofs=int(fes.ndof),
-               solve_s=t_solve, eigen_residual_max=float(max(resid)) if resid else 0.0)
+               solve_s=t_solve, eigen_residual_max=float(max(resid)) if resid else 0.0,
+               inverse=inverse or "default")
+    if with_curl:
+        out["H"] = H
     if extra_pts_mm is not None and len(extra_pts_mm):
         xp = np.asarray(extra_pts_mm, float)
         okx, mpx = sample(xp)

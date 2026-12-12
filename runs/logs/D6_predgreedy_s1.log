@@ -1,0 +1,79 @@
+
+==== START 12-02 16:37:16 attempt 1
+[D6_predgreedy_s1]  1/48 explore  prims=3 obj=5.380 best=5.380
+[D6_predgreedy_s1]  2/48 explore  prims=3 obj=4.582 best=5.380
+[D6_predgreedy_s1]  3/48 explore  prims=3 obj=24.612 best=24.612
+[D6_predgreedy_s1]  4/48 explore  prims=3 obj=3.013 best=24.612
+[D6_predgreedy_s1]  5/48 explore  prims=3 obj=16.388 best=24.612
+[D6_predgreedy_s1]  6/48 explore  prims=3 obj=2.242 best=24.612
+[D6_predgreedy_s1]  7/48 explore  prims=3 obj=11.795 best=24.612
+[D6_predgreedy_s1]  8/48 explore  prims=3 obj=6.944 best=24.612
+[D6_predgreedy_s1]  9/48 explore  prims=3 obj=7.901 best=24.612
+[D6_predgreedy_s1] 10/48 explore  prims=3 obj=7.229 best=24.612
+[D6_predgreedy_s1] 11/48 explore  prims=3 obj=13.041 best=24.612
+[D6_predgreedy_s1] 12/48 explore  prims=3 obj=7.764 best=24.612
+[D6_predgreedy_s1] 13/48 add      prims=4 obj=29.751 best=29.751
+[D6_predgreedy_s1] 13/48 add      prims=5 obj=0.000 best=29.751  FAILED, not charged (1 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 14/48 add      prims=5 obj=35.751 best=35.751
+[D6_predgreedy_s1] 15/48 add      prims=6 obj=30.452 best=35.751
+[D6_predgreedy_s1] 16/48 add      prims=6 obj=35.392 best=35.751
+   solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 16/48 add      prims=6 obj=0.000 best=35.751  FAILED, not charged (2 of 20): solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 17/48 climb    prims=5 obj=23.924 best=35.751
+[D6_predgreedy_s1] 17/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (3 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_predgreedy_s1] 18/48 climb    prims=5 obj=18.269 best=35.751
+   solver process crashed (exit 3221226356)
+[D6_predgreedy_s1] 18/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (4 of 20): solver process crashed (exit 3221226356)
+[D6_predgreedy_s1] 19/48 climb    prims=5 obj=26.706 best=35.751
+[D6_predgreedy_s1] 20/48 climb    prims=5 obj=18.086 best=35.751
+[D6_predgreedy_s1] 21/48 climb    prims=5 obj=23.453 best=35.751
+[D6_predgreedy_s1] 22/48 climb    prims=5 obj=26.059 best=35.751
+   solver timed out after 40 min (killed)
+[D6_predgreedy_s1] 22/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (5 of 20): solver timed out after 40 min (killed)
+[D6_predgreedy_s1] 22/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (6 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_predgreedy_s1] 22/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (7 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 23/48 climb    prims=5 obj=32.107 best=35.751
+[D6_predgreedy_s1] 23/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (8 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 24/48 climb    prims=5 obj=33.799 best=35.751
+[D6_predgreedy_s1] 25/48 climb    prims=5 obj=24.882 best=35.751
+[D6_predgreedy_s1] 25/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (9 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_predgreedy_s1] 26/48 climb    prims=5 obj=18.694 best=35.751
+[D6_predgreedy_s1] 26/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (10 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 27/48 climb    prims=5 obj=27.624 best=35.751
+[D6_predgreedy_s1] 28/48 climb    prims=5 obj=27.602 best=35.751
+[D6_predgreedy_s1] 29/48 climb    prims=5 obj=26.581 best=35.751
+[D6_predgreedy_s1] 30/48 climb    prims=5 obj=33.304 best=35.751
+[D6_predgreedy_s1] 30/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (11 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_predgreedy_s1] 31/48 climb    prims=5 obj=19.093 best=35.751
+[D6_predgreedy_s1] 31/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (12 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_predgreedy_s1] 32/48 climb    prims=5 obj=24.785 best=35.751
+[D6_predgreedy_s1] 33/48 climb    prims=5 obj=21.433 best=35.751
+   solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 33/48 climb    prims=5 obj=0.000 best=35.751  FAILED, not charged (13 of 20): solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 34/48 climb    prims=5 obj=39.504 best=39.504
+[D6_predgreedy_s1] 34/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (14 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 34/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (15 of 20): solver: NgException('Meshing failed!')
+   solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 34/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (16 of 20): solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 34/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (17 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 35/48 climb    prims=5 obj=28.919 best=39.504
+[D6_predgreedy_s1] 36/48 climb    prims=5 obj=39.111 best=39.504
+[D6_predgreedy_s1] 37/48 climb    prims=5 obj=33.236 best=39.504
+[D6_predgreedy_s1] 38/48 climb    prims=5 obj=32.063 best=39.504
+[D6_predgreedy_s1] 39/48 climb    prims=5 obj=32.935 best=39.504
+[D6_predgreedy_s1] 39/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (18 of 20): solver: NgException('Meshing failed!')
+[D6_predgreedy_s1] 40/48 climb    prims=5 obj=23.668 best=39.504
+   solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 40/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (19 of 20): solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 41/48 climb    prims=5 obj=35.241 best=39.504
+[D6_predgreedy_s1] 42/48 climb    prims=5 obj=37.249 best=39.504
+[D6_predgreedy_s1] 42/48 climb    prims=5 obj=0.000 best=39.504  FAILED, not charged (20 of 20): solver: NgException('Meshing failed!')
+   solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 43/48 climb    prims=5 obj=0.000 best=39.504  FAILED: solver process crashed (exit 3221225477)
+[D6_predgreedy_s1] 44/48 climb    prims=5 obj=34.036 best=39.504
+[D6_predgreedy_s1] 45/48 climb    prims=5 obj=34.321 best=39.504
+[D6_predgreedy_s1] 46/48 climb    prims=5 obj=38.681 best=39.504
+[D6_predgreedy_s1] 47/48 climb    prims=5 obj=24.603 best=39.504
+   solver process crashed (exit 3221226356)
+[D6_predgreedy_s1] 48/48 climb    prims=5 obj=0.000 best=39.504  FAILED: solver process crashed (exit 3221226356)
+{"run_id": "D6_predgreedy_s1", "best_dof": 39.504, "best_nominal": 43.95, "best_n_prims": 5, "n_failed": 2, "n_free_fails": 20, "wall_s": 14181.2}

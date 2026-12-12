@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_rand_s5_0b48fc71_metal_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "29e8945bda3f14a3": {
+   "objective": 46.316,
+   "structure": "tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump, 1 plate, rod x2",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 31.036,
+     "nominal": 33.7,
+     "tracked": 25,
+     "eval_id": "5370d5123d132e37",
+     "n_dofs": 210342
+    },
+    {
+     "k": 1,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 5.69 mL of metal, the design has 9.36 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "bbba3999a818915a",
+     "n_dofs": null
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 30.749,
+     "nominal": 34.09,
+     "tracked": 25,
+     "eval_id": "edc18ef0bd48a0e4",
+     "n_dofs": 210225
+    },
+    {
+     "k": 3,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "953dc82cea95c9d1",
+     "n_dofs": null
+    },
+    {
+     "k": 4,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "e3ca94680957d26d",
+     "n_dofs": null
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 26.31,
+     "nominal": 41.17,
+     "tracked": 25,
+     "eval_id": "2e71260f7db6f3c3",
+     "n_dofs": 204672
+    },
+    {
+     "k": 6,
+     "ok": true,
+     "reason": null,
+     "objective": 39.188,
+     "nominal": 42.62,
+     "tracked": 27,
+     "eval_id": "3737b167b467ca65",
+     "n_dofs": 216330
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 46.052,
+     "nominal": 51.51,
+     "tracked": 30,
+     "eval_id": "9d3931b31a329ece",
+     "n_dofs": 215520
+    },
+    {
+     "k": 8,
+     "ok": false,
+     "reason": "solver timed out after 40 min (killed)",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": null,
+     "n_dofs": null
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 28.612,
+     "nominal": 37.94,
+     "tracked": 25,
+     "eval_id": "eebe9ce7bae432c7",
+     "n_dofs": 204336
+    }
+   ],
+   "n_ok": 6,
+   "mean": 33.658,
+   "sd": 7.47,
+   "min": 26.31,
+   "mean_failed_as_zero": 20.195
+  }
+ }
+}

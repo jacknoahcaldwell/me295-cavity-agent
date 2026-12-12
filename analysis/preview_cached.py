@@ -42,7 +42,8 @@ def main():
     items.sort(key=lambda r: -objective(r["score"]))
     built = []
     for k, r in enumerate(items):
-        prof, posts, info, issues = solid3d.audit(r["spec"], brief_volume(r["spec"], a.brief))
+        from cavity.briefs import print_rules
+        prof, posts, info, issues = solid3d.audit(r["spec"], brief_volume(r["spec"], a.brief), rules=print_rules(a.brief))
         tips = g.probe_tips(prof, r) if BRIEFS[a.brief].get("probes") else []
         sc = r["score"]
         blob = sc.get("blob") or {}

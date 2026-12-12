@@ -1,0 +1,212 @@
+{
+ "run_id": "D4_bo_posts3_s4_agent_v2a_r2",
+ "baseline": "D4_bo_posts3_s4",
+ "extra": 12,
+ "returncode": 0,
+ "wall_s": 1933.6,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "prompt_version": "v2",
+ "cost_usd": 2.8443777999999997,
+ "usage": {
+  "input_tokens": 38,
+  "cache_creation_input_tokens": 130562,
+  "cache_read_input_tokens": 1231849,
+  "output_tokens": 77668,
+  "output_tokens_details": {
+   "thinking_tokens": 66347
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 130562,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1971,
+    "cache_read_input_tokens": 130300,
+    "cache_creation_input_tokens": 4560,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 4560
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "parameter",
+  "diagnosis": "Baseline best b075424b58eaa30c: localizable_3d 0.361 (precise_3d 0.6285, ambiguous_3d 0.538). Ambiguity is the dominant loss: twin shares other 0.393, same_height_ring 0.121, mirror_top_bottom 0.013, mirror_left_right 0.012; imprecise_share_3d 0.372. End zones are not binding: only the cone-tip axial zones (0-0.08, 0.92-1.00) are below 3 sigma and the end height-fifths (0.17, 0.099) hold only about 10 mL each per the profile. 26 of 30 windows tracked: 3 crowded (3.376, 4.525, 5.441 GHz, beta above 1 so 26-32 MHz lines, 21-37 MHz from their split m>=1 partners) and 1 dark (4.641 GHz, -22 dB). Sectors without posts are weakest (180-300 deg: 0.28, 0.275 vs 0.435-0.458). Evidence from this round: the tracked-window count sets the ambiguity. Harmonic family with no posts (6a7094cd048b5ee6): 26 modes, 19 tracked (5 dark), ambiguous 0.926, objective 6.53. Longer posts (bde00faca092027d): 33 modes but 22 tracked (10 dark), ambiguous 0.654, objective 23.49. BO best (13aa254fcf355a3a): 31 modes, 24 tracked (6 dark, 1 crowded), ambiguous 0.578, objective 33.0. Baseline: 26 tracked, 0.538, 36.1. Posts add about 5 in-band resonances (31 vs 26 modes), but an added mode only helps if the single wall-probe pair sees it, and every dark window reports visible_to_some_pair true.",
+  "targeted_deficiency": "untrackable_windows",
+  "rationale": "Structural alternatives were checked and ruled out. Harmonic and loft silently drop features3d (check: n_offaxis_posts 0), and the harmonic test lost the post resonances and scored 6.53. A coax_post cannot coexist with the off-axis pins (check: min wall radius collapses to 4 mm). Lengthening all pins added 2 modes but darkened 10 windows (23.49). So frustum + 3 posts at the baseline sweet spot is the right family, and the remaining lever is retuning: post lengths, near-axis post thickness and barrel radii move split partners and post resonances apart while the known-good post layout (angles and r_frac fixed) keeps windows visible. This cuts the 14-D baseline box to 6-D, keeps post_r >= 2.8 mm (all three mesh-too-large failures had a pin of 2.24 mm or less) and excludes the long-post region. Outcome: 10 calls (1 failure) reached a best of 33.0 (13aa254fcf355a3a), below the baseline 36.1. Retuning traded crowded windows for dark ones (n_crowded 3 to 1 but n_dark 1 to 6). The family looks saturated near 36 under the single-pair visibility rule.",
+  "template": {
+   "family": "frustum",
+   "params": {
+    "r_bot": "$r_bot",
+    "r_top": "$r_top"
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6035,
+     "angle_deg": 97.827,
+     "post_r": 5.4215,
+     "post_len": "$pl0"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.1645,
+     "angle_deg": 322.5097,
+     "post_r": "$pr1",
+     "post_len": "$pl1"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.4658,
+     "angle_deg": 16.5527,
+     "post_r": 5.8211,
+     "post_len": "$pl2"
+    }
+   ]
+  },
+  "bounds": {
+   "r_bot": [
+    24.5,
+    26.5
+   ],
+   "r_top": [
+    23.5,
+    25.5
+   ],
+   "pl0": [
+    19,
+    32
+   ],
+   "pr1": [
+    2.8,
+    3.6
+   ],
+   "pl1": [
+    30,
+    43
+   ],
+   "pl2": [
+    43,
+    51
+   ]
+  },
+  "binding_constraint": "Two-probe transmission visibility: a single wall-probe pair (3 mm depth) must see every mode at >= -20 dB. Designs with more modes lose them to darkness (10 dark at 33 modes, 6 dark at 31), although every dark window is visible to some other pair.",
+  "proposed_relaxation": "Let a window count if any of two probe pairs (or a third probe) sees it. That would recover the 6-10 dark windows and let longer-post designs (33 modes) turn their added resonances into tracked windows.",
+  "best_eval_id": "13aa254fcf355a3a",
+  "expected_effect": "Expected: n_trackable_windows up from 26 toward 28-30 (fewer crowded split partners), ambiguous_3d down from 0.538, localizable_3d up from 0.361. Observed: best retuned design had 24 tracked (n_crowded 1 but n_dark 6), ambiguous_3d 0.578, localizable_3d 0.330, so the expected rise did not happen."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "solver_calls_used": 12,
+ "agent_best": {
+  "eval_id": "13aa254fcf355a3a",
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 25.1076,
+    "r_top": 25.3293
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6035,
+     "angle_deg": 97.827,
+     "post_r": 5.4215,
+     "post_len": 21.4534
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.1645,
+     "angle_deg": 322.5097,
+     "post_r": 3.5159,
+     "post_len": 31.9954
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.4658,
+     "angle_deg": 16.5527,
+     "post_r": 5.8211,
+     "post_len": 45.3676
+    }
+   ]
+  },
+  "ok": true,
+  "dof": 33.0,
+  "n_resolvable": 15,
+  "via": "optimize"
+ },
+ "baseline_best_dof": 36.1,
+ "control_best_dof": 34.09,
+ "control_best": {
+  "i": 10,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 27.0641,
+    "r_top": 21.5351
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6201,
+     "angle_deg": 147.9351,
+     "post_r": 4.3726,
+     "post_len": 16.021
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.5514,
+     "angle_deg": 298.1811,
+     "post_r": 5.6297,
+     "post_len": 33.9846
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.4299,
+     "angle_deg": 58.938,
+     "post_r": 5.4691,
+     "post_len": 41.9913
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 34.09,
+  "n_resolvable": 15,
+  "n_trackable": 22,
+  "eval_id": "0ebd97f81f61a111",
+  "seconds": 64.02,
+  "cached": false,
+  "lengthscale": 0.4,
+  "noise": 0.05,
+  "ei_max": 1.2378788685021478,
+  "mode": "ei"
+ }
+}

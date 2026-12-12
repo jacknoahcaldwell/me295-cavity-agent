@@ -67,7 +67,8 @@ def cmd_check(a):
         vol = _brief_volume(led, spec)
         if not isinstance(vol, (int, float)):
             raise ValueError("spec needs a numeric volume_mL")
-        prof, posts, info, issues = solid3d.audit(spec, float(vol))
+        from cavity.briefs import print_rules
+        prof, posts, info, issues = solid3d.audit(spec, float(vol), rules=print_rules(led["brief"]))
     except (ValueError, KeyError, TypeError) as e:
         return _out(dict(ok=False, stage="build", reason=str(e), charged=0))
     _out(dict(ok=not issues, stage="audit", printable=not issues, print_issues=issues, build=info,

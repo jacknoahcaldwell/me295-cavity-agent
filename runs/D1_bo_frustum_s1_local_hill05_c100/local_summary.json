@@ -1,0 +1,51 @@
+{
+ "run_id": "D1_bo_frustum_s1_local_hill05_c100",
+ "baseline": "D1_bo_frustum_s1",
+ "method": "hill",
+ "tag": "hill05",
+ "seed": 100,
+ "extra": 12,
+ "brief": "D1",
+ "baseline_best_dof": 13.997939722906162,
+ "best_dof": 12.998307408582464,
+ "best": {
+  "i": 9,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 12.8151,
+    "r_top": 16.7381
+   }
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 12.998307408582464,
+  "n_resolvable": 13,
+  "n_trackable": 14,
+  "eval_id": "5b7e0259c46075ce",
+  "seconds": 7.65,
+  "cached": false,
+  "mode": "hill",
+  "sigma": 0.00839,
+  "accepted": false
+ },
+ "best_so_far": [
+  12.998022402981322,
+  12.998022402981322,
+  12.998022402981322,
+  12.998022402981322,
+  12.998022402981322,
+  12.998022402981322,
+  12.998022402981322,
+  12.998091003395682,
+  12.998307408582464,
+  12.998307408582464,
+  12.998307408582464,
+  12.998307408582464
+ ],
+ "n_failed": 0,
+ "wall_s": 113.5,
+ "sigma0": 0.05,
+ "n_free": 2,
+ "n_total": 2
+}

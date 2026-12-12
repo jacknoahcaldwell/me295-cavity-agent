@@ -1,0 +1,163 @@
+{
+ "run_id": "D5_fixed3_s0_b6",
+ "arm": "fixed3",
+ "seed": 0,
+ "sigma": 0.002,
+ "draws": 32,
+ "best_i": 1,
+ "best_nominal": 21.88,
+ "best_jitter": {
+  "i": 1,
+  "n_pins": 3,
+  "eval_id": "c993bf926ea23881",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 21.88,
+  "nominal": 21.88,
+  "mean": 16.794,
+  "p10": 12.594,
+  "min": 8.74,
+  "max": 22.01,
+  "std": 4.159,
+  "tracked_nominal": 21,
+  "tracked_mean": 19.75,
+  "pair": [
+   69,
+   73
+  ]
+ },
+ "robust_pick": {
+  "i": 3,
+  "n_pins": 3,
+  "eval_id": "282f762ceb586287",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 20.2,
+  "nominal": 20.2,
+  "mean": 17.959,
+  "p10": 14.293,
+  "min": 13.3,
+  "max": 20.95,
+  "std": 2.233,
+  "tracked_nominal": 22,
+  "tracked_mean": 21.38,
+  "pair": [
+   16,
+   64
+  ]
+ },
+ "designs": [
+  {
+   "i": 1,
+   "n_pins": 3,
+   "eval_id": "c993bf926ea23881",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 21.88,
+   "nominal": 21.88,
+   "mean": 16.794,
+   "p10": 12.594,
+   "min": 8.74,
+   "max": 22.01,
+   "std": 4.159,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.75,
+   "pair": [
+    69,
+    73
+   ]
+  },
+  {
+   "i": 2,
+   "n_pins": 3,
+   "eval_id": "dda5fbe7249285ac",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 21.26,
+   "nominal": 21.26,
+   "mean": 16.629,
+   "p10": 12.909,
+   "min": 8.63,
+   "max": 26.47,
+   "std": 4.127,
+   "tracked_nominal": 23,
+   "tracked_mean": 21.5,
+   "pair": [
+    22,
+    33
+   ]
+  },
+  {
+   "i": 3,
+   "n_pins": 3,
+   "eval_id": "282f762ceb586287",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 20.2,
+   "nominal": 20.2,
+   "mean": 17.959,
+   "p10": 14.293,
+   "min": 13.3,
+   "max": 20.95,
+   "std": 2.233,
+   "tracked_nominal": 22,
+   "tracked_mean": 21.38,
+   "pair": [
+    16,
+    64
+   ]
+  }
+ ],
+ "tolerance": {
+  "tol_mm": 0.15,
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 13.84,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 33.7909,
+      "r_top": 18.3348
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 184.7897,
+       "post_r": 5.7333,
+       "post_len": 8.746,
+       "r_center": 11.4192
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 24.5497,
+       "post_r": 3.1242,
+       "post_len": 28.6804,
+       "r_center": 13.0261
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 203.4869,
+       "post_r": 2.5925,
+       "post_len": 18.0617,
+       "r_center": 14.4581
+      }
+     ]
+    },
+    "eval_id": "dd39fd09d5cecdfb",
+    "n_dofs": 207678
+   }
+  ],
+  "nominal": 21.88,
+  "n_ok": 1,
+  "mean": 13.84,
+  "min": 13.84,
+  "mean_failed_as_zero": 13.84
+ },
+ "wall_s": 31.0
+}

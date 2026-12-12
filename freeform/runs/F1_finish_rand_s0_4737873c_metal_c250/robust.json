@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_rand_s0_4737873c_metal_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "7f1b18256ebdc236": {
+   "objective": 39.758,
+   "structure": "tube (radius x3, dimple, dimple) + 2 bump, 2 plate, plate x5",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 35.722,
+     "nominal": 48.95,
+     "tracked": 30,
+     "eval_id": "69f6c052ff0b0058",
+     "n_dofs": 72162
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 37.216,
+     "nominal": 39.54,
+     "tracked": 29,
+     "eval_id": "8e0db7e231decdae",
+     "n_dofs": 71358
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 31.661,
+     "nominal": 35.12,
+     "tracked": 26,
+     "eval_id": "6d27468a71b2e4ea",
+     "n_dofs": 70908
+    },
+    {
+     "k": 3,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 6.32 mL of metal, the design has 6.79 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "2aef870b207bee5c",
+     "n_dofs": null
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 27.63,
+     "nominal": 29.86,
+     "tracked": 24,
+     "eval_id": "a051c729a28475b3",
+     "n_dofs": 71532
+    },
+    {
+     "k": 5,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 155.51 mL of metal, the design has 6.47 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "bca4326eff2d4edc",
+     "n_dofs": null
+    },
+    {
+     "k": 6,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 3.97 mL of metal, the design has 6.67 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "c6b69c7aed081fc1",
+     "n_dofs": null
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 36.665,
+     "nominal": 45.4,
+     "tracked": 29,
+     "eval_id": "575be727864c41cd",
+     "n_dofs": 70203
+    },
+    {
+     "k": 8,
+     "ok": true,
+     "reason": null,
+     "objective": 23.899,
+     "nominal": 36.5,
+     "tracked": 26,
+     "eval_id": "4471a1a89761f538",
+     "n_dofs": 70089
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 26.052,
+     "nominal": 33.93,
+     "tracked": 24,
+     "eval_id": "52771b01aea56c50",
+     "n_dofs": 70095
+    }
+   ],
+   "n_ok": 7,
+   "mean": 31.264,
+   "sd": 5.466,
+   "min": 23.899,
+   "mean_failed_as_zero": 21.884
+  }
+ }
+}

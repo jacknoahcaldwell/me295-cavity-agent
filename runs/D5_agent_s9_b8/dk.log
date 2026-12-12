@@ -1,0 +1,17 @@
+== status
+== check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.7,"angle_deg":130,"post_r":3,"post_len":20},{"type":"offaxis_post","end":"top","
+== try --climb 0 --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.7,"angle_deg":130,"post_r":3,"post_len":20},{"type":"offaxis_post","end"
+[D5_agent_s9_b8]  1/8 propose   pins=3 obj=11.940 best=11.940
+== check --spec {"family":"frustum","params":{"r_bot":34,"r_top":28},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.75,"angle_deg":140,"post_r":3,"post_len":18},{"type":"offaxis_post","end":"top",
+== check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.75,"angle_deg":140,"post_r":3,"post_len":18},{"type":"offaxis_post","end":"top",
+== try --climb 0 --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.75,"angle_deg":140,"post_r":3,"post_len":18},{"type":"offaxis_post","end
+[D5_agent_s9_b8]  2/8 propose   pins=4 obj=0.000 best=11.940  FAILED: solver: NgException('Meshing failed!')
+== try --climb 0 --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"features3d":[{"type":"offaxis_post","end":"bottom","r_frac":0.5,"angle_deg":0,"post_r":4,"post_len":30},{"type":"offaxis_post","end":"bottom","r_frac":0.65,"angle_deg":140,"post_r":3.5,"post_len":18},{"type":"offaxis_post","e
+[D5_agent_s9_b8]  3/8 propose   pins=4 obj=0.000 best=11.940  FAILED: solver: NgException('Meshing failed!')
+== climb --eval-id 3fc0790e3c6a20c7 --calls 5
+[D5_agent_s9_b8]  4/8 climb     pins=3 obj=15.800 best=15.800
+[D5_agent_s9_b8]  5/8 climb     pins=3 obj=6.590 best=15.800
+[D5_agent_s9_b8]  6/8 climb     pins=3 obj=19.350 best=19.350
+[D5_agent_s9_b8]  7/8 climb     pins=3 obj=7.330 best=19.350
+[D5_agent_s9_b8]  8/8 climb     pins=3 obj=16.270 best=19.350
+== validate --decision {"decision":"deliver","diagnosis":"First solve (3fc0790e3c6a20c7, bottom/bottom/top) scored 11.94: 19/28 windows tracked, 9 dark, 0 crowded; axial sensitivity below 3 sigma in zones 0.00-0.08 and 0.92-1.00 (0.003-0.29 MHz); localizable_3d by height fifth [0.0,0.142,0.1,0.172,0.07

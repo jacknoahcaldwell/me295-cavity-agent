@@ -1,0 +1,52 @@
+
+==== START 12-01 14:45:59 attempt 1
+   solver process crashed (exit 3221225477)
+[D5_randstruct_s3]  1/48 explore   pins=6 obj=0.000 best=0.000  FAILED: solver process crashed (exit 3221225477)
+[D5_randstruct_s3]  2/48 explore   pins=2 obj=13.620 best=13.620
+[D5_randstruct_s3]  3/48 explore   pins=3 obj=6.780 best=13.620
+[D5_randstruct_s3]  4/48 explore   pins=6 obj=28.000 best=28.000
+[D5_randstruct_s3]  5/48 explore   pins=3 obj=15.030 best=28.000
+[D5_randstruct_s3]  6/48 explore   pins=6 obj=33.540 best=33.540
+[D5_randstruct_s3]  7/48 explore   pins=6 obj=26.720 best=33.540
+[D5_randstruct_s3]  8/48 explore   pins=1 obj=0.730 best=33.540
+[D5_randstruct_s3]  9/48 explore   pins=4 obj=25.100 best=33.540
+[D5_randstruct_s3] 10/48 explore   pins=6 obj=37.160 best=37.160
+[D5_randstruct_s3] 11/48 explore   pins=5 obj=42.390 best=42.390
+[D5_randstruct_s3] 12/48 explore   pins=1 obj=0.540 best=42.390
+[D5_randstruct_s3] 13/48 explore   pins=2 obj=4.600 best=42.390
+[D5_randstruct_s3] 14/48 explore   pins=3 obj=21.480 best=42.390
+[D5_randstruct_s3] 15/48 explore   pins=3 obj=13.460 best=42.390
+[D5_randstruct_s3] 16/48 explore   pins=1 obj=0.000 best=42.390
+[D5_randstruct_s3] 17/48 climb     pins=5 obj=40.180 best=42.390
+[D5_randstruct_s3] 18/48 climb     pins=5 obj=28.480 best=42.390
+[D5_randstruct_s3] 19/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 20/48 climb     pins=5 obj=27.210 best=42.390
+[D5_randstruct_s3] 21/48 climb     pins=5 obj=30.150 best=42.390
+[D5_randstruct_s3] 22/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 23/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 24/48 climb     pins=5 obj=41.680 best=42.390
+[D5_randstruct_s3] 25/48 climb     pins=5 obj=28.070 best=42.390
+[D5_randstruct_s3] 26/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 27/48 climb     pins=5 obj=37.350 best=42.390
+[D5_randstruct_s3] 28/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 29/48 climb     pins=5 obj=41.530 best=42.390
+[D5_randstruct_s3] 30/48 climb     pins=5 obj=25.050 best=42.390
+[D5_randstruct_s3] 31/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 32/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 33/48 climb     pins=5 obj=29.560 best=42.390
+[D5_randstruct_s3] 34/48 climb     pins=5 obj=31.320 best=42.390
+[D5_randstruct_s3] 35/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 36/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 37/48 climb     pins=5 obj=36.790 best=42.390
+[D5_randstruct_s3] 38/48 climb     pins=5 obj=28.830 best=42.390
+[D5_randstruct_s3] 39/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 40/48 climb     pins=5 obj=30.880 best=42.390
+[D5_randstruct_s3] 41/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 42/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 43/48 climb     pins=5 obj=36.560 best=42.390
+[D5_randstruct_s3] 44/48 climb     pins=5 obj=41.600 best=42.390
+[D5_randstruct_s3] 45/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 46/48 climb     pins=5 obj=0.000 best=42.390  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s3] 47/48 climb     pins=5 obj=34.500 best=42.390
+[D5_randstruct_s3] 48/48 climb     pins=5 obj=38.880 best=42.390
+{"run_id": "D5_randstruct_s3", "best_dof": 42.39, "best_n_pins": 5, "n_failed": 15, "wall_s": 10304.7}

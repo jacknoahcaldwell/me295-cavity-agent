@@ -1,0 +1,633 @@
+{
+ "brief": "D4",
+ "budget": 12,
+ "used": 12,
+ "evals": [
+  {
+   "eval_id": "88e48c07791b1590",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 200.4785,
+      "post_r": 4.0954,
+      "post_len": 20.3166
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3172,
+      "angle_deg": 30.9917,
+      "post_r": 4.5892,
+      "post_len": 28.1679
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 21.53,
+   "n_resolvable": 15,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "87a9331bb0a1fd34",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 209.0821,
+      "post_r": 4.0954,
+      "post_len": 29.1542
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4643,
+      "angle_deg": 58.007,
+      "post_r": 4.6128,
+      "post_len": 23.2944
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 32.24,
+   "n_resolvable": 15,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "8acb75692335d868",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 205.9861,
+      "post_r": 4.0954,
+      "post_len": 19.1498
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4242,
+      "angle_deg": 65.7333,
+      "post_r": 3.5827,
+      "post_len": 24.4609
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 14.54,
+   "n_resolvable": 14,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "100ede015bdf52df",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 196.8734,
+      "post_r": 4.0954,
+      "post_len": 21.9194
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5545,
+      "angle_deg": 31.0003,
+      "post_r": 3.1629,
+      "post_len": 20.3364
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 19.31,
+   "n_resolvable": 14,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "46f85ccf743326ed",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 187.1526,
+      "post_r": 4.0954,
+      "post_len": 30.6345
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3793,
+      "angle_deg": 83.6962,
+      "post_r": 3.1377,
+      "post_len": 15.2148
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 14.27,
+   "n_resolvable": 14,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "d7127488d0ea7fe4",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 175.8673,
+      "post_r": 4.0954,
+      "post_len": 31.8556
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4244,
+      "angle_deg": 57.6519,
+      "post_r": 4.0,
+      "post_len": 15.0806
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 24.22,
+   "n_resolvable": 14,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "4dfb12f6fe260477",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 210.579,
+      "post_r": 4.0954,
+      "post_len": 27.5554
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4478,
+      "angle_deg": 63.6358,
+      "post_r": 4.1622,
+      "post_len": 27.1366
+     }
+    ]
+   },
+   "ok": false,
+   "dof": null,
+   "n_resolvable": null,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "6dad86a55729a87b",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 201.2923,
+      "post_r": 4.0954,
+      "post_len": 31.5119
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4771,
+      "angle_deg": 59.6766,
+      "post_r": 4.423,
+      "post_len": 24.8717
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 34.48,
+   "n_resolvable": 14,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "18e874bac78efb13",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 208.7783,
+      "post_r": 4.0954,
+      "post_len": 26.7183
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.499,
+      "angle_deg": 50.3141,
+      "post_r": 4.8738,
+      "post_len": 21.8166
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 35.74,
+   "n_resolvable": 16,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "3c635f58eb0d191e",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 205.597,
+      "post_r": 4.0954,
+      "post_len": 28.5175
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5171,
+      "angle_deg": 45.6713,
+      "post_r": 4.9234,
+      "post_len": 18.1692
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 33.95,
+   "n_resolvable": 15,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "c9af722e5d95fd28",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 201.3957,
+      "post_r": 4.0954,
+      "post_len": 28.2165
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4646,
+      "angle_deg": 49.3191,
+      "post_r": 4.9294,
+      "post_len": 17.3391
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 42.65,
+   "n_resolvable": 16,
+   "via": "optimize"
+  },
+  {
+   "eval_id": "19f42e2e73b1e8fe",
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": 195.5879,
+      "post_r": 4.0954,
+      "post_len": 26.3664
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4632,
+      "angle_deg": 53.8572,
+      "post_r": 4.8498,
+      "post_len": 21.6863
+     }
+    ]
+   },
+   "ok": true,
+   "dof": 26.21,
+   "n_resolvable": 15,
+   "via": "optimize"
+  }
+ ],
+ "base_template": {
+  "family": "frustum",
+  "params": {
+   "r_bot": "$r_bot",
+   "r_top": "$r_top"
+  },
+  "features3d": [
+   {
+    "type": "offaxis_post",
+    "end": "bottom",
+    "r_frac": "$rf0",
+    "angle_deg": "$th0",
+    "post_r": "$pr0",
+    "post_len": "$pl0"
+   },
+   {
+    "type": "offaxis_post",
+    "end": "bottom",
+    "r_frac": "$rf1",
+    "angle_deg": "$th1",
+    "post_r": "$pr1",
+    "post_len": "$pl1"
+   },
+   {
+    "type": "offaxis_post",
+    "end": "top",
+    "r_frac": "$rf2",
+    "angle_deg": "$th2",
+    "post_r": "$pr2",
+    "post_len": "$pl2"
+   }
+  ]
+ },
+ "optimizations": [
+  {
+   "template": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.6258,
+     "r_top": 20.1846
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5932,
+      "angle_deg": "$th0",
+      "post_r": 4.0954,
+      "post_len": "$pl0"
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.908,
+      "angle_deg": 330.1783,
+      "post_r": 5.3109,
+      "post_len": 38.5529
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": "$rf2",
+      "angle_deg": "$th2",
+      "post_r": "$pr2",
+      "post_len": "$pl2"
+     }
+    ]
+   },
+   "bounds": {
+    "th0": [
+     175,
+     215
+    ],
+    "pl0": [
+     16,
+     32
+    ],
+    "rf2": [
+     0.3,
+     0.72
+    ],
+    "th2": [
+     30,
+     90
+    ],
+    "pr2": [
+     2.8,
+     5.0
+    ],
+    "pl2": [
+     9,
+     30
+    ]
+   },
+   "budget": 12,
+   "best_dof": 42.65,
+   "best": {
+    "i": 11,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 28.6258,
+      "r_top": 20.1846
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "r_frac": 0.5932,
+       "angle_deg": 201.3957,
+       "post_r": 4.0954,
+       "post_len": 28.2165
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "r_frac": 0.908,
+       "angle_deg": 330.1783,
+       "post_r": 5.3109,
+       "post_len": 38.5529
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "r_frac": 0.4646,
+       "angle_deg": 49.3191,
+       "post_r": 4.9294,
+       "post_len": 17.3391
+      }
+     ]
+    },
+    "ok": true,
+    "reason": null,
+    "dof": 42.65,
+    "n_resolvable": 16,
+    "n_trackable": 26,
+    "eval_id": "c9af722e5d95fd28",
+    "seconds": 280.45,
+    "cached": false,
+    "lengthscale": 0.18,
+    "noise": 0.0001,
+    "ei_max": 1.3610420934560672,
+    "mode": "ei"
+   }
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "run_id": "D5_randstruct_s0_b6",
+ "arm": "randstruct",
+ "seed": 0,
+ "sigma": 0.002,
+ "draws": 32,
+ "best_i": 1,
+ "best_nominal": 45.03,
+ "best_jitter": {
+  "i": 1,
+  "n_pins": 4,
+  "eval_id": "78bc58acb0ff1b56",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 45.03,
+  "nominal": 45.03,
+  "mean": 35.336,
+  "p10": 26.923,
+  "min": 9.79,
+  "max": 45.03,
+  "std": 7.224,
+  "tracked_nominal": 24,
+  "tracked_mean": 22.25,
+  "pair": [
+   27,
+   38
+  ]
+ },
+ "robust_pick": {
+  "i": 1,
+  "n_pins": 4,
+  "eval_id": "78bc58acb0ff1b56",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 45.03,
+  "nominal": 45.03,
+  "mean": 35.336,
+  "p10": 26.923,
+  "min": 9.79,
+  "max": 45.03,
+  "std": 7.224,
+  "tracked_nominal": 24,
+  "tracked_mean": 22.25,
+  "pair": [
+   27,
+   38
+  ]
+ },
+ "designs": [
+  {
+   "i": 1,
+   "n_pins": 4,
+   "eval_id": "78bc58acb0ff1b56",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 45.03,
+   "nominal": 45.03,
+   "mean": 35.336,
+   "p10": 26.923,
+   "min": 9.79,
+   "max": 45.03,
+   "std": 7.224,
+   "tracked_nominal": 24,
+   "tracked_mean": 22.25,
+   "pair": [
+    27,
+    38
+   ]
+  },
+  {
+   "i": 3,
+   "n_pins": 6,
+   "eval_id": "769f31e9fce9ce6f",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 40.86,
+   "nominal": 40.86,
+   "mean": 32.798,
+   "p10": 25.904,
+   "min": 22.81,
+   "max": 45.06,
+   "std": 5.73,
+   "tracked_nominal": 30,
+   "tracked_mean": 27.69,
+   "pair": [
+    70,
+    71
+   ]
+  },
+  {
+   "i": 4,
+   "n_pins": 4,
+   "eval_id": "642335f2bf5242f8",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 16.55,
+   "nominal": 16.55,
+   "mean": 13.416,
+   "p10": 11.126,
+   "min": 9.3,
+   "max": 17.97,
+   "std": 1.962,
+   "tracked_nominal": 19,
+   "tracked_mean": 18.47,
+   "pair": [
+    24,
+    52
+   ]
+  },
+  {
+   "i": 5,
+   "n_pins": 3,
+   "eval_id": "822ec3fe0aa05206",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 11.37,
+   "nominal": 11.37,
+   "mean": 8.188,
+   "p10": 4.5,
+   "min": 3.61,
+   "max": 11.14,
+   "std": 2.318,
+   "tracked_nominal": 18,
+   "tracked_mean": 16.97,
+   "pair": [
+    16,
+    48
+   ]
+  },
+  {
+   "i": 6,
+   "n_pins": 4,
+   "eval_id": "2870cbb35f4067ca",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 24.25,
+   "nominal": 24.25,
+   "mean": 17.383,
+   "p10": 10.749,
+   "min": 8.92,
+   "max": 28.14,
+   "std": 5.225,
+   "tracked_nominal": 21,
+   "tracked_mean": 19.5,
+   "pair": [
+    52,
+    70
+   ]
+  }
+ ],
+ "tolerance": {
+  "tol_mm": 0.15,
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 28.68,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 21.2666,
+      "r_top": 23.448
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 338.4256,
+       "post_r": 5.9142,
+       "post_len": 23.3559,
+       "r_center": 12.8828
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 34.8473,
+       "post_r": 5.9367,
+       "post_len": 7.9503,
+       "r_center": 13.003
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 194.4,
+       "post_r": 3.3086,
+       "post_len": 29.6275,
+       "r_center": 12.6702
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 231.9696,
+       "post_r": 5.7018,
+       "post_len": 43.0243,
+       "r_center": 14.2256
+      }
+     ]
+    },
+    "eval_id": "68ac7c8a293fe0ff",
+    "n_dofs": 132936
+   }
+  ],
+  "nominal": 45.03,
+  "n_ok": 1,
+  "mean": 28.68,
+  "min": 28.68,
+  "mean_failed_as_zero": 28.68
+ },
+ "wall_s": 45.0
+}

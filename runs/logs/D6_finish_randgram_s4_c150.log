@@ -1,0 +1,54 @@
+
+==== START 12-03 20:17:28 attempt 1
+[D6_finish_randgram_s4_c150]  1/150 start    prims=5 obj=39.852 best=39.852
+[D6_finish_randgram_s4_c150]  2/150 climb    prims=5 obj=12.816 best=39.852
+[D6_finish_randgram_s4_c150]  3/150 climb    prims=5 obj=21.639 best=39.852
+[D6_finish_randgram_s4_c150]  4/150 climb    prims=5 obj=14.877 best=39.852
+[D6_finish_randgram_s4_c150]  5/150 climb    prims=5 obj=14.869 best=39.852
+[D6_finish_randgram_s4_c150]  6/150 climb    prims=5 obj=12.506 best=39.852
+[D6_finish_randgram_s4_c150]  7/150 climb    prims=5 obj=24.631 best=39.852
+[D6_finish_randgram_s4_c150]  8/150 climb    prims=5 obj=22.444 best=39.852
+[D6_finish_randgram_s4_c150]  9/150 climb    prims=5 obj=33.733 best=39.852
+[D6_finish_randgram_s4_c150] 10/150 climb    prims=5 obj=24.467 best=39.852
+[D6_finish_randgram_s4_c150] 11/150 climb    prims=5 obj=25.203 best=39.852
+[D6_finish_randgram_s4_c150] 12/150 climb    prims=5 obj=38.526 best=39.852
+[D6_finish_randgram_s4_c150] 12/150 climb    prims=5 obj=0.000 best=39.852  FAILED, not charged (1 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_randgram_s4_c150] 13/150 climb    prims=5 obj=30.447 best=39.852
+[D6_finish_randgram_s4_c150] 14/150 climb    prims=5 obj=37.787 best=39.852
+[D6_finish_randgram_s4_c150] 15/150 climb    prims=5 obj=29.684 best=39.852
+[D6_finish_randgram_s4_c150] 16/150 climb    prims=5 obj=24.684 best=39.852
+[D6_finish_randgram_s4_c150] 17/150 climb    prims=5 obj=35.211 best=39.852
+[D6_finish_randgram_s4_c150] 18/150 climb    prims=5 obj=29.216 best=39.852
+[D6_finish_randgram_s4_c150] 19/150 climb    prims=5 obj=33.474 best=39.852
+[D6_finish_randgram_s4_c150] 20/150 climb    prims=5 obj=34.856 best=39.852
+[D6_finish_randgram_s4_c150] 21/150 climb    prims=5 obj=37.987 best=39.852
+[D6_finish_randgram_s4_c150] 22/150 climb    prims=5 obj=31.538 best=39.852
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 84, in main
+    s = run(a.src, a.calls, a.eval_id, wo, a.seed, a.run_id)
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 67, in run
+    _, y, sig, done = oa.climb(S, fam, fam.x0, y0, calls - 1)
+                      ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 449, in climb
+    yc, _, paid = S.evaluate(fam, cand, phase=phase, sigma=round(sig, 5))
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 301, in evaluate
+    res = run_eval(spec, self.brief, self.log, self.run_id)
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 176, in run_eval
+    out, _ = p.communicate(timeout=timeout_s)
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1640, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1092, in join
+    self._handle.join(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt

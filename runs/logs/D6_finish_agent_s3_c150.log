@@ -1,0 +1,35 @@
+
+==== START 12-03 20:18:08 attempt 1
+[D6_finish_agent_s3_c150]  1/150 start    prims=6 obj=36.835 best=36.835
+[D6_finish_agent_s3_c150]  2/150 climb    prims=6 obj=22.739 best=36.835
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 84, in main
+    s = run(a.src, a.calls, a.eval_id, wo, a.seed, a.run_id)
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\open_finish.py", line 67, in run
+    _, y, sig, done = oa.climb(S, fam, fam.x0, y0, calls - 1)
+                      ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 442, in climb
+    if S.fresh(fam, c):
+       ~~~~~~~^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 293, in fresh
+    return json.dumps(spec, sort_keys=True) not in self.seen and self.printable(spec)
+                                                                 ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 287, in printable
+    self._printable[k] = printable(spec, self.brief)
+                         ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 263, in printable
+    return _checker.ask(spec, brief, CHECK_TIMEOUT_S)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\baselines\openarms.py", line 243, in ask
+    r = self.answers.get(timeout=timeout_s)
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\queue.py", line 213, in get
+    self.not_empty.wait(remaining)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Navatar\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

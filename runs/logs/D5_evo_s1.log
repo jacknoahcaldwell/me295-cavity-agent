@@ -1,0 +1,51 @@
+
+==== START 12-01 12:01:45 attempt 1
+[D5_evo_s1]  1/48 init      pins=4 obj=6.720 best=6.720
+[D5_evo_s1]  2/48 init      pins=3 obj=20.870 best=20.870
+[D5_evo_s1]  3/48 init      pins=6 obj=0.000 best=20.870  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1]  4/48 init      pins=6 obj=25.600 best=25.600
+[D5_evo_s1]  5/48 init      pins=3 obj=24.720 best=25.600
+[D5_evo_s1]  6/48 init      pins=1 obj=1.140 best=25.600
+[D5_evo_s1]  7/48 init      pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 331968 unknowns >
+[D5_evo_s1]  8/48 init      pins=3 obj=3.840 best=25.600
+[D5_evo_s1]  9/48 structure pins=6 obj=19.300 best=25.600
+[D5_evo_s1] 10/48 numbers   pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 353277 unknowns >
+[D5_evo_s1] 11/48 numbers   pins=6 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 12/48 numbers   pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 427374 unknowns >
+[D5_evo_s1] 13/48 structure pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 432222 unknowns >
+[D5_evo_s1] 14/48 structure pins=6 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 15/48 numbers   pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 339138 unknowns >
+[D5_evo_s1] 16/48 numbers   pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 333726 unknowns >
+[D5_evo_s1] 17/48 structure pins=6 obj=27.690 best=27.690
+[D5_evo_s1] 18/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 19/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: ValueError('mesh too large for this machine: 348819 unknowns >
+[D5_evo_s1] 20/48 numbers   pins=6 obj=14.760 best=27.690
+[D5_evo_s1] 21/48 structure pins=5 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 22/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 23/48 numbers   pins=6 obj=20.030 best=27.690
+[D5_evo_s1] 24/48 structure pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 25/48 numbers   pins=6 obj=16.710 best=27.690
+[D5_evo_s1] 26/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 27/48 numbers   pins=6 obj=20.960 best=27.690
+[D5_evo_s1] 28/48 numbers   pins=6 obj=25.370 best=27.690
+[D5_evo_s1] 29/48 numbers   pins=6 obj=19.610 best=27.690
+[D5_evo_s1] 30/48 structure pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 31/48 numbers   pins=6 obj=17.480 best=27.690
+[D5_evo_s1] 32/48 numbers   pins=6 obj=16.700 best=27.690
+[D5_evo_s1] 33/48 structure pins=6 obj=20.960 best=27.690
+[D5_evo_s1] 34/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: ValueError('mesh too large for this machine: 332604 unknowns >
+[D5_evo_s1] 35/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 36/48 numbers   pins=6 obj=12.840 best=27.690
+[D5_evo_s1] 37/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: ValueError('mesh too large for this machine: 332226 unknowns >
+[D5_evo_s1] 38/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 39/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 40/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 41/48 numbers   pins=6 obj=21.130 best=27.690
+[D5_evo_s1] 42/48 structure pins=5 obj=0.000 best=27.690  FAILED: solver: ValueError('mesh too large for this machine: 423111 unknowns >
+[D5_evo_s1] 43/48 numbers   pins=6 obj=19.800 best=27.690
+[D5_evo_s1] 44/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 45/48 numbers   pins=6 obj=0.000 best=27.690  FAILED: solver: NgException('Meshing failed!')
+[D5_evo_s1] 46/48 structure pins=6 obj=0.000 best=27.690  FAILED: solver: ValueError('mesh too large for this machine: 383565 unknowns >
+[D5_evo_s1] 47/48 numbers   pins=6 obj=19.500 best=27.690
+[D5_evo_s1] 48/48 structure pins=6 obj=22.040 best=27.690
+{"run_id": "D5_evo_s1", "best_dof": 27.69, "best_n_pins": 6, "n_failed": 26, "wall_s": 12888.4}

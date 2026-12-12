@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_s1_d7f67221_body_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "16ddac12e2e43a28": {
+   "objective": 48.876,
+   "structure": "tube (radius x2) + 8 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 39.502,
+     "nominal": 47.64,
+     "tracked": 29,
+     "eval_id": "879f2379d421757f",
+     "n_dofs": 366411
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 47.951,
+     "nominal": 48.26,
+     "tracked": 32,
+     "eval_id": "668302d136275938",
+     "n_dofs": 366378
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 40.334,
+     "nominal": 50.19,
+     "tracked": 31,
+     "eval_id": "ce029088943b8f55",
+     "n_dofs": 373425
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 41.648,
+     "nominal": 46.9,
+     "tracked": 33,
+     "eval_id": "2c5ebe2d8157f1be",
+     "n_dofs": 359151
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 39.924,
+     "nominal": 44.16,
+     "tracked": 29,
+     "eval_id": "04f237a794f3af6f",
+     "n_dofs": 367092
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 42.903,
+     "nominal": 45.18,
+     "tracked": 31,
+     "eval_id": "b7962e1852640c99",
+     "n_dofs": 370923
+    },
+    {
+     "k": 6,
+     "ok": true,
+     "reason": null,
+     "objective": 32.801,
+     "nominal": 42.97,
+     "tracked": 27,
+     "eval_id": "e620746ceb57deb5",
+     "n_dofs": 378915
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 43.311,
+     "nominal": 47.14,
+     "tracked": 30,
+     "eval_id": "9992ec6011e72e86",
+     "n_dofs": 366600
+    },
+    {
+     "k": 8,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "c0e22709f0cdf2c3",
+     "n_dofs": null
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 43.281,
+     "nominal": 49.33,
+     "tracked": 29,
+     "eval_id": "928fa934363601ff",
+     "n_dofs": 358512
+    }
+   ],
+   "n_ok": 9,
+   "mean": 41.295,
+   "sd": 4.08,
+   "min": 32.801,
+   "mean_failed_as_zero": 37.166
+  }
+ }
+}

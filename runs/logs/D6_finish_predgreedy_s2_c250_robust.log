@@ -1,0 +1,15 @@
+
+==== START 12-04 03:44:01 attempt 1
+   tolerance copy 0: FAILED solver: NgException('OCC-Triangulation could not be built for face 20')
+   tolerance copy 1: 23.29
+   tolerance copy 2: 35.74
+   tolerance copy 3: 26.96
+   solver process crashed (exit 3221226356)
+   tolerance copy 4: FAILED solver process crashed (exit 3221226356)
+   tolerance copy 5: 20.96
+   solver process crashed (exit 3221225477)
+   tolerance copy 6: FAILED solver process crashed (exit 3221225477)
+   tolerance copy 7: 15.68
+   tolerance copy 8: 38.51
+   tolerance copy 9: 12.70
+{"run": "D6_finish_predgreedy_s2_c250", "best": 44.246, "tolerance_mean": 24.834, "tolerance_min": 12.695}

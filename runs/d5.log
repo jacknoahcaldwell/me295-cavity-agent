@@ -1,0 +1,110 @@
+12-01 11:28:08  ######## runs_d5.py start: 8 steps to go, 2 at once x 16 threads
+12-01 11:28:08  D5_fixed3_s0_b6                    START (attempt 1, 1 running, 25.3 GB free)
+12-01 11:28:28  D5_randstruct_s0_b6                START (attempt 1, 2 running, 22.2 GB free)
+12-01 11:44:48  D5_fixed3_s0_b6                    END rc=0 16.7 min
+12-01 11:44:49  D5_evo_s0_b6                       START (attempt 1, 2 running, 23.1 GB free)
+12-01 11:46:24  D5_randstruct_s0_b6                END rc=0 17.9 min
+12-01 11:46:24  D5_greedy_s0_b6                    START (attempt 1, 2 running, 22.5 GB free)
+12-01 11:48:44  D5_greedy_s0_b6                    END rc=0 2.3 min
+12-01 11:48:45  D5_fixed3_s0_b6_robust             START (attempt 1, 2 running, 21.0 GB free)
+12-01 11:51:05  D5_fixed3_s0_b6_robust             END rc=0 2.3 min
+12-01 11:51:05  D5_randstruct_s0_b6_robust         START (attempt 1, 2 running, 21.9 GB free)
+12-01 11:52:10  D5_evo_s0_b6                       END rc=0 7.4 min
+12-01 11:52:11  D5_evo_s0_b6_robust                START (attempt 1, 2 running, 24.3 GB free)
+12-01 11:54:16  D5_randstruct_s0_b6_robust         END rc=0 3.2 min
+12-01 11:54:16  D5_greedy_s0_b6_robust             START (attempt 1, 2 running, 22.2 GB free)
+12-01 11:55:21  D5_greedy_s0_b6_robust             END rc=0 1.1 min
+12-01 11:56:07  D5_evo_s0_b6_robust                END rc=0 3.9 min
+12-01 11:56:23  ######## runs_d5.py finished. Report: results/D5_varpins.md
+12-01 11:56:30  ######## runs_d5.py start: 4 steps to go, 4 at once x 8 threads
+12-01 11:56:30  D5_fixed3_s0_b6_robust             START (attempt 1, 1 running, 25.5 GB free)
+12-01 11:56:50  D5_randstruct_s0_b6_robust         START (attempt 1, 2 running, 25.2 GB free)
+12-01 11:57:10  D5_fixed3_s0_b6_robust             END rc=0 0.7 min
+12-01 11:57:11  D5_evo_s0_b6_robust                START (attempt 1, 2 running, 25.2 GB free)
+12-01 11:57:31  D5_greedy_s0_b6_robust             START (attempt 1, 3 running, 25.1 GB free)
+12-01 11:57:51  D5_randstruct_s0_b6_robust         END rc=0 1.0 min
+12-01 11:57:52  D5_evo_s0_b6_robust                END rc=0 0.7 min
+12-01 11:58:08  D5_greedy_s0_b6_robust             END rc=0 0.6 min
+12-01 11:58:24  ######## runs_d5.py finished. Report: results/D5_varpins.md
+12-01 11:59:45  ######## runs_d5.py start: 40 steps to go, 8 at once x 4 threads
+12-01 11:59:45  D5_fixed3_s0                       START (attempt 1, 1 running, 25.5 GB free)
+12-01 12:00:05  D5_randstruct_s0                   START (attempt 1, 2 running, 23.3 GB free)
+12-01 12:00:25  D5_evo_s0                          START (attempt 1, 3 running, 22.9 GB free)
+12-01 12:00:45  D5_greedy_s0                       START (attempt 1, 4 running, 22.4 GB free)
+12-01 12:01:05  D5_fixed3_s1                       START (attempt 1, 5 running, 18.5 GB free)
+12-01 12:01:25  D5_randstruct_s1                   START (attempt 1, 6 running, 18.3 GB free)
+12-01 12:01:45  D5_evo_s1                          START (attempt 1, 7 running, 14.0 GB free)
+12-01 12:03:20  D5_greedy_s1                       START (attempt 1, 8 running, 13.6 GB free)
+12-01 13:56:41  D5_fixed3_s0                       END rc=0 116.9 min
+12-01 13:57:42  D5_fixed3_s2                       START (attempt 1, 8 running, 12.3 GB free)
+12-01 14:01:32  D5_randstruct_s0                   END rc=0 121.4 min
+12-01 14:03:33  D5_randstruct_s2                   START (attempt 1, 8 running, 13.4 GB free)
+12-01 14:08:53  D5_randstruct_s1                   END rc=0 127.5 min
+12-01 14:09:10  D5_evo_s2                          START (attempt 1, 8 running, 13.5 GB free)
+12-01 14:40:15  D5_evo_s0                          END rc=0 159.8 min
+12-01 14:40:16  D5_greedy_s2                       START (attempt 1, 8 running, 12.5 GB free)
+12-01 14:43:21  D5_greedy_s0                       END rc=0 162.6 min
+12-01 14:43:23  D5_fixed3_s3                       START (attempt 1, 8 running, 20.4 GB free)
+12-01 14:45:58  D5_fixed3_s1                       END rc=0 164.9 min
+12-01 14:45:59  D5_randstruct_s3                   START (attempt 1, 8 running, 20.3 GB free)
+12-01 15:28:49  D5_randstruct_s2                   END rc=0 85.3 min
+12-01 15:28:50  D5_evo_s3                          START (attempt 1, 8 running, 15.1 GB free)
+12-01 15:32:25  D5_fixed3_s2                       END rc=0 94.7 min
+12-01 15:33:41  D5_greedy_s3                       START (attempt 1, 8 running, 12.6 GB free)
+12-01 15:36:46  D5_evo_s1                          END rc=0 215.0 min
+12-01 15:36:47  D5_fixed3_s4                       START (attempt 1, 8 running, 14.7 GB free)
+12-01 16:49:52  D5_fixed3_s3                       END rc=0 126.5 min
+12-01 16:50:24  D5_randstruct_s4                   START (attempt 1, 8 running, 13.0 GB free)
+12-01 16:55:59  D5_greedy_s1                       END rc=0 292.6 min
+12-01 16:56:00  D5_evo_s4                          START (attempt 1, 8 running, 13.1 GB free)
+12-01 17:13:20  D5_greedy_s2                       END rc=0 153.1 min
+12-01 17:13:21  D5_greedy_s4                       START (attempt 1, 8 running, 18.6 GB free)
+12-01 17:18:56  D5_fixed3_s4                       END rc=0 102.2 min
+12-01 17:18:58  D5_fixed3_s0_robust                START (attempt 1, 8 running, 18.0 GB free)
+12-01 17:26:18  D5_evo_s2                          END rc=0 197.1 min
+12-01 17:26:19  D5_randstruct_s0_robust            START (attempt 1, 8 running, 22.7 GB free)
+12-01 17:37:24  D5_fixed3_s0_robust                END rc=0 18.4 min
+12-01 17:37:26  D5_evo_s0_robust                   START (attempt 1, 8 running, 15.0 GB free)
+12-01 17:37:46  D5_randstruct_s3                   END rc=0 171.8 min
+12-01 17:37:47  D5_greedy_s0_robust                START (attempt 1, 8 running, 19.0 GB free)
+12-01 17:48:37  D5_randstruct_s0_robust            END rc=0 22.3 min
+12-01 17:48:53  D5_fixed3_s1_robust                START (attempt 1, 8 running, 16.4 GB free)
+12-01 17:51:28  D5_greedy_s3                       END rc=0 137.8 min
+12-01 17:51:30  D5_randstruct_s1_robust            START (attempt 1, 8 running, 14.8 GB free)
+12-01 17:58:05  D5_evo_s0_robust                   END rc=0 20.6 min
+12-01 17:58:06  D5_evo_s1_robust                   START (attempt 1, 8 running, 13.7 GB free)
+12-01 18:07:26  D5_randstruct_s1_robust            END rc=0 15.9 min
+12-01 18:07:28  D5_greedy_s1_robust                START (attempt 1, 8 running, 17.6 GB free)
+12-01 18:18:33  D5_fixed3_s1_robust                END rc=0 29.7 min
+12-01 18:18:50  D5_fixed3_s2_robust                START (attempt 1, 8 running, 14.4 GB free)
+12-01 18:24:56  D5_greedy_s0_robust                END rc=0 47.1 min
+12-01 18:24:56  D5_randstruct_s2_robust            START (attempt 1, 8 running, 12.0 GB free)
+12-01 18:28:31  D5_fixed3_s2_robust                END rc=0 9.7 min
+12-01 18:28:32  D5_evo_s2_robust                   START (attempt 1, 8 running, 18.0 GB free)
+12-01 18:29:37  D5_evo_s1_robust                   END rc=0 31.5 min
+12-01 18:29:38  D5_greedy_s2_robust                START (attempt 1, 8 running, 21.0 GB free)
+12-01 18:33:58  D5_randstruct_s2_robust            END rc=0 9.0 min
+12-01 18:33:59  D5_fixed3_s3_robust                START (attempt 1, 8 running, 20.6 GB free)
+12-01 18:40:34  D5_evo_s3                          END rc=0 191.7 min
+12-01 18:40:35  D5_randstruct_s3_robust            START (attempt 1, 8 running, 16.1 GB free)
+12-01 18:42:55  D5_evo_s2_robust                   END rc=0 14.4 min
+12-01 18:42:56  D5_evo_s3_robust                   START (attempt 1, 8 running, 18.1 GB free)
+12-01 18:52:31  D5_fixed3_s3_robust                END rc=0 18.5 min
+12-01 18:52:32  D5_greedy_s3_robust                START (attempt 1, 8 running, 14.7 GB free)
+12-01 18:57:22  D5_greedy_s2_robust                END rc=0 27.7 min
+12-01 18:57:23  D5_fixed3_s4_robust                START (attempt 1, 8 running, 19.1 GB free)
+12-01 19:01:28  D5_randstruct_s3_robust            END rc=0 20.9 min
+12-01 19:12:30  D5_fixed3_s4_robust                END rc=0 15.1 min
+12-01 19:15:16  D5_evo_s3_robust                   END rc=0 32.3 min
+12-01 19:17:47  D5_greedy_s1_robust                END rc=0 70.3 min
+12-01 19:26:47  D5_evo_s4                          END rc=0 150.8 min
+12-01 19:26:48  D5_evo_s4_robust                   START (attempt 1, 4 running, 23.9 GB free)
+12-01 19:29:38  D5_greedy_s3_robust                END rc=0 37.1 min
+12-01 19:40:09  D5_evo_s4_robust                   END rc=0 13.3 min
+12-01 20:10:40  D5_greedy_s4                       END rc=0 177.3 min
+12-01 20:10:41  D5_greedy_s4_robust                START (attempt 1, 2 running, 29.0 GB free)
+12-01 20:32:01  D5_randstruct_s4                   END rc=0 221.6 min
+12-01 20:32:02  D5_randstruct_s4_robust            START (attempt 1, 2 running, 30.6 GB free)
+12-01 20:35:07  D5_greedy_s4_robust                END rc=0 24.4 min
+12-01 20:47:08  D5_randstruct_s4_robust            END rc=0 15.1 min
+12-01 20:47:24  ######## runs_d5.py finished. Report: results/D5_varpins.md

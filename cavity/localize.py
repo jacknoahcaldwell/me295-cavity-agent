@@ -32,8 +32,19 @@ ELL_FRAC = 0.10            # resolution goal: 10 % of the cavity's cube-root siz
 TWIN_SIGMA = 3.0           # signatures closer than this (in noise units) are confusable
 
 
-def _lattice(pts, pitch):
-    """Integer lattice indices of grid points (the sample grids are regular, centred lattices)."""
+def _lattice(pts, pitch, exact=False):
+    """Integer lattice indices of grid points (the sample grids are regular, centred lattices).
+
+    exact=False rounds the coordinates themselves.  That collapses when the grid sits on half-integer
+    multiples of the pitch: the grid is centred on the axial midpoint, which for a frustum is
+    (r_top - r_bot) / 2, so radii that differ by exactly 2, 6, 10 ... mm (round numbers written by
+    hand) put every height on k + 1/2 and neighbouring layers round into each other (found
+    2026-12-02; in D5 it lowered the score of 27 hand-written agent designs and of no other arm).
+    exact=True (briefs with `exact_lattice`, D6 on) measures from the grid's own corner instead; for
+    every other design the two give the same indices."""
+    if exact:
+        q = np.round((pts - pts.min(axis=0)) / pitch).astype(int)
+        return q, q.max(axis=0) + 1
     q = np.round(pts / pitch).astype(int)
     lo = q.min(axis=0)
     return q - lo, q.max(axis=0) - lo + 1
@@ -67,7 +78,7 @@ def blob_score(basis, volume_mm3, pitch=2.0, window_mask=None, sigma=forecast.SI
     if len(fw) < 3:
         out.update(localizable_3d=0.0, localizable_axial=0.0)
         return out
-    idx, shape = _lattice(pts, pitch)
+    idx, shape = _lattice(pts, pitch, exact=bool(basis.get("exact_lattice")))
     inside = np.zeros(shape, bool); inside[tuple(idx.T)] = True
     # blob = ball of radius ell: per-window energy fraction inside the ball, via FFT convolution
     rc = int(np.ceil(ell / pitch))

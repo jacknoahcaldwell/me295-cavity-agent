@@ -1,0 +1,180 @@
+== 12-04 18:45:53  status
+== 12-04 18:46:45  check --spec {"body": {"kind": "tube", "height_mm": 60, "radius": [25, 25]}, "metal": []}
+== 12-04 18:47:48  check --spec {"body": {"kind": "tube", "height_mm": 90, "radius": [22, 27, 24, 19], "centre": [[0,0],[4,-2],[2,5],[-5,3]], "terms": [{"type":"lobes","m":2,"amp":0.18,"phase_deg":15,"twist_deg":150}, {"type":"ribs","n":3,"amp":0.05,"phase_deg":40}]}, "metal": []}
+== 12-04 18:48:09  try --spec {"body": {"kind": "tube", "height_mm": 90, "radius": [22, 27, 24, 19], "centre": [[0,0],[4,-2],[2,5],[-5,3]], "terms": [{"type":"lobes","m":2,"amp":0.18,"phase_deg":15,"twist_deg":150}, {"type":"ribs","n":3,"amp":0.05,"phase_deg":40}]}, "metal": []} --climb 0
+[F1_free_s3]  1/120 propose obj=5.096 best=5.096  tube (bent x4, radius x4, lobes m2, ribs n3)
+== 12-04 18:50:48  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25]}, "metal": [{"type": "plate"}]}
+== 12-04 18:50:54  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25]}, "metal": [{"type": "cut"}]}
+== 12-04 18:51:04  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25], "terms": [{"type": "dimple"}]}, "metal": []}
+== 12-04 18:51:20  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25]}, "metal": [{"type": "plate", "a": [0.3, 1.0, 0], "b": [0.3, 0.2, 0], "width": 12, "thick": 3}]}
+== 12-04 18:51:42  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25]}, "metal": [{"type": "cut", "t": 0.8, "tilt_deg": 30}]}
+== 12-04 18:51:52  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 25], "terms": [{"type": "dimple", "t": 0.5, "phi_deg": 90, "depth": 0.2, "size_t": 0.2, "size_deg": 60}]}, "metal": []}
+== 12-04 18:52:52  check --spec {"body": {"kind": "tube", "height_mm": 110, "radius": [24, 30, 13, 27, 21], "centre": [[0,0],[-6,3],[0,0],[7,-4],[2,5]], "terms": [{"type":"dimple","t":0.25,"phi_deg":70,"depth":0.25,"size_t":0.2,"size_deg":70},{"type":"dimple","t":0.75,"phi_deg":250,"depth":-0.2,"size_t":0.2,"size_deg":60}]}, "metal": []}
+== 12-04 18:53:08  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 25, 27]}, "metal": [{"type":"rod","a":[0.0,0.55,30],"b":[1.0,0.45,170],"ra":3.5,"rb":3.5}]}
+== 12-04 18:53:19  check --spec {"body": {"kind": "tube", "height_mm": 85, "radius": [25, 27, 24]}, "metal": [{"type":"bump","c":[0.12,1.0,0],"r":8,"repeat":{"n":6,"dt":0.15,"dphi":75}}]}
+== 12-04 18:53:35  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 26]}, "metal": [{"type":"cut","end":"top","t":0.75,"tilt_deg":40,"toward_deg":60},{"type":"cut","end":"bottom","t":0.2,"tilt_deg":30,"toward_deg":200}]}
+== 12-04 18:54:28  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 25, 27]}, "metal": [{"type":"rod","a":[0.0,0.55,30],"b":[1.0,0.45,170],"ra":4.2,"rb":4.2}]}
+== 12-04 18:54:45  check --spec {"body": {"kind": "tube", "height_mm": 85, "radius": [25, 27, 24]}, "metal": [{"type":"bump","c":[0.12,1.0,0],"r":6,"repeat":{"n":6,"dt":0.14,"dphi":75}}]}
+== 12-04 18:55:07  try --spec {"body": {"kind": "tube", "height_mm": 110, "radius": [24, 30, 13, 27, 21], "centre": [[0,0],[-6,3],[0,0],[7,-4],[2,5]], "terms": [{"type":"dimple","t":0.25,"phi_deg":70,"depth":0.25,"size_t":0.2,"size_deg":70},{"type":"dimple","t":0.75,"phi_deg":250,"depth":-0.2,"size_t":0.2,"size_deg":60}]}, "metal": []} --climb 0
+[F1_free_s3]  2/120 propose obj=0.490 best=5.096  tube (bent x5, radius x5, dimple, dimple)
+== 12-04 18:56:34  try --spec {"body": {"kind": "tube", "height_mm": 85, "radius": [25, 27, 24]}, "metal": [{"type":"bump","c":[0.12,1.0,0],"r":6,"repeat":{"n":6,"dt":0.14,"dphi":75}}]} --climb 0
+[F1_free_s3]  3/120 propose obj=1.573 best=5.096  tube (radius x3) + bump x6
+== 12-04 18:58:32  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 25, 27]}, "metal": [{"type":"rod","a":[0.0,0.55,30],"b":[1.0,0.45,170],"ra":4.8,"rb":4.8}]}
+== 12-04 18:58:53  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 25, 27]}, "metal": [{"type":"rod","a":[0.0,0.55,30],"b":[1.0,0.45,170],"ra":4.8,"rb":4.8}]} --climb 0
+[F1_free_s3]  4/120 propose obj=21.626 best=21.626  tube (radius x3) + 1 rod
+== 12-04 19:00:19  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]}
+== 12-04 19:00:35  check --spec {"body": {"kind": "tube", "height_mm": 90, "radius": [22, 27, 24, 19], "centre": [[0,0],[4,-2],[2,5],[-5,3]], "terms": [{"type":"lobes","m":2,"amp":0.18,"phase_deg":15,"twist_deg":150}]}, "metal": [{"type":"rod","a":[0.0,0.55,30],"b":[1.0,0.45,170],"ra":4.8,"rb":4.8}]}
+== 12-04 19:00:57  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]} --climb 0
+[F1_free_s3]  5/120 propose obj=30.246 best=30.246  tube (radius x3) + 2 rod
+== 12-04 19:02:57  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [28, 27, 29]}, "metal": [{"type":"rod","a":[0.0,0.6,0],"b":[1.0,0.5,50],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.45,115],"b":[1.0,0.65,175],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.6,235],"b":[1.0,0.35,300],"ra":4.8,"rb":4.8}]}
+== 12-04 19:03:19  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [28, 27, 29]}, "metal": [{"type":"rod","a":[0.0,0.6,0],"b":[1.0,0.5,50],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.45,115],"b":[1.0,0.65,175],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.6,235],"b":[1.0,0.35,300],"ra":4.8,"rb":4.8}]} --climb 0
+[F1_free_s3]  6/120 propose obj=20.373 best=30.246  tube (radius x3) + 3 rod
+== 12-04 19:05:13  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type":"plate","a":[0.0,0.55,20],"b":[1.0,0.45,140],"width":14,"thick":3},{"type":"plate","a":[0.0,0.5,230],"b":[1.0,0.6,300],"width":10,"thick":3,"roll_deg":60}]}
+== 12-04 19:05:35  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"plate","a":[-0.3,0.5,230],"b":[1.3,0.6,300],"width":10,"thick":3,"roll_deg":60}]}
+== 12-04 19:05:57  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"plate","a":[-0.3,0.5,230],"b":[1.3,0.6,300],"width":10,"thick":3,"roll_deg":60}]} --climb 0
+[F1_free_s3]  7/120 propose obj=26.229 best=30.246  tube (radius x3) + 2 plate
+== 12-04 19:07:18  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 28, 26, 23], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]}
+== 12-04 19:07:45  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 28, 26, 23], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]} --climb 0
+[F1_free_s3]  8/120 propose obj=38.108 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+== 12-04 19:10:19  check --spec {"body": {"kind": "tube", "height_mm": 80, "stations": [{"c": [0, 0], "r": [24, 26, 28, 27, 25, 22, 21, 23]}, {"c": [4, -2], "r": [28, 30, 27, 24, 23, 25, 29, 30]}, {"c": [1, 3], "r": [27, 24, 22, 25, 29, 31, 29, 27]}, {"c": [-3, 2], "r": [22, 23, 25, 26, 24, 21, 20, 21]}]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]}
+== 12-04 19:10:41  try --spec {"body": {"kind": "tube", "height_mm": 80, "stations": [{"c": [0, 0], "r": [24, 26, 28, 27, 25, 22, 21, 23]}, {"c": [4, -2], "r": [28, 30, 27, 24, 23, 25, 29, 30]}, {"c": [1, 3], "r": [27, 24, 22, 25, 29, 31, 29, 27]}, {"c": [-3, 2], "r": [22, 23, 25, 26, 24, 21, 20, 21]}]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8}]} --climb 0
+[F1_free_s3]  9/120 propose obj=29.222 best=38.108  grid 4x8 + 1 plate, 1 rod
+== 12-04 19:12:50  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 28, 26, 23], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"plate","a":[-0.3,0.5,230],"b":[1.3,0.6,300],"width":10,"thick":3,"roll_deg":60}]}
+== 12-04 19:13:12  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 29, 27, 24], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8},{"type":"plate","a":[-0.3,0.15,100],"b":[1.3,0.3,220],"width":10,"thick":3,"roll_deg":30}]}
+== 12-04 19:13:39  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [25, 28, 26, 23], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"plate","a":[-0.3,0.55,20],"b":[1.3,0.45,140],"width":14,"thick":3},{"type":"plate","a":[-0.3,0.5,230],"b":[1.3,0.6,300],"width":10,"thick":3,"roll_deg":60}]} --climb 0
+[F1_free_s3] 10/120 propose obj=22.134 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 plate
+== 12-04 19:15:15  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [26, 29, 27, 24], "centre": [[0,0],[5,-3],[1,4],[-4,2]], "terms": [{"type":"lobes","m":2,"amp":0.12,"phase_deg":15,"twist_deg":120}]}, "metal": [{"type":"rod","a":[0.0,0.6,20],"b":[1.0,0.45,140],"ra":4.8,"rb":4.8},{"type":"rod","a":[0.0,0.5,230],"b":[1.0,0.6,300],"ra":4.8,"rb":4.8},{"type":"plate","a":[-0.3,0.15,100],"b":[1.3,0.3,220],"width":10,"thick":3,"roll_deg":30}]} --climb 0
+[F1_free_s3] 11/120 propose obj=34.235 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+== 12-04 19:18:11  climb --eval-id a8b54a5905c0b541 --calls 20
+[F1_free_s3] 12/120 climb   obj=19.623 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 13/120 climb   obj=32.339 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 14/120 climb   obj=24.806 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 15/120 climb   obj=35.053 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 16/120 climb   obj=36.789 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 17/120 climb   obj=31.471 best=38.108  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 18/120 climb   obj=40.326 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 19/120 climb   obj=31.230 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 20/120 climb   obj=37.683 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 21/120 climb   obj=33.987 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 22/120 climb   obj=32.498 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 23/120 climb   obj=38.428 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 24/120 climb   obj=27.716 best=40.326  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 25/120 climb   obj=43.208 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 26/120 climb   obj=37.202 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 27/120 climb   obj=36.353 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 28/120 climb   obj=40.801 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 29/120 climb   obj=38.363 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 30/120 climb   obj=36.950 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 31/120 climb   obj=37.804 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+== 12-04 20:02:36  show --eval-id 885224e420905207
+== 12-04 20:03:19  check --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [25.1442, 28.0617, 25.9906, 23.2614], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [0.007, 0.5895, 25.6223], "b": [1.0028, 0.4375, 133.2832], "ra": 4.8795, "rb": 4.694}, {"type": "rod", "a": [-0.0268, 0.4754, 233.3787], "b": [1.0142, 0.5688, 299.91], "ra": 4.7072, "rb": 4.8637}, {"type":"plate","a":[-0.3,0.15,100],"b":[1.3,0.3,220],"width":10,"thick":3,"roll_deg":30}]}
+== 12-04 20:03:51  check --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [25.1442, 28.0617, 25.9906, 23.2614], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [0.007, 0.5895, 25.6223], "b": [1.0028, 0.4375, 133.2832], "ra": 4.8795, "rb": 4.694}, {"type": "rod", "a": [-0.0268, 0.4754, 233.3787], "b": [1.0142, 0.5688, 299.91], "ra": 4.7072, "rb": 4.8637}, {"type":"plate","a":[-0.3,0.12,80],"b":[1.3,0.3,200],"width":9,"thick":3,"roll_deg":30}]}
+== 12-04 20:04:18  try --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [25.1442, 28.0617, 25.9906, 23.2614], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [0.007, 0.5895, 25.6223], "b": [1.0028, 0.4375, 133.2832], "ra": 4.8795, "rb": 4.694}, {"type": "rod", "a": [-0.0268, 0.4754, 233.3787], "b": [1.0142, 0.5688, 299.91], "ra": 4.7072, "rb": 4.8637}, {"type":"plate","a":[-0.3,0.12,80],"b":[1.3,0.3,200],"width":9,"thick":3,"roll_deg":30}]} --climb 0
+[F1_free_s3] 32/120 propose obj=29.866 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+== 12-04 20:07:00  climb --eval-id 100caba0f8f5fae1 --calls 20
+[F1_free_s3] 33/120 climb   obj=32.688 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 33/120 climb   obj=0.000 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate  FAILED, not charged (1 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_free_s3] 34/120 climb   obj=30.296 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 35/120 climb   obj=28.225 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 36/120 climb   obj=32.795 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 37/120 climb   obj=35.546 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 38/120 climb   obj=32.241 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 39/120 climb   obj=33.788 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 40/120 climb   obj=36.270 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 41/120 climb   obj=33.504 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 42/120 climb   obj=27.379 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 43/120 climb   obj=19.568 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 44/120 climb   obj=32.197 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 45/120 climb   obj=34.964 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 46/120 climb   obj=41.641 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 47/120 climb   obj=30.520 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 48/120 climb   obj=30.277 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 49/120 climb   obj=34.979 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 50/120 climb   obj=21.958 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 51/120 climb   obj=30.358 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 52/120 climb   obj=39.295 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+== 12-04 21:05:32  climb --eval-id 885224e420905207 --calls 22
+[F1_free_s3] 53/120 climb   obj=22.464 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 54/120 climb   obj=26.321 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 55/120 climb   obj=30.421 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 56/120 climb   obj=21.874 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 57/120 climb   obj=21.993 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 58/120 climb   obj=37.704 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 59/120 climb   obj=38.824 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 60/120 climb   obj=34.697 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 61/120 climb   obj=31.189 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 62/120 climb   obj=31.834 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 63/120 climb   obj=37.135 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 64/120 climb   obj=27.940 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 65/120 climb   obj=31.850 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 66/120 climb   obj=32.341 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 67/120 climb   obj=31.504 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 68/120 climb   obj=32.837 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 69/120 climb   obj=39.547 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 70/120 climb   obj=34.277 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 71/120 climb   obj=39.489 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 72/120 climb   obj=40.459 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 73/120 climb   obj=22.180 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+[F1_free_s3] 74/120 climb   obj=36.233 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+== 12-04 21:51:06  climb --eval-id 5aa3c834464abd56 --calls 15
+[F1_free_s3] 75/120 climb   obj=21.924 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 76/120 climb   obj=29.957 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 77/120 climb   obj=22.712 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 78/120 climb   obj=22.401 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 79/120 climb   obj=29.946 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 80/120 climb   obj=21.261 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 81/120 climb   obj=30.171 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 82/120 climb   obj=34.926 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 82/120 climb   obj=0.000 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate  FAILED, not charged (2 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_free_s3] 83/120 climb   obj=27.328 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 84/120 climb   obj=28.840 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 85/120 climb   obj=38.022 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 86/120 climb   obj=36.657 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 87/120 climb   obj=29.191 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 87/120 climb   obj=0.000 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate  FAILED, not charged (3 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_free_s3] 88/120 climb   obj=41.838 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+[F1_free_s3] 88/120 climb   obj=0.000 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate  FAILED, not charged (4 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_free_s3] 89/120 climb   obj=36.751 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod, 1 plate
+== 12-04 22:55:53  check --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [17, 28.0617, 25.9906, 17], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [0.007, 0.5895, 25.6223], "b": [1.0028, 0.4375, 133.2832], "ra": 4.8795, "rb": 4.694}, {"type": "rod", "a": [-0.0268, 0.4754, 233.3787], "b": [1.0142, 0.5688, 299.91], "ra": 4.7072, "rb": 4.8637}]}
+== 12-04 22:56:21  try --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [17, 28.0617, 25.9906, 17], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [0.007, 0.5895, 25.6223], "b": [1.0028, 0.4375, 133.2832], "ra": 4.8795, "rb": 4.694}, {"type": "rod", "a": [-0.0268, 0.4754, 233.3787], "b": [1.0142, 0.5688, 299.91], "ra": 4.7072, "rb": 4.8637}]} --climb 0
+[F1_free_s3] 90/120 propose obj=19.496 best=43.208  tube (bent x4, radius x4, lobes m2) + 2 rod
+== 12-04 22:59:08  check --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [25.1442, 28.0617, 25.9906, 23.2614], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [-0.25, 0.1, 30], "b": [0.55, 0.5, 80], "ra": 4.5, "rb": 3.0}, {"type": "rod", "a": [1.25, 0.1, 200], "b": [0.45, 0.5, 260], "ra": 4.5, "rb": 1.6}]}
+== 12-04 22:59:31  check --spec {"body": {"kind": "tube", "height_mm": 77.8434, "radius": [25.1442, 28.0617, 25.9906, 23.2614], "centre": [[-0.9291, 0.2021], [4.5141, -1.7229], [1.9075, 3.8475], [-4.1702, 1.7455]], "terms": [{"type": "lobes", "m": 2, "amp": 0.127, "phase_deg": 12.8755, "twist_deg": 88.4433}]}, "metal": [{"type": "rod", "a": [-0.1, 0.55, 30], "b": [0.55, 0.45, 80], "ra": 4.5, "rb": 3.0}, {"type": "rod", "a": [1.1, 0.55, 200], "b": [0.45, 0.45, 260], "ra": 4.5, "rb": 2.2}]}
+== 12-04 23:00:09  check --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type": "rod", "a": [-0.1, 0.55, 30], "b": [0.6, 0.45, 80], "ra": 4.5, "rb": 3.0}, {"type": "rod", "a": [1.1, 0.55, 200], "b": [0.4, 0.45, 260], "ra": 4.5, "rb": 2.2}]}
+== 12-04 23:00:37  try --spec {"body": {"kind": "tube", "height_mm": 80, "radius": [27, 26, 28]}, "metal": [{"type": "rod", "a": [-0.1, 0.55, 30], "b": [0.6, 0.45, 80], "ra": 4.5, "rb": 3.0}, {"type": "rod", "a": [1.1, 0.55, 200], "b": [0.4, 0.45, 260], "ra": 4.5, "rb": 2.2}]} --climb 0
+[F1_free_s3] 91/120 propose obj=9.212 best=43.208  tube (radius x3) + 2 rod
+== 12-04 23:02:56  climb --eval-id d6a8d1ccd06c91cb --calls 10
+[F1_free_s3] 92/120 climb   obj=18.006 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 93/120 climb   obj=37.672 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 94/120 climb   obj=22.201 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 95/120 climb   obj=17.665 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 96/120 climb   obj=37.998 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 97/120 climb   obj=30.194 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 98/120 climb   obj=24.607 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 99/120 climb   obj=26.151 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 100/120 climb   obj=33.567 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 101/120 climb   obj=26.620 best=43.208  grid 4x8 + 1 plate, 1 rod
+== 12-04 23:23:23  climb --eval-id 330f3838963d2eb7 --calls 10
+[F1_free_s3] 102/120 climb   obj=36.921 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 103/120 climb   obj=21.571 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 104/120 climb   obj=27.285 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 105/120 climb   obj=30.646 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 105/120 climb   obj=0.000 best=43.208  grid 4x8 + 1 plate, 1 rod  FAILED, not charged (5 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_free_s3] 106/120 climb   obj=29.760 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 107/120 climb   obj=34.499 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 108/120 climb   obj=38.735 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 109/120 climb   obj=33.128 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 110/120 climb   obj=27.941 best=43.208  grid 4x8 + 1 plate, 1 rod
+[F1_free_s3] 111/120 climb   obj=31.604 best=43.208  grid 4x8 + 1 plate, 1 rod
+== 12-04 23:59:37  climb --eval-id e8c12e77167d64a0 --calls 9
+[F1_free_s3] 112/120 climb   obj=35.364 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 113/120 climb   obj=26.463 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 114/120 climb   obj=20.514 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 115/120 climb   obj=22.083 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 116/120 climb   obj=15.693 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 117/120 climb   obj=23.468 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 118/120 climb   obj=25.205 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 119/120 climb   obj=31.554 best=43.208  tube (radius x3) + 2 plate
+[F1_free_s3] 120/120 climb   obj=26.904 best=43.208  tube (radius x3) + 2 plate
+== 12-05 00:06:22  status
+== 12-05 00:09:31  validate --decision {"decision": "deliver", "summary": "12 structures in 120 charged calls. The objective is the mean over 16 jitter draws; its nominal equals 100 x localizable_3d. End-to-end metal conductors were decisive: metal-free shells scored 0.49 to 5.096; one tilted rod 21.626; two skew rods 30.246 in a plain tube and 38.108 in a bent, twisted-lobe shell, climbed to 43.208 (885224e420905207, round best). A third conductor through the funnel tips gave the most robust design (41.838, p10 37.015). A free-form grid shell reached 38.735 and a plate-strip pair 35.364 with half the metal. Failures: coupled chambers 0.49, wall bumps 1.573, C2-placed posts 9.212 (0683351d1ca2db41), three rods 20.373 (crowding under jitter).", "concepts": [{"eval_id": "885224e420905207", "name": "Skew rod pair in a bent, twisted-lobe shell", "idea": "Two thick rods join the bottom and top end walls along skew, tilted lines inside a shell with a bent centreline and a twisting elliptical (m=2) section. Each rod is an inner conductor that adds coax-like modes (field falling as 1/r from the rod, standing along it) and scatters the shell modes like a Sinai obstacle; the bent, twisting shell removes the symmetries the rods leave.", "evidence": "objective 43.208 (nominal 48.76, jitter std 5.765, p10 34.415); 31 modes in band, 28 of 30 windows tracked, 0 dark, 2 crowded; localizable_3d 0.4876, ambiguous 0.4174, precise 0.669; twins mostly other (0.341), same-height ring 0.061. Blind region: bottom funnel (height fifths 0.129, 0.491, 0.551, 0.51, 0.41). Single solve a8b54a5905c0b541 38.108, climbed to 43.208 in 20 calls; 22 more calls found nothing higher. Same rods in a plain tube (3dc2f641ca62460c): 30.246 with 4 doublet windows."}, {"eval_id": "64c1e1f6495d3c7e", "name": "Two rods plus a port-to-port strip", "idea": "Same shell and rods plus a thin plate strip passing near both ports: a third conductor that carries a coax-like field into the funnel tips, where the shell modes are cut off, and adds a third mode family.", "evidence": "objective 41.838 (nominal 43.88), most robust of the round (jitter std 3.066, p10 37.015); 34 modes, 28 tracked, 6 dark; localizable_3d 0.4388, ambiguous 0.4258; bottom fifth 0.303 vs 0.129 in the best. Single solve 100caba0f8f5fae1 34.235 (nominal 42.77), climbed to 41.838 in two climbs (20 and 15 calls). Grafting the strip onto the tuned best without a climb (471856f34f45e263) gave 29.866 with 9 dark lines."}, {"eval_id": "aaba4695f9773d00", "name": "Lumpy free-form grid shell with a rod and a strip", "idea": "A 4x8 grid body with irregular radii and wandering centres (no repeated section, no symmetry), spanned end to end by one tilted rod and one tilted strip.", "evidence": "objective 38.735 (nominal 41.88, jitter std 3.641); 34 modes, 27 tracked, 7 dark; localizable_3d 0.4188, ambiguous 0.4583; top-bottom twins 0.006; 25 of 27 tracked windows top-bottom asymmetric above 0.05; both ends weak (fifths 0.194 and 0.176). Single solve d6a8d1ccd06c91cb 29.222, climbed to 38.735 in two 10-call climbs."}, {"eval_id": "51559ec43974819f", "name": "Strip-line pair in a plain tube", "idea": "Two thin tilted plate strips as skew inner conductors in a nearly straight round tube: the coax-like modes and symmetry breaking of rods with half the metal and no slenderness limit.", "evidence": "objective 35.364 (nominal 41.56, jitter std 3.338); metal 6.304 mL vs 12.849 mL in the best; 31 modes, 26 tracked, 4 dark; localizable_3d 0.4156, ambiguous 0.5106, precise 0.6734 (highest in the gallery). Single solve e8c12e77167d64a0 26.229, 35.364 after a 9-call climb. Same strips in the bent shell: 22.134 single (a0333dcec6780ae6)."}, {"eval_id": "6a41c4c4a4166d6e", "name": "Single tilted rod (Sinai scatterer)", "idea": "One thick rod tilted across a nearly straight round tube from bottom wall to top wall: the minimal symmetry breaker, adding one coax-like mode family.", "evidence": "objective 21.626 (nominal 26.03); 29 modes in band vs 25 without

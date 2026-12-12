@@ -81,6 +81,67 @@ BRIEFS["D4"] = dict(BRIEFS["D2"], name="D4", track_model="linewidth", reuse_basi
                         "is at least 2 linewidths from every other visible line."))
 
 
+# D5 (2026-12-01): D4 with the pin STRUCTURE free.  D4's three-pin family fixes the number of pins and
+# which end each one grows from; here a design has 1-6 off-axis pins, each standing or hanging.  Same
+# solver, score and trackability model as D4.  Three things differ, all declared here so that every
+# arm (agent or not) gets the same rules:
+#   * print_rules: up to 6 pins; pin length <= 10 diameters (a long thin pin is a print and a
+#     vibration risk, and D4 had no such limit); a standing and a hanging pin that overlap in plan
+#     keep 5 mm between their tips (D4: 2 mm, a gap narrower than one mesh cell);
+#   * max_dofs_3d: the mesh cap is 330k unknowns instead of 260k, because designs with 5-6 pins mesh
+#     to 220-300k (feasibility probe, 2026-11-30).  About 11 GB per solve at the cap: lab desktop only;
+#   * nothing is reused from the D2/D4 cache (the cap differs, so a cached "mesh too large" would be wrong).
+BRIEFS["D5"] = dict(BRIEFS["D4"], name="D5", reuse_basis_from=None, solver_budget=48,
+                    print_rules=dict(max_posts=6, max_aspect=10.0, facing_gap_mm=5.0),
+                    max_dofs_3d=330000,
+                    description=BRIEFS["D4"]["description"] + (
+                        " The body is a frustum with 1 to 6 off-axis pins, each standing on the floor or "
+                        "hanging from the ceiling; a pin is at most 10 diameters long, and a standing and a "
+                        "hanging pin that overlap in plan keep 5 mm between their tips."))
+
+
+# D6 (2026-12-02): the OPEN vocabulary.  D5 left one structural choice (which end each axis-parallel
+# pin grows from).  Here a design is a revolved base plus up to 8 free metal primitives (rod, plate,
+# cut, bump: cavity/open3d.py), checked as a shape by a voxel print check (cavity/printcheck.py)
+# instead of per-feature rules.  Same solver, score and trackability model as D4/D5.  Declared
+# differences, the same for every arm:
+#   * print_rules: the generic check's thresholds (2 mm minimum fluid gap, down-facing patches up to
+#     30 mm2 accepted, added metal at most 35 % of the fluid) and rod free length <= 10 diameters;
+#   * rod tips are rounded, so the sharp 45 deg tip cone of the D0-D5 hanging pin (the cause of the
+#     D5 "Meshing failed" results, found 2026-12-02) does not exist here;
+#   * mesh_retries: after a mesher failure the primitives are moved by 0.03 mm and meshed again, up
+#     to 4 times; the result records which nudge was solved;
+#   * max_dofs_3d: 400k unknowns (about 17 GB per solve: lab desktop only);
+#   * cache_fields: the cache also keeps the E and H vectors on half of the sample points (float16,
+#     about 3.5 MB per design), which cavity/predict.py needs;
+#   * nothing is reused from an earlier brief's cache;
+#   * jitter: the OBJECTIVE is the mean score over 16 draws of 0.2 % rms frequency error per mode
+#     with the probe pair kept (cavity/robust.py), computed at evaluation time with no extra solve;
+#     the nominal score is kept as score["objective_nominal"].  D4/D5 showed that the nominal score
+#     can be gained by line spacing that does not survive on the bench;
+#   * exact_lattice: the blob score indexes its grid from the grid's own corner (cavity/localize.py:
+#     the earlier indexing collapses for bodies whose end radii differ by exactly 2, 6, 10 ... mm);
+#   * free_fails: a design that fails BEFORE the eigen solve starts (mesher failure after the
+#     retries, mesh over the cap, mesher crash) is not charged, for the first 20 such designs of a
+#     run; in D5 they cost a full call and returned in 0.2 s.
+BRIEFS["D6"] = dict(BRIEFS["D4"], name="D6", reuse_basis_from=None, solver_budget=48, open_vocab=True,
+                    jitter=dict(sigma=0.002, draws=16, seed=0), exact_lattice=True, free_fails=20,
+                    print_rules=dict(max_prims=8, max_aspect=10.0, min_gap_mm=2.0, max_start_mm2=30.0,
+                                     max_metal_frac=0.35),
+                    mesh_retries=4, max_dofs_3d=400000, cache_fields=True,
+                    description=BRIEFS["D4"]["description"] + (
+                        " The body is a revolved base (frustum or wall) with up to 8 metal primitives placed "
+                        "freely inside it: rods at any tilt, plates, plane cuts and bumps. The shape as a whole "
+                        "must print: connected fluid with a passage at least 2 mm wide from port to port, no "
+                        "trapped pockets, no fluid gaps under 2 mm, all metal attached, and no down-facing "
+                        "surface shallower than 45 degrees larger than 30 mm2."))
+
+
+def print_rules(brief_name):
+    """The brief's extra print rules for solid3d.audit (None for D0-D4)."""
+    return BRIEFS[brief_name].get("print_rules")
+
+
 def brief_volume(spec, brief_name):
     """The fluid volume a spec is evaluated at.  Raises ValueError if it conflicts with the brief."""
     b = BRIEFS[brief_name]

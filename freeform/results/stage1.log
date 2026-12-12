@@ -1,0 +1,57 @@
+consistency + accuracy: 15 solves
+   round      {"curv": null, "maxh": 3.0}  ok 252588 unknowns  98.6 s
+   d6_frustum {"curv": null, "maxh": 3.0}  ok 256905 unknowns 100.3 s
+   wavy       {"curv": null, "maxh": 3.0}  ok 216186 unknowns 103.9 s
+   d6_frustum {"curv": null, "maxh": 5.0}  ok  53283 unknowns   8.7 s
+   d6_frustum {"curv": 1.0, "maxh": 5.0}   ok  44052 unknowns   7.9 s
+   d6_frustum {"curv": 0.5, "maxh": 5.0}   ok  43848 unknowns   8.6 s
+   d6_frustum {"curv": 0.25, "maxh": 5.0}  ok  43848 unknowns   9.2 s
+   round      {"curv": null, "maxh": 5.0}  ok  54621 unknowns  10.1 s
+   round      {"curv": 1.0, "maxh": 5.0}   ok  44871 unknowns   9.5 s
+   round      {"curv": 0.5, "maxh": 5.0}   ok  45519 unknowns   8.9 s
+   round      {"curv": 0.25, "maxh": 5.0}  ok  45519 unknowns   8.5 s
+   wavy       {"curv": null, "maxh": 5.0}  ok  93831 unknowns  55.0 s
+   wavy       {"curv": 1.0, "maxh": 5.0}   ok  45318 unknowns  50.5 s
+   wavy       {"curv": 0.5, "maxh": 5.0}   ok  37350 unknowns  50.1 s
+   wavy       {"curv": 0.25, "maxh": 5.0}  ok  37350 unknowns  44.9 s
+random tubes: 36
+   random     {"seed": 2, "level": 0.3, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('OCC-Triangulation could not be built for face 1')
+   random     {"seed": 3, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  41856 unknowns  42.8 s
+   random     {"seed": 0, "level": 0.1, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('OCC-Triangulation could not be built for face 1')
+   random     {"seed": 4, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  37302 unknowns  45.7 s
+   random     {"seed": 1, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  45903 unknowns 140.9 s
+   random     {"seed": 6, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  38133 unknowns  59.7 s
+   random     {"seed": 7, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  34668 unknowns  84.2 s
+   random     {"seed": 5, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok 323007 unknowns 191.7 s
+   random     {"seed": 9, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  42666 unknowns  69.0 s
+   random     {"seed": 10, "level": 0.2, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('OCC-Triangulation could not be built for face 1')
+   random     {"seed": 12, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  51312 unknowns  59.4 s
+   random     {"seed": 11, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  52881 unknowns  84.6 s
+   random     {"seed": 14, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  40011 unknowns  43.7 s
+   random     {"seed": 8, "level": 0.3, "curv": 0.5, "maxh": 5.0} FAILED at solve: ValueError('mesh too large: 2705448 unknowns > 1200000')
+   random     {"seed": 13, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  33501 unknowns  66.9 s
+   random     {"seed": 16, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  50991 unknowns  82.2 s
+   random     {"seed": 15, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  70620 unknowns 136.1 s
+   random     {"seed": 18, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  93510 unknowns 129.7 s
+   random     {"seed": 20, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  50274 unknowns  58.3 s
+   random     {"seed": 19, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok 261417 unknowns 169.9 s
+   random     {"seed": 21, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  38556 unknowns  47.3 s
+   random     {"seed": 22, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  36582 unknowns  48.6 s
+   random     {"seed": 23, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  48756 unknowns  46.7 s
+   random     {"seed": 24, "level": 0.1, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('OCC-Triangulation could not be built for face 1')
+   random     {"seed": 25, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  72696 unknowns  55.0 s
+   random     {"seed": 26, "level": 0.3, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('OCC-Triangulation could not be built for face 1')
+   random     {"seed": 27, "level": 0.1, "curv": 0.5, "maxh": 5.0} FAILED at mesh: NgException('Meshing failed!')
+   random     {"seed": 28, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  33801 unknowns  51.8 s
+   random     {"seed": 29, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  33762 unknowns  51.0 s
+   random     {"seed": 30, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  34077 unknowns  38.8 s
+   random     {"seed": 31, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok 285957 unknowns  76.0 s
+   random     {"seed": 32, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  53802 unknowns  70.5 s
+   random     {"seed": 33, "level": 0.1, "curv": 0.5, "maxh": 5.0} ok  45015 unknowns  32.1 s
+   random     {"seed": 35, "level": 0.3, "curv": 0.5, "maxh": 5.0} ok  36318 unknowns  31.8 s
+   random     {"seed": 34, "level": 0.2, "curv": 0.5, "maxh": 5.0} ok  51864 unknowns 107.7 s
+   random     {"seed": 17, "level": 0.3, "curv": 0.5, "maxh": 5.0} FAILED at timeout: no answer in 900 s (killed)
+   wild       {"curv": 0.5, "maxh": 5.0}   ok  50949 unknowns  69.3 s
+   wild       {"curv": null, "maxh": 5.0}  ok 254751 unknowns  87.1 s
+wrote C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\freeform\results\stage1.md
+rc=0

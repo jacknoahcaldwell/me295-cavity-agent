@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_rand_s3_c7f66c19_metal_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "c7f66c19e54ba2c8": {
+   "objective": 44.091,
+   "structure": "tube (bent x4) + 2 rod, rod x5, plate x2",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 39.322,
+     "nominal": 46.92,
+     "tracked": 32,
+     "eval_id": "aa28d21a89f84a5f",
+     "n_dofs": 240714
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 42.334,
+     "nominal": 47.71,
+     "tracked": 34,
+     "eval_id": "4daa36da9c52462e",
+     "n_dofs": 242265
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 44.189,
+     "nominal": 46.81,
+     "tracked": 31,
+     "eval_id": "31897d74a0705114",
+     "n_dofs": 227733
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 42.118,
+     "nominal": 45.88,
+     "tracked": 32,
+     "eval_id": "7938aa0bc9ceb61d",
+     "n_dofs": 240846
+    },
+    {
+     "k": 4,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 23.44 mL of metal, the design has 24.13 mL')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "0056bd979fcf89e3",
+     "n_dofs": null
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 39.889,
+     "nominal": 46.05,
+     "tracked": 32,
+     "eval_id": "d45cd522c24357de",
+     "n_dofs": 237609
+    },
+    {
+     "k": 6,
+     "ok": true,
+     "reason": null,
+     "objective": 34.587,
+     "nominal": 43.49,
+     "tracked": 30,
+     "eval_id": "108c921ba44b01da",
+     "n_dofs": 234729
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 35.399,
+     "nominal": 41.37,
+     "tracked": 33,
+     "eval_id": "a2e4a07bccb78ad5",
+     "n_dofs": 249027
+    },
+    {
+     "k": 8,
+     "ok": false,
+     "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+     "objective": null,
+     "nominal": null,
+     "tracked": null,
+     "eval_id": "24d88683cf74187b",
+     "n_dofs": null
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 37.649,
+     "nominal": 42.88,
+     "tracked": 31,
+     "eval_id": "f53519a337fb73bf",
+     "n_dofs": 236304
+    }
+   ],
+   "n_ok": 8,
+   "mean": 39.436,
+   "sd": 3.41,
+   "min": 34.587,
+   "mean_failed_as_zero": 31.549
+  }
+ }
+}

@@ -1,0 +1,51 @@
+
+==== START 12-01 14:40:16 attempt 1
+[D5_greedy_s2]  1/48 init      pins=1 obj=1.100 best=1.100
+[D5_greedy_s2]  2/48 init      pins=1 obj=0.320 best=1.100
+[D5_greedy_s2]  3/48 init      pins=1 obj=0.460 best=1.100
+[D5_greedy_s2]  4/48 init      pins=1 obj=1.720 best=1.720
+[D5_greedy_s2]  5/48 add       pins=2 obj=1.890 best=1.890
+[D5_greedy_s2]  6/48 climb     pins=2 obj=4.200 best=4.200
+[D5_greedy_s2]  7/48 climb     pins=2 obj=5.240 best=5.240
+[D5_greedy_s2]  8/48 climb     pins=2 obj=25.450 best=25.450
+[D5_greedy_s2]  9/48 climb     pins=2 obj=1.800 best=25.450
+[D5_greedy_s2] 10/48 climb     pins=2 obj=0.000 best=25.450  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 11/48 climb     pins=2 obj=0.000 best=25.450  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 12/48 climb     pins=2 obj=8.320 best=25.450
+[D5_greedy_s2] 13/48 add       pins=3 obj=25.980 best=25.980
+[D5_greedy_s2] 14/48 climb     pins=3 obj=0.000 best=25.980  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 15/48 climb     pins=3 obj=0.000 best=25.980  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 16/48 climb     pins=3 obj=20.160 best=25.980
+[D5_greedy_s2] 17/48 climb     pins=3 obj=0.000 best=25.980  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 18/48 climb     pins=3 obj=15.920 best=25.980
+[D5_greedy_s2] 19/48 climb     pins=3 obj=0.000 best=25.980  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 20/48 climb     pins=3 obj=0.000 best=25.980  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 21/48 add       pins=4 obj=22.150 best=25.980
+[D5_greedy_s2] 22/48 climb     pins=4 obj=35.690 best=35.690
+[D5_greedy_s2] 23/48 climb     pins=4 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 24/48 climb     pins=4 obj=19.720 best=35.690
+[D5_greedy_s2] 25/48 climb     pins=4 obj=20.300 best=35.690
+[D5_greedy_s2] 26/48 climb     pins=4 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 27/48 climb     pins=4 obj=18.850 best=35.690
+[D5_greedy_s2] 28/48 climb     pins=4 obj=27.460 best=35.690
+[D5_greedy_s2] 29/48 add       pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 30/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: ValueError('mesh too large for this machine: 369081 unknowns >
+[D5_greedy_s2] 31/48 climb     pins=5 obj=33.160 best=35.690
+[D5_greedy_s2] 32/48 climb     pins=5 obj=24.390 best=35.690
+[D5_greedy_s2] 33/48 climb     pins=5 obj=21.530 best=35.690
+[D5_greedy_s2] 34/48 climb     pins=5 obj=23.480 best=35.690
+[D5_greedy_s2] 35/48 climb     pins=5 obj=16.520 best=35.690
+[D5_greedy_s2] 36/48 climb     pins=5 obj=23.170 best=35.690
+[D5_greedy_s2] 37/48 add       pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 38/48 climb     pins=5 obj=22.330 best=35.690
+[D5_greedy_s2] 39/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 40/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 41/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 42/48 climb     pins=5 obj=21.490 best=35.690
+[D5_greedy_s2] 43/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: ValueError('mesh too large for this machine: 347898 unknowns >
+[D5_greedy_s2] 44/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 45/48 add       pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 46/48 climb     pins=5 obj=16.390 best=35.690
+[D5_greedy_s2] 47/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+[D5_greedy_s2] 48/48 climb     pins=5 obj=0.000 best=35.690  FAILED: solver: NgException('Meshing failed!')
+{"run_id": "D5_greedy_s2", "best_dof": 35.69, "best_n_pins": 4, "n_failed": 20, "wall_s": 9178.6}

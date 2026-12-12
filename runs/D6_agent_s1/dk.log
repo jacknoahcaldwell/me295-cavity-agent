@@ -1,0 +1,123 @@
+== 12-03 10:29:14  status
+== 12-03 10:29:55  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": []}
+== 12-03 10:30:46  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": [{"type": "rod", "a": [0.0, 0.4, 20], "b": [0.45, 0.5, 35], "ra": 3.5, "rb": 2.5}, {"type": "plate", "a": [0.2, 1.1, 200], "b": [0.6, 1.1, 200], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "cut", "end": "bottom",
+== 12-03 10:31:22  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "cut", "end": "top", "t": 0.06, "tilt_deg": 50, "toward_deg": 200}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "
+== 12-03 10:31:43  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45
+== 12-03 10:31:58  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45, 
+[D6_agent_s1]  1/48 propose  prims=5 obj=14.064 best=14.064
+== 12-03 10:34:57  maps --eval-id 05955af67e2aa34f
+== 12-03 10:35:58  predict --eval-id 05955af67e2aa34f --add [{"type": "rod", "a": [0.0, 0.6, 100], "b": [0.55, 0.35, 120], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [1.2, 0.3, 80], "b": [0.7, 0.35, 70], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.2, 1.05, 30], "b": [0.6, 0.5, 45], "ra": 2.5, "rb": 2.0}, {"type": 
+== 12-03 10:38:22  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45
+== 12-03 10:38:42  predict --eval-id 05955af67e2aa34f --add [{"type": "rod", "a": [1.15, 1.0, 80], "b": [0.75, 0.4, 95], "ra": 3.0, "rb": 2.0}, {"type": "plate", "a": [0.55, 1.1, 0], "b": [1.0, 1.1, 0], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.25, 1.0, 200], "r": 6}, {"type": "bump", "c": [0.8
+== 12-03 10:39:33  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45, 
+[D6_agent_s1]  2/48 propose  prims=8 obj=15.336 best=15.336
+== 12-03 10:42:21  show --eval-id 87d79c8014c25f4c
+== 12-03 10:43:27  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45
+== 12-03 10:43:47  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.0, "rb": 2.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45, 
+[D6_agent_s1]  2/48 propose  prims=7 obj=0.000 best=15.336  FAILED, not charged (1 of 20): solver: ValueError('mesh too large for this machine: 411423 
+== 12-03 10:44:13  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.5, "rb": 3.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45
+== 12-03 10:44:28  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.5, "rb": 3.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45, 
+[D6_agent_s1]  3/48 propose  prims=7 obj=26.253 best=26.253
+== 12-03 10:54:54  maps --eval-id be96473771188785
+== 12-03 10:56:06  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.5, "rb": 3.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45
+== 12-03 10:56:21  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 26}, "metal": [{"type": "cut", "end": "bottom", "t": 0.06, "tilt_deg": 25, "toward_deg": 60}, {"type": "rod", "a": [0.0, 0.5, 300], "b": [0.6, 0.2, 330], "ra": 3.5, "rb": 3.0}, {"type": "rod", "a": [0.15, 1.05, 150], "b": [0.7, 0.45, 
+[D6_agent_s1]  4/48 propose  prims=8 obj=22.532 best=26.253
+== 12-03 11:05:37  climb --eval-id be96473771188785 --calls 8
+[D6_agent_s1]  5/48 climb    prims=7 obj=21.828 best=26.253
+[D6_agent_s1]  6/48 climb    prims=7 obj=13.574 best=26.253
+[D6_agent_s1]  7/48 climb    prims=7 obj=19.744 best=26.253
+[D6_agent_s1]  8/48 climb    prims=7 obj=35.269 best=35.269
+[D6_agent_s1]  9/48 climb    prims=7 obj=25.768 best=35.269
+[D6_agent_s1] 10/48 climb    prims=7 obj=29.444 best=35.269
+[D6_agent_s1] 11/48 climb    prims=7 obj=22.039 best=35.269
+[D6_agent_s1] 12/48 climb    prims=7 obj=14.770 best=35.269
+== 12-03 11:55:55  climb --eval-id a986d838e341f88a --calls 14
+[D6_agent_s1] 13/48 climb    prims=7 obj=19.081 best=35.269
+[D6_agent_s1] 14/48 climb    prims=7 obj=19.439 best=35.269
+[D6_agent_s1] 15/48 climb    prims=7 obj=17.102 best=35.269
+[D6_agent_s1] 16/48 climb    prims=7 obj=19.081 best=35.269
+[D6_agent_s1] 17/48 climb    prims=7 obj=32.668 best=35.269
+[D6_agent_s1] 18/48 climb    prims=7 obj=15.473 best=35.269
+[D6_agent_s1] 19/48 climb    prims=7 obj=22.203 best=35.269
+[D6_agent_s1] 20/48 climb    prims=7 obj=26.164 best=35.269
+[D6_agent_s1] 21/48 climb    prims=7 obj=21.638 best=35.269
+[D6_agent_s1] 22/48 climb    prims=7 obj=22.439 best=35.269
+[D6_agent_s1] 23/48 climb    prims=7 obj=26.308 best=35.269
+[D6_agent_s1] 24/48 climb    prims=7 obj=18.883 best=35.269
+[D6_agent_s1] 25/48 climb    prims=7 obj=16.831 best=35.269
+[D6_agent_s1] 26/48 climb    prims=7 obj=21.765 best=35.269
+== 12-03 13:37:30  show --eval-id 7ac1d0fd28dac147
+== 12-03 13:38:51  maps --eval-id a986d838e341f88a
+== 12-03 13:39:27  predict --eval-id a986d838e341f88a --add [{"type": "bump", "c": [0.2, 1.0, 0], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 60], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 120], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 180], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 300], "r": 5}, {"type": "bump", "c":
+== 12-03 13:41:04  predict --eval-id 40568612c1eda788 --add [{"type": "bump", "c": [0.2, 1.0, 0], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 120], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 180], "r": 5}, {"type": "bump", "c": [0.2, 1.0, 300], "r": 5}, {"type": "bump", "c": [0.5, 1.0, 0], "r": 5}, {"type": "bump", "c": 
+== 12-03 13:42:58  predict --eval-id 40568612c1eda788 --add [{"type": "bump", "c": [0.5, 1.0, 60], "r": 4}, {"type": "bump", "c": [0.5, 1.0, 60], "r": 6}, {"type": "bump", "c": [0.45, 1.0, 60], "r": 5}, {"type": "bump", "c": [0.55, 1.0, 60], "r": 5}, {"type": "bump", "c": [0.5, 1.0, 50], "r": 5}, {"type": "bump", "c":
+== 12-03 13:44:34  predict --eval-id 40568612c1eda788 --add [{"type": "bump", "c": [0.52, 1.0, 65], "r": 5}, {"type": "bump", "c": [0.55, 1.0, 70], "r": 5}, {"type": "bump", "c": [0.5, 1.0, 75], "r": 5}, {"type": "bump", "c": [0.52, 1.0, 70], "r": 5}, {"type": "bump", "c": [0.55, 1.0, 65], "r": 5}, {"type": "bump", "c
+== 12-03 13:45:46  check --spec {"family": "frustum", "params": {"r_bot": 30.8049, "r_top": 24.3154}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0727, "tilt_deg": 26.3246, "toward_deg": 70.9221}, {"type": "rod", "a": [0.0754, 0.5421, 303.4033], "b": [0.6146, 0.19, 325.2248], "ra": 3.5542, "rb": 2.8773}, {"type"
+== 12-03 13:46:12  check --spec {"family": "frustum", "params": {"r_bot": 30.8049, "r_top": 24.3154}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0727, "tilt_deg": 26.3246, "toward_deg": 70.9221}, {"type": "rod", "a": [0.0754, 0.5421, 303.4033], "b": [0.6146, 0.19, 325.2248], "ra": 3.5542, "rb": 2.8773}, {"type"
+== 12-03 13:46:48  try --spec {"family": "frustum", "params": {"r_bot": 30.8049, "r_top": 24.3154}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0727, "tilt_deg": 26.3246, "toward_deg": 70.9221}, {"type": "rod", "a": [0.0754, 0.5421, 303.4033], "b": [0.6146, 0.19, 325.2248], "ra": 3.5542, "rb": 2.8773}, {"type": 
+[D6_agent_s1] 27/48 propose  prims=8 obj=32.941 best=35.269
+== 12-03 13:48:36  climb --eval-id c40c3211d44ac6ca --calls 8 --free metal[7]
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 27/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (2 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s1] 28/48 climb    prims=8 obj=31.777 best=35.269
+[D6_agent_s1] 28/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (3 of 20): solver: ValueError('mesh too large for this machine: 414366 
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 28/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (4 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s1] 28/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (5 of 20): solver: ValueError('mesh too large for this machine: 410316 
+[D6_agent_s1] 29/48 climb    prims=8 obj=26.908 best=35.269
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 29/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (6 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s1] 30/48 climb    prims=8 obj=32.508 best=35.269
+[D6_agent_s1] 31/48 climb    prims=8 obj=31.302 best=35.269
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (7 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (8 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (9 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (10 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (11 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221226356)
+[D6_agent_s1] 31/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (12 of 20): solver process crashed (exit 3221226356)
+[D6_agent_s1] 32/48 climb    prims=8 obj=31.797 best=35.269
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 32/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (13 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s1] 33/48 climb    prims=8 obj=20.671 best=35.269
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 33/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (14 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 33/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (15 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 33/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (16 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 33/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (17 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s1] 34/48 climb    prims=8 obj=30.139 best=35.269
+   solver process crashed (exit 3221226356)
+[D6_agent_s1] 34/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (18 of 20): solver process crashed (exit 3221226356)
+[D6_agent_s1] 34/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (19 of 20): solver: ValueError('mesh too large for this machine: 416970 
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 34/48 climb    prims=8 obj=0.000 best=35.269  FAILED, not charged (20 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 35/48 climb    prims=8 obj=0.000 best=35.269  FAILED: solver process crashed (exit 3221225477)
+== 12-03 14:03:53  status
+== 12-03 14:03:58  status
+== 12-03 14:04:52  climb --eval-id a986d838e341f88a --calls 7
+[D6_agent_s1] 36/48 climb    prims=7 obj=13.152 best=35.269
+[D6_agent_s1] 37/48 climb    prims=7 obj=26.992 best=35.269
+[D6_agent_s1] 38/48 climb    prims=7 obj=36.474 best=36.474
+[D6_agent_s1] 39/48 climb    prims=7 obj=19.994 best=36.474
+[D6_agent_s1] 40/48 climb    prims=7 obj=27.029 best=36.474
+[D6_agent_s1] 41/48 climb    prims=7 obj=20.942 best=36.474
+[D6_agent_s1] 42/48 climb    prims=7 obj=28.402 best=36.474
+== 12-03 14:15:18  climb --eval-id 4683c9b1edcb9566 --calls 6
+[D6_agent_s1] 43/48 climb    prims=7 obj=26.748 best=36.474
+[D6_agent_s1] 44/48 climb    prims=7 obj=14.248 best=36.474
+[D6_agent_s1] 45/48 climb    prims=7 obj=25.428 best=36.474
+   solver process crashed (exit 3221225477)
+[D6_agent_s1] 46/48 climb    prims=7 obj=0.000 best=36.474  FAILED: solver process crashed (exit 3221225477)
+[D6_agent_s1] 47/48 climb    prims=7 obj=0.000 best=36.474  FAILED: solver: ValueError('mesh too large for this machine: 404799 
+[D6_agent_s1] 48/48 climb    prims=7 obj=13.832 best=36.474
+== 12-03 14:22:35  status
+== 12-03 14:24:45  validate --decision {"decision": "deliver", "diagnosis": "The first solve (05955af67e2aa34f, 14.064, nominal 15.25) had 28 modes in 2-6 GHz but only 19 tracked (9 dark, 0 crowded); ambiguous_3d was 0.8161 and the twins were almost all generic (other 0.693, same-height ring 0.101, mirror top-bottom 0

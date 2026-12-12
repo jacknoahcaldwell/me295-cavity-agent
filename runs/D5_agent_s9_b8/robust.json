@@ -1,0 +1,346 @@
+{
+ "run_id": "D5_agent_s9_b8",
+ "arm": "agent",
+ "seed": 9,
+ "sigma": 0.002,
+ "draws": 32,
+ "best_i": 6,
+ "best_nominal": 19.35,
+ "best_jitter": {
+  "i": 6,
+  "n_pins": 3,
+  "eval_id": "813167f2a97e1902",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 19.35,
+  "nominal": 19.35,
+  "mean": 16.749,
+  "p10": 12.097,
+  "min": 8.91,
+  "max": 21.65,
+  "std": 3.462,
+  "tracked_nominal": 20,
+  "tracked_mean": 19.59,
+  "pair": [
+   59,
+   70
+  ]
+ },
+ "robust_pick": {
+  "i": 6,
+  "n_pins": 3,
+  "eval_id": "813167f2a97e1902",
+  "sigma": 0.002,
+  "draws": 32,
+  "cached_objective": 19.35,
+  "nominal": 19.35,
+  "mean": 16.749,
+  "p10": 12.097,
+  "min": 8.91,
+  "max": 21.65,
+  "std": 3.462,
+  "tracked_nominal": 20,
+  "tracked_mean": 19.59,
+  "pair": [
+   59,
+   70
+  ]
+ },
+ "designs": [
+  {
+   "i": 1,
+   "n_pins": 3,
+   "eval_id": "3fc0790e3c6a20c7",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 11.94,
+   "nominal": 0.0,
+   "mean": 0.0,
+   "p10": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "std": 0.0,
+   "tracked_nominal": 19,
+   "tracked_mean": 18.62,
+   "pair": [
+    12,
+    63
+   ]
+  },
+  {
+   "i": 4,
+   "n_pins": 3,
+   "eval_id": "efde6e439af319ef",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 15.8,
+   "nominal": 15.8,
+   "mean": 14.809,
+   "p10": 9.168,
+   "min": 7.88,
+   "max": 24.9,
+   "std": 4.647,
+   "tracked_nominal": 18,
+   "tracked_mean": 17.88,
+   "pair": [
+    12,
+    18
+   ]
+  },
+  {
+   "i": 5,
+   "n_pins": 3,
+   "eval_id": "3a93183c83a68fb8",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 6.59,
+   "nominal": 6.59,
+   "mean": 6.104,
+   "p10": 5.22,
+   "min": 5.12,
+   "max": 6.68,
+   "std": 0.636,
+   "tracked_nominal": 17,
+   "tracked_mean": 16.28,
+   "pair": [
+    10,
+    30
+   ]
+  },
+  {
+   "i": 6,
+   "n_pins": 3,
+   "eval_id": "813167f2a97e1902",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 19.35,
+   "nominal": 19.35,
+   "mean": 16.749,
+   "p10": 12.097,
+   "min": 8.91,
+   "max": 21.65,
+   "std": 3.462,
+   "tracked_nominal": 20,
+   "tracked_mean": 19.59,
+   "pair": [
+    59,
+    70
+   ]
+  },
+  {
+   "i": 7,
+   "n_pins": 3,
+   "eval_id": "9a9bcd9c095edaee",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 7.33,
+   "nominal": 7.33,
+   "mean": 5.087,
+   "p10": 2.155,
+   "min": 1.66,
+   "max": 7.33,
+   "std": 2.174,
+   "tracked_nominal": 16,
+   "tracked_mean": 15.12,
+   "pair": [
+    81,
+    85
+   ]
+  },
+  {
+   "i": 8,
+   "n_pins": 3,
+   "eval_id": "a96c86a357a73673",
+   "sigma": 0.002,
+   "draws": 32,
+   "cached_objective": 16.27,
+   "nominal": 16.27,
+   "mean": 11.259,
+   "p10": 5.854,
+   "min": 3.49,
+   "max": 21.97,
+   "std": 4.388,
+   "tracked_nominal": 19,
+   "tracked_mean": 17.53,
+   "pair": [
+    67,
+    75
+   ]
+  }
+ ],
+ "tolerance": {
+  "tol_mm": 0.15,
+  "copies": [
+   {
+    "k": 0,
+    "ok": false,
+    "reason": "solver: NgException('Meshing failed!')",
+    "objective": null,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 30.114,
+      "r_top": 24.1542
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 312.5226,
+       "post_r": 4.0031,
+       "post_len": 29.9617,
+       "r_center": 12.7405
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 118.0,
+       "post_r": 3.1331,
+       "post_len": 20.8962,
+       "r_center": 18.0576
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 249.7064,
+       "post_r": 3.919,
+       "post_len": 24.3595,
+       "r_center": 14.6048
+      }
+     ]
+    },
+    "eval_id": "702082d93ec5397a",
+    "n_dofs": null
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 21.95,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 30.1485,
+      "r_top": 24.385
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 313.3037,
+       "post_r": 4.2001,
+       "post_len": 30.0653,
+       "r_center": 12.937
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 116.9785,
+       "post_r": 3.3207,
+       "post_len": 21.0354,
+       "r_center": 18.1364
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 250.1928,
+       "post_r": 3.8971,
+       "post_len": 24.0926,
+       "r_center": 14.1385
+      }
+     ]
+    },
+    "eval_id": "664b3f75fc85f117",
+    "n_dofs": 167133
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 15.47,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 29.8231,
+      "r_top": 24.6556
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 313.3803,
+       "post_r": 4.596,
+       "post_len": 29.9339,
+       "r_center": 12.8898
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 117.3134,
+       "post_r": 3.4661,
+       "post_len": 20.947,
+       "r_center": 17.9183
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 250.3859,
+       "post_r": 3.8666,
+       "post_len": 24.1357,
+       "r_center": 14.6349
+      }
+     ]
+    },
+    "eval_id": "7a946d209fac1c6c",
+    "n_dofs": 163980
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 15.53,
+    "spec": {
+     "family": "frustum",
+     "params": {
+      "r_bot": 29.943,
+      "r_top": 24.6184
+     },
+     "features3d": [
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 313.9092,
+       "post_r": 4.3981,
+       "post_len": 30.0551,
+       "r_center": 12.7872
+      },
+      {
+       "type": "offaxis_post",
+       "end": "bottom",
+       "angle_deg": 117.7817,
+       "post_r": 3.3552,
+       "post_len": 21.1013,
+       "r_center": 18.1996
+      },
+      {
+       "type": "offaxis_post",
+       "end": "top",
+       "angle_deg": 249.905,
+       "post_r": 4.0152,
+       "post_len": 23.8792,
+       "r_center": 14.256
+      }
+     ]
+    },
+    "eval_id": "987b76c91d3ba7b7",
+    "n_dofs": 168636
+   }
+  ],
+  "nominal": 19.35,
+  "n_ok": 3,
+  "mean": 17.65,
+  "min": 15.47,
+  "mean_failed_as_zero": 13.238
+ },
+ "wall_s": 468.3
+}

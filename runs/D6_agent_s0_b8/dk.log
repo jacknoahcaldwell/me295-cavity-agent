@@ -1,0 +1,61 @@
+== 12-02 15:40:10  status
+== 12-02 15:40:42  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 22}, "metal": []}
+== 12-02 15:41:45  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270], "b": [0
+== 12-02 15:42:18  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270], "b": [0
+== 12-02 15:42:37  try --climb 0 --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270],
+[D6_agent_s0_b8]  1/8 propose  prims=5 obj=11.219 best=11.219
+== 12-02 15:46:45  maps --eval-id c523dd72bdbe3764
+== 12-02 15:48:13  predict --eval-id c523dd72bdbe3764 --add [
+{"type":"bump","c":[0.15,1.0,90],"r":6},
+{"type":"bump","c":[0.85,1.0,330],"r":6},
+{"type":"bump","c":[0.5,1.0,90],"r":7},
+{"type":"bump","c":[0.5,1.0,330],"r":7},
+{"type":"rod","a":[-0.05,0.6,330],"b":[0.3,0.5,340],"ra":3,"rb":2.5},
+{"type":"rod","a":[1.05
+== 12-02 15:54:46  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270], "b": [0
+== 12-02 15:55:05  try --climb 0 --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270],
+[D6_agent_s0_b8]  1/8 propose  prims=8 obj=0.000 best=11.219  FAILED, not charged (1 of 20): solver: NgException('OCC-Triangulation could not be built fo
+== 12-02 15:55:51  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270], "b": [0
+== 12-02 15:56:05  try --climb 0 --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270],
+[D6_agent_s0_b8]  2/8 propose  prims=8 obj=23.755 best=23.755
+== 12-02 16:01:18  maps --eval-id 86c635e07d16d896
+== 12-02 16:02:15  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270], "b": [0
+== 12-02 16:02:35  try --climb 0 --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 22}, "metal": [
+{"type": "rod", "a": [-0.05, 0.55, 20], "b": [0.45, 0.35, 50], "ra": 3.0, "rb": 2.5},
+{"type": "rod", "a": [1.05, 0.5, 160], "b": [0.6, 0.6, 140], "ra": 2.5, "rb": 2.0},
+{"type": "rod", "a": [0.3, 1.05, 270],
+[D6_agent_s0_b8]  3/8 propose  prims=8 obj=18.217 best=23.755
+== 12-02 16:19:00  climb --eval-id 86c635e07d16d896 --calls 5
+[D6_agent_s0_b8]  4/8 climb    prims=8 obj=27.509 best=27.509
+[D6_agent_s0_b8]  5/8 climb    prims=8 obj=24.321 best=27.509
+[D6_agent_s0_b8]  6/8 climb    prims=8 obj=26.242 best=27.509
+[D6_agent_s0_b8]  7/8 climb    prims=8 obj=15.657 best=27.509
+[D6_agent_s0_b8]  8/8 climb    prims=8 obj=21.260 best=27.509
+== 12-02 17:38:02  status
+== 12-02 17:38:54  validate --decision {
+"decision": "deliver",
+"diagnosis": "First solve (c523dd72bdbe3764: frustum 28/22, 3 rods, a wall bump and a 20-deg bottom cut) scored 11.219 (nominal 15.0). It had 30 modes in band, 29 windows, 20 tracked, 9 dark and 0 crowded. 6 of the 11 m0 windows were dark (e.g. 5.1587 GHz

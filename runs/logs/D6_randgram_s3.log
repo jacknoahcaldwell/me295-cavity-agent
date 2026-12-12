@@ -1,0 +1,53 @@
+
+==== START 12-02 20:33:46 attempt 1
+[D6_randgram_s3]  1/48 explore  prims=7 obj=12.521 best=12.521
+[D6_randgram_s3]  2/48 explore  prims=4 obj=19.405 best=19.405
+[D6_randgram_s3]  3/48 explore  prims=4 obj=8.588 best=19.405
+[D6_randgram_s3]  4/48 explore  prims=7 obj=11.337 best=19.405
+[D6_randgram_s3]  5/48 explore  prims=6 obj=0.042 best=19.405
+[D6_randgram_s3]  6/48 explore  prims=1 obj=0.241 best=19.405
+[D6_randgram_s3]  7/48 explore  prims=6 obj=12.319 best=19.405
+[D6_randgram_s3]  8/48 explore  prims=4 obj=11.391 best=19.405
+[D6_randgram_s3]  8/48 explore  prims=7 obj=0.000 best=19.405  FAILED, not charged (1 of 20): solver: ValueError('mesh too large for this machine: 406197 
+[D6_randgram_s3]  9/48 explore  prims=3 obj=7.732 best=19.405
+[D6_randgram_s3] 10/48 explore  prims=2 obj=0.196 best=19.405
+[D6_randgram_s3] 11/48 explore  prims=6 obj=8.383 best=19.405
+[D6_randgram_s3] 12/48 explore  prims=2 obj=2.189 best=19.405
+[D6_randgram_s3] 13/48 explore  prims=4 obj=8.880 best=19.405
+[D6_randgram_s3] 14/48 explore  prims=6 obj=18.834 best=19.405
+[D6_randgram_s3] 15/48 explore  prims=3 obj=6.526 best=19.405
+[D6_randgram_s3] 15/48 explore  prims=3 obj=0.000 best=19.405  FAILED, not charged (2 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_randgram_s3] 16/48 explore  prims=5 obj=12.497 best=19.405
+[D6_randgram_s3] 17/48 climb    prims=4 obj=12.102 best=19.405
+[D6_randgram_s3] 18/48 climb    prims=4 obj=19.084 best=19.405
+[D6_randgram_s3] 19/48 climb    prims=4 obj=14.352 best=19.405
+[D6_randgram_s3] 20/48 climb    prims=4 obj=12.314 best=19.405
+[D6_randgram_s3] 21/48 climb    prims=4 obj=16.058 best=19.405
+[D6_randgram_s3] 22/48 climb    prims=4 obj=14.561 best=19.405
+[D6_randgram_s3] 23/48 climb    prims=4 obj=14.807 best=19.405
+[D6_randgram_s3] 24/48 climb    prims=4 obj=16.602 best=19.405
+[D6_randgram_s3] 25/48 climb    prims=4 obj=9.197 best=19.405
+[D6_randgram_s3] 26/48 climb    prims=4 obj=14.407 best=19.405
+[D6_randgram_s3] 27/48 climb    prims=4 obj=16.933 best=19.405
+[D6_randgram_s3] 28/48 climb    prims=4 obj=17.151 best=19.405
+[D6_randgram_s3] 29/48 climb    prims=4 obj=20.745 best=20.745
+[D6_randgram_s3] 30/48 climb    prims=4 obj=16.306 best=20.745
+[D6_randgram_s3] 31/48 climb    prims=4 obj=18.790 best=20.745
+[D6_randgram_s3] 32/48 climb    prims=4 obj=19.571 best=20.745
+[D6_randgram_s3] 33/48 climb    prims=4 obj=10.682 best=20.745
+[D6_randgram_s3] 34/48 climb    prims=4 obj=31.051 best=31.051
+[D6_randgram_s3] 35/48 climb    prims=4 obj=16.619 best=31.051
+[D6_randgram_s3] 36/48 climb    prims=4 obj=24.080 best=31.051
+[D6_randgram_s3] 37/48 climb    prims=4 obj=17.749 best=31.051
+[D6_randgram_s3] 38/48 climb    prims=4 obj=30.974 best=31.051
+[D6_randgram_s3] 39/48 climb    prims=4 obj=12.979 best=31.051
+[D6_randgram_s3] 40/48 climb    prims=4 obj=18.116 best=31.051
+[D6_randgram_s3] 41/48 climb    prims=4 obj=15.491 best=31.051
+[D6_randgram_s3] 42/48 climb    prims=4 obj=26.652 best=31.051
+[D6_randgram_s3] 43/48 climb    prims=4 obj=19.789 best=31.051
+[D6_randgram_s3] 44/48 climb    prims=4 obj=16.774 best=31.051
+[D6_randgram_s3] 45/48 climb    prims=4 obj=13.467 best=31.051
+[D6_randgram_s3] 46/48 climb    prims=4 obj=33.253 best=33.253
+[D6_randgram_s3] 47/48 climb    prims=4 obj=18.901 best=33.253
+[D6_randgram_s3] 48/48 climb    prims=4 obj=15.094 best=33.253
+{"run_id": "D6_randgram_s3", "best_dof": 33.253, "best_nominal": 35.58, "best_n_prims": 4, "n_failed": 0, "n_free_fails": 2, "wall_s": 8247.0}

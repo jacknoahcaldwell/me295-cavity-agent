@@ -1,0 +1,311 @@
+
+==== START 12-04 00:05:46 attempt 1
+[D6_finish_predgreedy_s2_c250]  1/250 start    prims=7 obj=38.699 best=38.699
+[D6_finish_predgreedy_s2_c250]  1/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (1 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250]  1/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (2 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250]  1/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (3 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_predgreedy_s2_c250]  1/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (4 of 20): solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250]  2/250 climb    prims=7 obj=27.394 best=38.699
+[D6_finish_predgreedy_s2_c250]  2/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (5 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250]  2/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (6 of 20): solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250]  3/250 climb    prims=7 obj=25.586 best=38.699
+[D6_finish_predgreedy_s2_c250]  4/250 climb    prims=7 obj=27.449 best=38.699
+[D6_finish_predgreedy_s2_c250]  5/250 climb    prims=7 obj=23.793 best=38.699
+[D6_finish_predgreedy_s2_c250]  6/250 climb    prims=7 obj=14.264 best=38.699
+[D6_finish_predgreedy_s2_c250]  7/250 climb    prims=7 obj=22.281 best=38.699
+[D6_finish_predgreedy_s2_c250]  8/250 climb    prims=7 obj=25.049 best=38.699
+[D6_finish_predgreedy_s2_c250]  9/250 climb    prims=7 obj=31.233 best=38.699
+[D6_finish_predgreedy_s2_c250] 10/250 climb    prims=7 obj=35.774 best=38.699
+[D6_finish_predgreedy_s2_c250] 10/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (7 of 20): solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 11/250 climb    prims=7 obj=27.438 best=38.699
+[D6_finish_predgreedy_s2_c250] 12/250 climb    prims=7 obj=35.573 best=38.699
+[D6_finish_predgreedy_s2_c250] 12/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (8 of 20): solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 13/250 climb    prims=7 obj=18.916 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 13/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (9 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 14/250 climb    prims=7 obj=16.674 best=38.699
+[D6_finish_predgreedy_s2_c250] 15/250 climb    prims=7 obj=31.258 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 15/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (10 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 16/250 climb    prims=7 obj=23.074 best=38.699
+[D6_finish_predgreedy_s2_c250] 17/250 climb    prims=7 obj=35.753 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 17/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (11 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 18/250 climb    prims=7 obj=14.497 best=38.699
+[D6_finish_predgreedy_s2_c250] 19/250 climb    prims=7 obj=27.648 best=38.699
+[D6_finish_predgreedy_s2_c250] 20/250 climb    prims=7 obj=11.392 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 20/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (12 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 21/250 climb    prims=7 obj=35.909 best=38.699
+[D6_finish_predgreedy_s2_c250] 22/250 climb    prims=7 obj=20.341 best=38.699
+[D6_finish_predgreedy_s2_c250] 23/250 climb    prims=7 obj=25.272 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 23/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (13 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 24/250 climb    prims=7 obj=16.089 best=38.699
+[D6_finish_predgreedy_s2_c250] 25/250 climb    prims=7 obj=21.376 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 25/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (14 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 25/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (15 of 20): solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 26/250 climb    prims=7 obj=20.867 best=38.699
+[D6_finish_predgreedy_s2_c250] 27/250 climb    prims=7 obj=29.503 best=38.699
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 27/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (16 of 20): solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 27/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (17 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 27/250 climb    prims=7 obj=0.000 best=38.699  FAILED, not charged (18 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 28/250 climb    prims=7 obj=24.895 best=38.699
+[D6_finish_predgreedy_s2_c250] 29/250 climb    prims=7 obj=13.782 best=38.699
+[D6_finish_predgreedy_s2_c250] 30/250 climb    prims=7 obj=26.033 best=38.699
+[D6_finish_predgreedy_s2_c250] 31/250 climb    prims=7 obj=23.576 best=38.699
+[D6_finish_predgreedy_s2_c250] 32/250 climb    prims=7 obj=41.616 best=41.616
+[D6_finish_predgreedy_s2_c250] 33/250 climb    prims=7 obj=10.939 best=41.616
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 33/250 climb    prims=7 obj=0.000 best=41.616  FAILED, not charged (19 of 20): solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 34/250 climb    prims=7 obj=32.999 best=41.616
+[D6_finish_predgreedy_s2_c250] 35/250 climb    prims=7 obj=28.571 best=41.616
+[D6_finish_predgreedy_s2_c250] 36/250 climb    prims=7 obj=19.332 best=41.616
+[D6_finish_predgreedy_s2_c250] 37/250 climb    prims=7 obj=33.626 best=41.616
+   solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 37/250 climb    prims=7 obj=0.000 best=41.616  FAILED, not charged (20 of 20): solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 38/250 climb    prims=7 obj=24.651 best=41.616
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 39/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 40/250 climb    prims=7 obj=21.085 best=41.616
+[D6_finish_predgreedy_s2_c250] 41/250 climb    prims=7 obj=15.136 best=41.616
+[D6_finish_predgreedy_s2_c250] 42/250 climb    prims=7 obj=25.121 best=41.616
+[D6_finish_predgreedy_s2_c250] 43/250 climb    prims=7 obj=23.249 best=41.616
+[D6_finish_predgreedy_s2_c250] 44/250 climb    prims=7 obj=30.593 best=41.616
+[D6_finish_predgreedy_s2_c250] 45/250 climb    prims=7 obj=19.984 best=41.616
+[D6_finish_predgreedy_s2_c250] 46/250 climb    prims=7 obj=29.422 best=41.616
+[D6_finish_predgreedy_s2_c250] 47/250 climb    prims=7 obj=27.473 best=41.616
+[D6_finish_predgreedy_s2_c250] 48/250 climb    prims=7 obj=23.657 best=41.616
+[D6_finish_predgreedy_s2_c250] 49/250 climb    prims=7 obj=19.758 best=41.616
+[D6_finish_predgreedy_s2_c250] 50/250 climb    prims=7 obj=37.813 best=41.616
+[D6_finish_predgreedy_s2_c250] 51/250 climb    prims=7 obj=25.822 best=41.616
+[D6_finish_predgreedy_s2_c250] 52/250 climb    prims=7 obj=18.873 best=41.616
+[D6_finish_predgreedy_s2_c250] 53/250 climb    prims=7 obj=31.436 best=41.616
+[D6_finish_predgreedy_s2_c250] 54/250 climb    prims=7 obj=35.372 best=41.616
+[D6_finish_predgreedy_s2_c250] 55/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 56/250 climb    prims=7 obj=15.380 best=41.616
+[D6_finish_predgreedy_s2_c250] 57/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 58/250 climb    prims=7 obj=14.570 best=41.616
+[D6_finish_predgreedy_s2_c250] 59/250 climb    prims=7 obj=26.328 best=41.616
+[D6_finish_predgreedy_s2_c250] 60/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 61/250 climb    prims=7 obj=32.497 best=41.616
+[D6_finish_predgreedy_s2_c250] 62/250 climb    prims=7 obj=24.537 best=41.616
+[D6_finish_predgreedy_s2_c250] 63/250 climb    prims=7 obj=37.076 best=41.616
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 64/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 65/250 climb    prims=7 obj=12.676 best=41.616
+[D6_finish_predgreedy_s2_c250] 66/250 climb    prims=7 obj=29.387 best=41.616
+[D6_finish_predgreedy_s2_c250] 67/250 climb    prims=7 obj=21.307 best=41.616
+[D6_finish_predgreedy_s2_c250] 68/250 climb    prims=7 obj=21.675 best=41.616
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 69/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 70/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 71/250 climb    prims=7 obj=28.647 best=41.616
+[D6_finish_predgreedy_s2_c250] 72/250 climb    prims=7 obj=20.478 best=41.616
+[D6_finish_predgreedy_s2_c250] 73/250 climb    prims=7 obj=31.674 best=41.616
+[D6_finish_predgreedy_s2_c250] 74/250 climb    prims=7 obj=19.783 best=41.616
+[D6_finish_predgreedy_s2_c250] 75/250 climb    prims=7 obj=25.169 best=41.616
+[D6_finish_predgreedy_s2_c250] 76/250 climb    prims=7 obj=38.357 best=41.616
+[D6_finish_predgreedy_s2_c250] 77/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 78/250 climb    prims=7 obj=29.298 best=41.616
+[D6_finish_predgreedy_s2_c250] 79/250 climb    prims=7 obj=14.039 best=41.616
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 80/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 81/250 climb    prims=7 obj=16.609 best=41.616
+[D6_finish_predgreedy_s2_c250] 82/250 climb    prims=7 obj=29.426 best=41.616
+[D6_finish_predgreedy_s2_c250] 83/250 climb    prims=7 obj=25.734 best=41.616
+[D6_finish_predgreedy_s2_c250] 84/250 climb    prims=7 obj=25.094 best=41.616
+[D6_finish_predgreedy_s2_c250] 85/250 climb    prims=7 obj=0.000 best=41.616  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 86/250 climb    prims=7 obj=15.699 best=41.616
+[D6_finish_predgreedy_s2_c250] 87/250 climb    prims=7 obj=31.506 best=41.616
+[D6_finish_predgreedy_s2_c250] 88/250 climb    prims=7 obj=42.888 best=42.888
+[D6_finish_predgreedy_s2_c250] 89/250 climb    prims=7 obj=19.417 best=42.888
+   solver process crashed (exit 3221226356)
+[D6_finish_predgreedy_s2_c250] 90/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221226356)
+[D6_finish_predgreedy_s2_c250] 91/250 climb    prims=7 obj=19.557 best=42.888
+[D6_finish_predgreedy_s2_c250] 92/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 93/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 94/250 climb    prims=7 obj=26.854 best=42.888
+[D6_finish_predgreedy_s2_c250] 95/250 climb    prims=7 obj=15.397 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 96/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 97/250 climb    prims=7 obj=10.960 best=42.888
+[D6_finish_predgreedy_s2_c250] 98/250 climb    prims=7 obj=41.222 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 99/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 100/250 climb    prims=7 obj=29.724 best=42.888
+[D6_finish_predgreedy_s2_c250] 101/250 climb    prims=7 obj=21.706 best=42.888
+[D6_finish_predgreedy_s2_c250] 102/250 climb    prims=7 obj=10.383 best=42.888
+[D6_finish_predgreedy_s2_c250] 103/250 climb    prims=7 obj=24.982 best=42.888
+[D6_finish_predgreedy_s2_c250] 104/250 climb    prims=7 obj=25.542 best=42.888
+[D6_finish_predgreedy_s2_c250] 105/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 106/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 107/250 climb    prims=7 obj=12.405 best=42.888
+[D6_finish_predgreedy_s2_c250] 108/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 109/250 climb    prims=7 obj=23.956 best=42.888
+[D6_finish_predgreedy_s2_c250] 110/250 climb    prims=7 obj=27.713 best=42.888
+[D6_finish_predgreedy_s2_c250] 111/250 climb    prims=7 obj=39.057 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 112/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 113/250 climb    prims=7 obj=21.188 best=42.888
+[D6_finish_predgreedy_s2_c250] 114/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 115/250 climb    prims=7 obj=29.978 best=42.888
+[D6_finish_predgreedy_s2_c250] 116/250 climb    prims=7 obj=25.443 best=42.888
+[D6_finish_predgreedy_s2_c250] 117/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 118/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 119/250 climb    prims=7 obj=30.509 best=42.888
+[D6_finish_predgreedy_s2_c250] 120/250 climb    prims=7 obj=23.484 best=42.888
+[D6_finish_predgreedy_s2_c250] 121/250 climb    prims=7 obj=15.799 best=42.888
+[D6_finish_predgreedy_s2_c250] 122/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 123/250 climb    prims=7 obj=26.173 best=42.888
+[D6_finish_predgreedy_s2_c250] 124/250 climb    prims=7 obj=22.396 best=42.888
+[D6_finish_predgreedy_s2_c250] 125/250 climb    prims=7 obj=25.922 best=42.888
+[D6_finish_predgreedy_s2_c250] 126/250 climb    prims=7 obj=30.862 best=42.888
+[D6_finish_predgreedy_s2_c250] 127/250 climb    prims=7 obj=14.825 best=42.888
+[D6_finish_predgreedy_s2_c250] 128/250 climb    prims=7 obj=21.462 best=42.888
+[D6_finish_predgreedy_s2_c250] 129/250 climb    prims=7 obj=22.346 best=42.888
+[D6_finish_predgreedy_s2_c250] 130/250 climb    prims=7 obj=21.203 best=42.888
+[D6_finish_predgreedy_s2_c250] 131/250 climb    prims=7 obj=23.628 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 132/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 133/250 climb    prims=7 obj=26.455 best=42.888
+[D6_finish_predgreedy_s2_c250] 134/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 135/250 climb    prims=7 obj=9.572 best=42.888
+[D6_finish_predgreedy_s2_c250] 136/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 137/250 climb    prims=7 obj=30.486 best=42.888
+[D6_finish_predgreedy_s2_c250] 138/250 climb    prims=7 obj=25.562 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 139/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 140/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 141/250 climb    prims=7 obj=22.734 best=42.888
+[D6_finish_predgreedy_s2_c250] 142/250 climb    prims=7 obj=21.247 best=42.888
+[D6_finish_predgreedy_s2_c250] 143/250 climb    prims=7 obj=33.346 best=42.888
+[D6_finish_predgreedy_s2_c250] 144/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 145/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 146/250 climb    prims=7 obj=29.862 best=42.888
+[D6_finish_predgreedy_s2_c250] 147/250 climb    prims=7 obj=26.619 best=42.888
+[D6_finish_predgreedy_s2_c250] 148/250 climb    prims=7 obj=36.629 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 149/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 150/250 climb    prims=7 obj=32.379 best=42.888
+[D6_finish_predgreedy_s2_c250] 151/250 climb    prims=7 obj=29.051 best=42.888
+[D6_finish_predgreedy_s2_c250] 152/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 153/250 climb    prims=7 obj=30.907 best=42.888
+[D6_finish_predgreedy_s2_c250] 154/250 climb    prims=7 obj=27.158 best=42.888
+[D6_finish_predgreedy_s2_c250] 155/250 climb    prims=7 obj=16.901 best=42.888
+[D6_finish_predgreedy_s2_c250] 156/250 climb    prims=7 obj=15.613 best=42.888
+[D6_finish_predgreedy_s2_c250] 157/250 climb    prims=7 obj=22.425 best=42.888
+   solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 158/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 159/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 160/250 climb    prims=7 obj=21.604 best=42.888
+[D6_finish_predgreedy_s2_c250] 161/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 162/250 climb    prims=7 obj=37.649 best=42.888
+[D6_finish_predgreedy_s2_c250] 163/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 164/250 climb    prims=7 obj=20.261 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 165/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 166/250 climb    prims=7 obj=24.301 best=42.888
+[D6_finish_predgreedy_s2_c250] 167/250 climb    prims=7 obj=22.694 best=42.888
+[D6_finish_predgreedy_s2_c250] 168/250 climb    prims=7 obj=23.052 best=42.888
+[D6_finish_predgreedy_s2_c250] 169/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 170/250 climb    prims=7 obj=29.124 best=42.888
+[D6_finish_predgreedy_s2_c250] 171/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 172/250 climb    prims=7 obj=14.304 best=42.888
+[D6_finish_predgreedy_s2_c250] 173/250 climb    prims=7 obj=28.655 best=42.888
+[D6_finish_predgreedy_s2_c250] 174/250 climb    prims=7 obj=30.095 best=42.888
+[D6_finish_predgreedy_s2_c250] 175/250 climb    prims=7 obj=26.208 best=42.888
+[D6_finish_predgreedy_s2_c250] 176/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 177/250 climb    prims=7 obj=24.276 best=42.888
+[D6_finish_predgreedy_s2_c250] 178/250 climb    prims=7 obj=22.250 best=42.888
+[D6_finish_predgreedy_s2_c250] 179/250 climb    prims=7 obj=37.314 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 180/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 181/250 climb    prims=7 obj=31.093 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 182/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 183/250 climb    prims=7 obj=26.430 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 184/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 185/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 186/250 climb    prims=7 obj=13.954 best=42.888
+[D6_finish_predgreedy_s2_c250] 187/250 climb    prims=7 obj=20.957 best=42.888
+[D6_finish_predgreedy_s2_c250] 188/250 climb    prims=7 obj=35.033 best=42.888
+[D6_finish_predgreedy_s2_c250] 189/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 190/250 climb    prims=7 obj=30.329 best=42.888
+[D6_finish_predgreedy_s2_c250] 191/250 climb    prims=7 obj=23.165 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 192/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 193/250 climb    prims=7 obj=23.024 best=42.888
+[D6_finish_predgreedy_s2_c250] 194/250 climb    prims=7 obj=35.956 best=42.888
+[D6_finish_predgreedy_s2_c250] 195/250 climb    prims=7 obj=36.961 best=42.888
+[D6_finish_predgreedy_s2_c250] 196/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 197/250 climb    prims=7 obj=28.364 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 198/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 199/250 climb    prims=7 obj=22.363 best=42.888
+[D6_finish_predgreedy_s2_c250] 200/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 201/250 climb    prims=7 obj=17.964 best=42.888
+[D6_finish_predgreedy_s2_c250] 202/250 climb    prims=7 obj=33.358 best=42.888
+[D6_finish_predgreedy_s2_c250] 203/250 climb    prims=7 obj=32.050 best=42.888
+[D6_finish_predgreedy_s2_c250] 204/250 climb    prims=7 obj=29.647 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 205/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 206/250 climb    prims=7 obj=20.441 best=42.888
+[D6_finish_predgreedy_s2_c250] 207/250 climb    prims=7 obj=32.950 best=42.888
+[D6_finish_predgreedy_s2_c250] 208/250 climb    prims=7 obj=36.472 best=42.888
+[D6_finish_predgreedy_s2_c250] 209/250 climb    prims=7 obj=17.628 best=42.888
+[D6_finish_predgreedy_s2_c250] 210/250 climb    prims=7 obj=17.816 best=42.888
+[D6_finish_predgreedy_s2_c250] 211/250 climb    prims=7 obj=11.385 best=42.888
+[D6_finish_predgreedy_s2_c250] 212/250 climb    prims=7 obj=23.372 best=42.888
+[D6_finish_predgreedy_s2_c250] 213/250 climb    prims=7 obj=29.273 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 214/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 215/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 216/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 217/250 climb    prims=7 obj=31.174 best=42.888
+[D6_finish_predgreedy_s2_c250] 218/250 climb    prims=7 obj=22.611 best=42.888
+[D6_finish_predgreedy_s2_c250] 219/250 climb    prims=7 obj=37.733 best=42.888
+[D6_finish_predgreedy_s2_c250] 220/250 climb    prims=7 obj=21.592 best=42.888
+[D6_finish_predgreedy_s2_c250] 221/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+[D6_finish_predgreedy_s2_c250] 222/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 223/250 climb    prims=7 obj=22.967 best=42.888
+[D6_finish_predgreedy_s2_c250] 224/250 climb    prims=7 obj=21.221 best=42.888
+[D6_finish_predgreedy_s2_c250] 225/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+   solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 226/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver timed out after 40 min (killed)
+[D6_finish_predgreedy_s2_c250] 227/250 climb    prims=7 obj=18.064 best=42.888
+[D6_finish_predgreedy_s2_c250] 228/250 climb    prims=7 obj=23.009 best=42.888
+[D6_finish_predgreedy_s2_c250] 229/250 climb    prims=7 obj=28.358 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 230/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 231/250 climb    prims=7 obj=40.944 best=42.888
+[D6_finish_predgreedy_s2_c250] 232/250 climb    prims=7 obj=24.891 best=42.888
+[D6_finish_predgreedy_s2_c250] 233/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 234/250 climb    prims=7 obj=30.159 best=42.888
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 235/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 236/250 climb    prims=7 obj=0.000 best=42.888  FAILED: solver: NgException('OCC-Triangulation could not be built fo
+[D6_finish_predgreedy_s2_c250] 237/250 climb    prims=7 obj=44.246 best=44.246
+[D6_finish_predgreedy_s2_c250] 238/250 climb    prims=7 obj=0.000 best=44.246  FAILED: solver: RuntimeError('Standard_OutOfRange: ')
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 239/250 climb    prims=7 obj=0.000 best=44.246  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 240/250 climb    prims=7 obj=16.141 best=44.246
+[D6_finish_predgreedy_s2_c250] 241/250 climb    prims=7 obj=22.936 best=44.246
+[D6_finish_predgreedy_s2_c250] 242/250 climb    prims=7 obj=0.000 best=44.246  FAILED: solver: NgException('Meshing failed!')
+[D6_finish_predgreedy_s2_c250] 243/250 climb    prims=7 obj=21.935 best=44.246
+[D6_finish_predgreedy_s2_c250] 244/250 climb    prims=7 obj=21.739 best=44.246
+[D6_finish_predgreedy_s2_c250] 245/250 climb    prims=7 obj=21.897 best=44.246
+[D6_finish_predgreedy_s2_c250] 246/250 climb    prims=7 obj=9.556 best=44.246
+[D6_finish_predgreedy_s2_c250] 247/250 climb    prims=7 obj=0.000 best=44.246  FAILED: solver: NgException('Meshing failed!')
+   solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 248/250 climb    prims=7 obj=0.000 best=44.246  FAILED: solver process crashed (exit 3221225477)
+[D6_finish_predgreedy_s2_c250] 249/250 climb    prims=7 obj=16.364 best=44.246
+[D6_finish_predgreedy_s2_c250] 250/250 climb    prims=7 obj=33.672 best=44.246
+{"run_id": "D6_finish_predgreedy_s2_c250", "start": 38.699, "best_dof": 44.246, "best_nominal": 44.06, "kept": 3, "n_failed": 66, "n_free_fails": 20, "wall_s": 13080.6}

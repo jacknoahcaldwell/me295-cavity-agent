@@ -1,0 +1,4149 @@
+{
+ "run_id": "D5_greedy_s0",
+ "arm": "greedy",
+ "mode": "greedy",
+ "brief": "D5",
+ "budget": 48,
+ "seed": 0,
+ "params": {
+  "init": 4,
+  "block": 8
+ },
+ "best": {
+  "i": 43,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 39.0633,
+    "r_top": 27.96
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.6216,
+     "angle_deg": 147.1204,
+     "post_r": 4.7548,
+     "post_len": 5.4707
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.5546,
+     "angle_deg": 284.3399,
+     "post_r": 2.8597,
+     "post_len": 7.1267
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.5732,
+     "angle_deg": 258.7935,
+     "post_r": 2.8076,
+     "post_len": 6.1172
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.1836,
+     "angle_deg": 301.7217,
+     "post_r": 3.1426,
+     "post_len": 5.0
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.3942,
+     "angle_deg": 65.6105,
+     "post_r": 3.5993,
+     "post_len": 9.9668
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.3933,
+     "angle_deg": 325.4597,
+     "post_r": 2.3763,
+     "post_len": 5.1076
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 24.76,
+  "n_resolvable": 11,
+  "n_trackable": 21,
+  "eval_id": "96daa5db45587d16",
+  "seconds": 318.34,
+  "cached": false,
+  "n_dofs": 266517,
+  "n_pins": 6,
+  "ends": [
+   "top",
+   "bottom",
+   "bottom",
+   "bottom",
+   "bottom",
+   "top"
+  ],
+  "mode": "greedy",
+  "phase": "climb",
+  "sigma": 0.0576,
+  "accepted": true
+ },
+ "best_dof": 24.76,
+ "best_n_pins": 6,
+ "best_so_far": [
+  0.97,
+  0.97,
+  0.97,
+  0.97,
+  0.97,
+  0.97,
+  5.22,
+  6.93,
+  6.93,
+  6.93,
+  11.01,
+  11.01,
+  16.99,
+  16.99,
+  16.99,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  18.63,
+  19.11,
+  19.11,
+  19.11,
+  19.11,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  22.08,
+  23.8,
+  23.8,
+  23.8,
+  24.76,
+  24.76,
+  24.76,
+  24.76,
+  24.76,
+  24.76
+ ],
+ "n_failed": 7,
+ "history": [
+  {
+   "i": 1,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.9291,
+     "r_top": 25.0702
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3169,
+      "angle_deg": 107.6882,
+      "post_r": 4.5982,
+      "post_len": 22.6155
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 0.97,
+   "n_resolvable": 10,
+   "n_trackable": 15,
+   "eval_id": "f970114bfb698858",
+   "seconds": 24.01,
+   "cached": true,
+   "n_dofs": 77145,
+   "n_pins": 1,
+   "ends": [
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "init"
+  },
+  {
+   "i": 2,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 19.41,
+     "r_top": 21.6253
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.9083,
+      "angle_deg": 194.9061,
+      "post_r": 4.251,
+      "post_len": 16.9314
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('Meshing failed!')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "e5d2a4ec0dd7ad9a",
+   "seconds": 0.136,
+   "cached": true,
+   "n_dofs": null,
+   "n_pins": 1,
+   "ends": [
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "init"
+  },
+  {
+   "i": 3,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 27.941,
+     "r_top": 24.6124
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3099,
+      "angle_deg": 116.4755,
+      "post_r": 3.3412,
+      "post_len": 11.5229
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 0.32,
+   "n_resolvable": 11,
+   "n_trackable": 13,
+   "eval_id": "f6e4d8e4dcbe3cf5",
+   "seconds": 25.85,
+   "cached": true,
+   "n_dofs": 87240,
+   "n_pins": 1,
+   "ends": [
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "init"
+  },
+  {
+   "i": 4,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 27.3494,
+     "r_top": 28.0843
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.7661,
+      "angle_deg": 81.0395,
+      "post_r": 4.2348,
+      "post_len": 9.0452
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 0.18,
+   "n_resolvable": 11,
+   "n_trackable": 15,
+   "eval_id": "095d907731bf0b5b",
+   "seconds": 20.74,
+   "cached": true,
+   "n_dofs": 65868,
+   "n_pins": 1,
+   "ends": [
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "init"
+  },
+  {
+   "i": 5,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.9291,
+     "r_top": 25.0702
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3169,
+      "angle_deg": 107.6882,
+      "post_r": 4.5982,
+      "post_len": 22.6155
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5,
+      "angle_deg": 270.0,
+      "post_r": 3.0,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('Meshing failed!')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "00e8e06ac616e5bc",
+   "seconds": 0.184,
+   "cached": true,
+   "n_dofs": null,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "add",
+   "rule": {
+    "sector": 4,
+    "height_fifth": 0,
+    "sector_localizable": 0.0,
+    "fifth_localizable": 0.0,
+    "skipped": 0
+   }
+  },
+  {
+   "i": 6,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.8329,
+     "r_top": 25.8439
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3164,
+      "angle_deg": 106.6627,
+      "post_r": 4.5348,
+      "post_len": 22.1671
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.527,
+      "angle_deg": 289.5174,
+      "post_r": 3.0579,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 0.88,
+   "n_resolvable": 11,
+   "n_trackable": 14,
+   "eval_id": "00bb4215e7efe34a",
+   "seconds": 51.65,
+   "cached": true,
+   "n_dofs": 122133,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": true
+  },
+  {
+   "i": 7,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.5298,
+     "r_top": 26.101
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.2387,
+      "angle_deg": 142.5713,
+      "post_r": 4.0338,
+      "post_len": 18.4867
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4111,
+      "angle_deg": 291.7692,
+      "post_r": 2.8315,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 5.22,
+   "n_resolvable": 10,
+   "n_trackable": 16,
+   "eval_id": "05dba5f98d8099f0",
+   "seconds": 110.18,
+   "cached": false,
+   "n_dofs": 152952,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.075,
+   "accepted": true
+  },
+  {
+   "i": 8,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 40.0,
+     "r_top": 30.53
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.1862,
+      "angle_deg": 117.8598,
+      "post_r": 4.1576,
+      "post_len": 10.4703
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4646,
+      "angle_deg": 240.8117,
+      "post_r": 3.065,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 6.93,
+   "n_resolvable": 10,
+   "n_trackable": 17,
+   "eval_id": "5e72d6dbba9d86cc",
+   "seconds": 90.42,
+   "cached": false,
+   "n_dofs": 127758,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.1125,
+   "accepted": true
+  },
+  {
+   "i": 9,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 40.0,
+     "r_top": 28.0269
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3424,
+      "angle_deg": 129.3135,
+      "post_r": 2.3923,
+      "post_len": 8.5485
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.407,
+      "angle_deg": 305.4303,
+      "post_r": 3.0587,
+      "post_len": 6.6155
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 3.03,
+   "n_resolvable": 11,
+   "n_trackable": 15,
+   "eval_id": "c2dac5034d55852d",
+   "seconds": 133.91,
+   "cached": false,
+   "n_dofs": 164799,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.16875,
+   "accepted": false
+  },
+  {
+   "i": 10,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 40.0,
+     "r_top": 30.6266
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3352,
+      "angle_deg": 125.3882,
+      "post_r": 3.1994,
+      "post_len": 11.2714
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.228,
+      "angle_deg": 209.1644,
+      "post_r": 3.0285,
+      "post_len": 7.9638
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('Meshing failed!')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "656c854c67b037a9",
+   "seconds": 0.222,
+   "cached": false,
+   "n_dofs": null,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.135,
+   "accepted": false
+  },
+  {
+   "i": 11,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.0931,
+     "r_top": 29.3062
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4491,
+      "angle_deg": 164.11,
+      "post_r": 4.4076,
+      "post_len": 10.758
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5426,
+      "angle_deg": 233.1701,
+      "post_r": 2.9326,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.01,
+   "n_resolvable": 11,
+   "n_trackable": 17,
+   "eval_id": "cbc1036a1f3091c0",
+   "seconds": 80.97,
+   "cached": false,
+   "n_dofs": 113112,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.108,
+   "accepted": true
+  },
+  {
+   "i": 12,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.7643,
+     "r_top": 24.3558
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.465,
+      "angle_deg": 128.6874,
+      "post_r": 5.9888,
+      "post_len": 20.2132
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.727,
+      "angle_deg": 220.4337,
+      "post_r": 3.0258,
+      "post_len": 7.3317
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver process crashed (exit 3221226356)",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": null,
+   "seconds": null,
+   "cached": null,
+   "n_dofs": null,
+   "n_pins": 2,
+   "ends": [
+    "top",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.162,
+   "accepted": false
+  },
+  {
+   "i": 13,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.0931,
+     "r_top": 29.3062
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4491,
+      "angle_deg": 164.11,
+      "post_r": 4.4076,
+      "post_len": 10.758
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5426,
+      "angle_deg": 233.1701,
+      "post_r": 2.9326,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5,
+      "angle_deg": 330.0,
+      "post_r": 3.0,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.99,
+   "n_resolvable": 11,
+   "n_trackable": 19,
+   "eval_id": "ad0110211b6b8791",
+   "seconds": 119.18,
+   "cached": false,
+   "n_dofs": 152601,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "add",
+   "rule": {
+    "sector": 5,
+    "height_fifth": 0,
+    "sector_localizable": 0.037,
+    "fifth_localizable": 0.0,
+    "skipped": 0
+   }
+  },
+  {
+   "i": 14,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.6361,
+     "r_top": 28.1472
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4484,
+      "angle_deg": 185.3862,
+      "post_r": 4.5011,
+      "post_len": 6.0736
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5351,
+      "angle_deg": 268.5579,
+      "post_r": 2.7612,
+      "post_len": 6.2296
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4749,
+      "angle_deg": 322.0921,
+      "post_r": 2.9496,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.6,
+   "n_resolvable": 11,
+   "n_trackable": 18,
+   "eval_id": "254c7c332dbb4017",
+   "seconds": 117.25,
+   "cached": false,
+   "n_dofs": 161175,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 15,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.3474,
+     "r_top": 29.8756
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5094,
+      "angle_deg": 158.3227,
+      "post_r": 4.75,
+      "post_len": 11.3859
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5906,
+      "angle_deg": 227.7741,
+      "post_r": 2.6256,
+      "post_len": 6.8772
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5929,
+      "angle_deg": 330.928,
+      "post_r": 3.0846,
+      "post_len": 5.0392
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 3.01,
+   "n_resolvable": 11,
+   "n_trackable": 17,
+   "eval_id": "8865bda0c6cd065d",
+   "seconds": 126.44,
+   "cached": false,
+   "n_dofs": 168570,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.04,
+   "accepted": false
+  },
+  {
+   "i": 16,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2138,
+     "r_top": 29.6794
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4562,
+      "angle_deg": 189.4863,
+      "post_r": 4.3754,
+      "post_len": 11.7409
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5645,
+      "angle_deg": 233.9507,
+      "post_r": 2.6398,
+      "post_len": 5.0548
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5416,
+      "angle_deg": 309.3228,
+      "post_r": 3.3084,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.63,
+   "n_resolvable": 11,
+   "n_trackable": 20,
+   "eval_id": "289d3f5a41607aea",
+   "seconds": 134.74,
+   "cached": false,
+   "n_dofs": 156801,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.032,
+   "accepted": true
+  },
+  {
+   "i": 17,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2286,
+     "r_top": 30.5946
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3815,
+      "angle_deg": 188.1639,
+      "post_r": 4.8248,
+      "post_len": 6.1842
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5673,
+      "angle_deg": 218.8613,
+      "post_r": 2.3946,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5105,
+      "angle_deg": 306.6511,
+      "post_r": 3.6809,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.12,
+   "n_resolvable": 12,
+   "n_trackable": 20,
+   "eval_id": "6123772b73949945",
+   "seconds": 105.63,
+   "cached": false,
+   "n_dofs": 149760,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.048,
+   "accepted": false
+  },
+  {
+   "i": 18,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.8983,
+     "r_top": 29.0756
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4476,
+      "angle_deg": 178.4269,
+      "post_r": 4.4972,
+      "post_len": 10.3755
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5152,
+      "angle_deg": 234.9298,
+      "post_r": 2.4686,
+      "post_len": 8.4774
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4975,
+      "angle_deg": 319.2149,
+      "post_r": 3.1367,
+      "post_len": 7.1239
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.79,
+   "n_resolvable": 11,
+   "n_trackable": 18,
+   "eval_id": "7ef1dc709fee9f16",
+   "seconds": 131.88,
+   "cached": false,
+   "n_dofs": 167808,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0384,
+   "accepted": false
+  },
+  {
+   "i": 19,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.6908,
+     "r_top": 30.8147
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4574,
+      "angle_deg": 204.1839,
+      "post_r": 4.5323,
+      "post_len": 11.5337
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.589,
+      "angle_deg": 242.3582,
+      "post_r": 2.7188,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5249,
+      "angle_deg": 302.8895,
+      "post_r": 3.1716,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.0,
+   "n_resolvable": 10,
+   "n_trackable": 18,
+   "eval_id": "5fb430ed5d2fbfdd",
+   "seconds": 117.03,
+   "cached": false,
+   "n_dofs": 161478,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.03072,
+   "accepted": false
+  },
+  {
+   "i": 20,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.6421,
+     "r_top": 29.36
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4401,
+      "angle_deg": 174.1388,
+      "post_r": 4.2408,
+      "post_len": 11.9153
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6071,
+      "angle_deg": 217.258,
+      "post_r": 2.6666,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5257,
+      "angle_deg": 334.5598,
+      "post_r": 3.4156,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 6.06,
+   "n_resolvable": 12,
+   "n_trackable": 17,
+   "eval_id": "30c614319590251a",
+   "seconds": 102.51,
+   "cached": false,
+   "n_dofs": 148635,
+   "n_pins": 3,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.02458,
+   "accepted": false
+  },
+  {
+   "i": 21,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2138,
+     "r_top": 29.6794
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4562,
+      "angle_deg": 189.4863,
+      "post_r": 4.3754,
+      "post_len": 11.7409
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5645,
+      "angle_deg": 233.9507,
+      "post_r": 2.6398,
+      "post_len": 5.0548
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5416,
+      "angle_deg": 309.3228,
+      "post_r": 3.3084,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.25,
+      "angle_deg": 330.0,
+      "post_r": 3.0,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.49,
+   "n_resolvable": 11,
+   "n_trackable": 19,
+   "eval_id": "8a0f2bde3e144a05",
+   "seconds": 265.63,
+   "cached": false,
+   "n_dofs": 263805,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "add",
+   "rule": {
+    "sector": 5,
+    "height_fifth": 0,
+    "sector_localizable": 0.118,
+    "fifth_localizable": 0.0,
+    "skipped": 0
+   }
+  },
+  {
+   "i": 22,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 34.8029,
+     "r_top": 28.8426
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5247,
+      "angle_deg": 187.4879,
+      "post_r": 4.2879,
+      "post_len": 9.5392
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6287,
+      "angle_deg": 192.8532,
+      "post_r": 2.7664,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6154,
+      "angle_deg": 282.0346,
+      "post_r": 3.2858,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2349,
+      "angle_deg": 339.0517,
+      "post_r": 2.9332,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.21,
+   "n_resolvable": 11,
+   "n_trackable": 18,
+   "eval_id": "42d1886254984005",
+   "seconds": 438.14,
+   "cached": false,
+   "n_dofs": 188580,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 23,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.6534,
+     "r_top": 30.2878
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4776,
+      "angle_deg": 153.549,
+      "post_r": 4.47,
+      "post_len": 13.4641
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6044,
+      "angle_deg": 246.4029,
+      "post_r": 2.4864,
+      "post_len": 9.2089
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5528,
+      "angle_deg": 314.1103,
+      "post_r": 3.4598,
+      "post_len": 9.4122
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2828,
+      "angle_deg": 344.5957,
+      "post_r": 2.9088,
+      "post_len": 5.5721
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.29,
+   "n_resolvable": 12,
+   "n_trackable": 18,
+   "eval_id": "e7dc2f0c5a581bac",
+   "seconds": 162.63,
+   "cached": false,
+   "n_dofs": 194163,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.04,
+   "accepted": false
+  },
+  {
+   "i": 24,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.3994,
+     "r_top": 31.3936
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4293,
+      "angle_deg": 176.0711,
+      "post_r": 4.3786,
+      "post_len": 9.8712
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5618,
+      "angle_deg": 223.7439,
+      "post_r": 2.438,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5164,
+      "angle_deg": 303.644,
+      "post_r": 3.235,
+      "post_len": 5.5542
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2302,
+      "angle_deg": 322.7732,
+      "post_r": 3.0976,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.05,
+   "n_resolvable": 10,
+   "n_trackable": 18,
+   "eval_id": "e2ea6fa37b385c98",
+   "seconds": 182.19,
+   "cached": false,
+   "n_dofs": 186603,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.032,
+   "accepted": false
+  },
+  {
+   "i": 25,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.4837,
+     "r_top": 29.7583
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4293,
+      "angle_deg": 172.1349,
+      "post_r": 4.244,
+      "post_len": 9.6649
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5611,
+      "angle_deg": 219.9119,
+      "post_r": 2.8852,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.556,
+      "angle_deg": 293.7153,
+      "post_r": 3.3531,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2534,
+      "angle_deg": 329.8663,
+      "post_r": 3.0913,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.89,
+   "n_resolvable": 11,
+   "n_trackable": 18,
+   "eval_id": "082b411d5958e8ac",
+   "seconds": 125.18,
+   "cached": false,
+   "n_dofs": 178551,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0256,
+   "accepted": false
+  },
+  {
+   "i": 26,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2007,
+     "r_top": 29.1298
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4694,
+      "angle_deg": 194.3427,
+      "post_r": 4.4649,
+      "post_len": 9.7596
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5636,
+      "angle_deg": 229.5929,
+      "post_r": 2.5928,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5224,
+      "angle_deg": 310.6031,
+      "post_r": 3.3229,
+      "post_len": 5.7477
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2365,
+      "angle_deg": 333.3472,
+      "post_r": 2.9874,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 8.58,
+   "n_resolvable": 12,
+   "n_trackable": 18,
+   "eval_id": "804d161e80821db1",
+   "seconds": 175.51,
+   "cached": false,
+   "n_dofs": 188685,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.02048,
+   "accepted": false
+  },
+  {
+   "i": 27,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.3486,
+     "r_top": 30.0607
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4591,
+      "angle_deg": 190.131,
+      "post_r": 4.4164,
+      "post_len": 12.1842
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.548,
+      "angle_deg": 237.9946,
+      "post_r": 2.6313,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5399,
+      "angle_deg": 306.2842,
+      "post_r": 3.3019,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2508,
+      "angle_deg": 328.8285,
+      "post_r": 3.0485,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.11,
+   "n_resolvable": 11,
+   "n_trackable": 20,
+   "eval_id": "4d99d0da546a03b1",
+   "seconds": 246.43,
+   "cached": false,
+   "n_dofs": 262425,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.01638,
+   "accepted": true
+  },
+  {
+   "i": 28,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2221,
+     "r_top": 30.5725
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4802,
+      "angle_deg": 201.8355,
+      "post_r": 4.2995,
+      "post_len": 13.8267
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5306,
+      "angle_deg": 247.9048,
+      "post_r": 2.6046,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5445,
+      "angle_deg": 297.5748,
+      "post_r": 3.4223,
+      "post_len": 5.1888
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.262,
+      "angle_deg": 322.7197,
+      "post_r": 3.1346,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.14,
+   "n_resolvable": 11,
+   "n_trackable": 20,
+   "eval_id": "6930442ffaf5be0b",
+   "seconds": 132.78,
+   "cached": false,
+   "n_dofs": 183417,
+   "n_pins": 4,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.02458,
+   "accepted": false
+  },
+  {
+   "i": 29,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.3486,
+     "r_top": 30.0607
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4591,
+      "angle_deg": 190.131,
+      "post_r": 4.4164,
+      "post_len": 12.1842
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.548,
+      "angle_deg": 237.9946,
+      "post_r": 2.6313,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5399,
+      "angle_deg": 306.2842,
+      "post_r": 3.3019,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2508,
+      "angle_deg": 328.8285,
+      "post_r": 3.0485,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5,
+      "angle_deg": 90.0,
+      "post_r": 3.0,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.07,
+   "n_resolvable": 12,
+   "n_trackable": 19,
+   "eval_id": "240259b6f040db03",
+   "seconds": 194.81,
+   "cached": false,
+   "n_dofs": 231819,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "add",
+   "rule": {
+    "sector": 1,
+    "height_fifth": 0,
+    "sector_localizable": 0.098,
+    "fifth_localizable": 0.0,
+    "skipped": 0
+   }
+  },
+  {
+   "i": 30,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.7238,
+     "r_top": 28.6128
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5247,
+      "angle_deg": 196.1052,
+      "post_r": 4.1924,
+      "post_len": 9.1833
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5193,
+      "angle_deg": 210.942,
+      "post_r": 2.6382,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5972,
+      "angle_deg": 267.4698,
+      "post_r": 3.5952,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2532,
+      "angle_deg": 326.2532,
+      "post_r": 3.2542,
+      "post_len": 9.745
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.494,
+      "angle_deg": 111.4674,
+      "post_r": 3.0158,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.61,
+   "n_resolvable": 11,
+   "n_trackable": 18,
+   "eval_id": "b4aaf6efe08a810e",
+   "seconds": 246.63,
+   "cached": false,
+   "n_dofs": 233562,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 31,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.958,
+     "r_top": 30.7649
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4631,
+      "angle_deg": 165.0166,
+      "post_r": 4.6054,
+      "post_len": 12.4049
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6171,
+      "angle_deg": 248.0711,
+      "post_r": 2.5651,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5222,
+      "angle_deg": 298.6024,
+      "post_r": 3.2979,
+      "post_len": 5.648
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2088,
+      "angle_deg": 329.2886,
+      "post_r": 3.1186,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5263,
+      "angle_deg": 84.6015,
+      "post_r": 2.9729,
+      "post_len": 10.4172
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 22.08,
+   "n_resolvable": 12,
+   "n_trackable": 22,
+   "eval_id": "8de1ae9510a617ea",
+   "seconds": 207.41,
+   "cached": false,
+   "n_dofs": 249033,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.04,
+   "accepted": true
+  },
+  {
+   "i": 32,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.2999,
+     "r_top": 29.564
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5095,
+      "angle_deg": 158.6177,
+      "post_r": 5.129,
+      "post_len": 10.6045
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6286,
+      "angle_deg": 257.0093,
+      "post_r": 2.2287,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5325,
+      "angle_deg": 287.3175,
+      "post_r": 3.6963,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1899,
+      "angle_deg": 12.022,
+      "post_r": 2.9939,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5209,
+      "angle_deg": 99.1328,
+      "post_r": 2.5094,
+      "post_len": 13.3832
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.77,
+   "n_resolvable": 11,
+   "n_trackable": 19,
+   "eval_id": "371495c674e67f77",
+   "seconds": 818.1,
+   "cached": false,
+   "n_dofs": 243687,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.06,
+   "accepted": false
+  },
+  {
+   "i": 33,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.8017,
+     "r_top": 31.5176
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.416,
+      "angle_deg": 173.4173,
+      "post_r": 4.8073,
+      "post_len": 12.9546
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6531,
+      "angle_deg": 255.1256,
+      "post_r": 2.8015,
+      "post_len": 5.4388
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5852,
+      "angle_deg": 315.6414,
+      "post_r": 2.6569,
+      "post_len": 6.5396
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2472,
+      "angle_deg": 320.1468,
+      "post_r": 2.9023,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5564,
+      "angle_deg": 64.4062,
+      "post_r": 2.7135,
+      "post_len": 8.1494
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 4.11,
+   "n_resolvable": 11,
+   "n_trackable": 16,
+   "eval_id": "106d72900c8c4d22",
+   "seconds": 223.06,
+   "cached": false,
+   "n_dofs": 264423,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.048,
+   "accepted": false
+  },
+  {
+   "i": 34,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.958,
+     "r_top": 31.0779
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4976,
+      "angle_deg": 162.2474,
+      "post_r": 4.6243,
+      "post_len": 13.8099
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5599,
+      "angle_deg": 239.401,
+      "post_r": 2.2765,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6206,
+      "angle_deg": 298.5896,
+      "post_r": 3.4001,
+      "post_len": 8.2307
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2951,
+      "angle_deg": 334.9169,
+      "post_r": 3.1146,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4759,
+      "angle_deg": 63.4193,
+      "post_r": 2.8692,
+      "post_len": 9.9405
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: ValueError('mesh too large for this machine: 370941 unknowns > 330000 (thin or long pins and large volumes refine the mesh; use a thicker/shorter pin or less volume)')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "ba1eeaed4c2b31bf",
+   "seconds": 2.939,
+   "cached": false,
+   "n_dofs": null,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0384,
+   "accepted": false
+  },
+  {
+   "i": 35,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.2453,
+     "r_top": 31.3743
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4695,
+      "angle_deg": 162.6143,
+      "post_r": 4.5537,
+      "post_len": 12.0892
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5669,
+      "angle_deg": 253.2865,
+      "post_r": 2.4326,
+      "post_len": 6.4846
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5493,
+      "angle_deg": 301.9661,
+      "post_r": 3.4021,
+      "post_len": 6.9076
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.185,
+      "angle_deg": 332.1948,
+      "post_r": 3.2333,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4769,
+      "angle_deg": 84.3975,
+      "post_r": 2.8955,
+      "post_len": 11.1057
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.76,
+   "n_resolvable": 12,
+   "n_trackable": 20,
+   "eval_id": "0734707ad04592ee",
+   "seconds": 214.01,
+   "cached": false,
+   "n_dofs": 243918,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.03072,
+   "accepted": false
+  },
+  {
+   "i": 36,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.3696,
+     "r_top": 31.2053
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4145,
+      "angle_deg": 155.5324,
+      "post_r": 4.6222,
+      "post_len": 12.7905
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6313,
+      "angle_deg": 236.3331,
+      "post_r": 2.754,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4897,
+      "angle_deg": 313.6201,
+      "post_r": 3.3017,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2007,
+      "angle_deg": 345.1316,
+      "post_r": 3.1819,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5421,
+      "angle_deg": 83.4802,
+      "post_r": 3.0638,
+      "post_len": 10.4103
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.95,
+   "n_resolvable": 12,
+   "n_trackable": 19,
+   "eval_id": "1946da6944763be2",
+   "seconds": 212.01,
+   "cached": false,
+   "n_dofs": 249297,
+   "n_pins": 5,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.02458,
+   "accepted": false
+  },
+  {
+   "i": 37,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.958,
+     "r_top": 30.7649
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4631,
+      "angle_deg": 165.0166,
+      "post_r": 4.6054,
+      "post_len": 12.4049
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6171,
+      "angle_deg": 248.0711,
+      "post_r": 2.5651,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5222,
+      "angle_deg": 298.6024,
+      "post_r": 3.2979,
+      "post_len": 5.648
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.2088,
+      "angle_deg": 329.2886,
+      "post_r": 3.1186,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5263,
+      "angle_deg": 84.6015,
+      "post_r": 2.9729,
+      "post_len": 10.4172
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5,
+      "angle_deg": 30.0,
+      "post_r": 3.0,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.67,
+   "n_resolvable": 11,
+   "n_trackable": 20,
+   "eval_id": "acaba14ba92f4ab3",
+   "seconds": 258.87,
+   "cached": false,
+   "n_dofs": 284826,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "add",
+   "rule": {
+    "sector": 0,
+    "height_fifth": 4,
+    "sector_localizable": 0.139,
+    "fifth_localizable": 0.0,
+    "skipped": 0
+   }
+  },
+  {
+   "i": 38,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.1581,
+     "r_top": 30.4023
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4761,
+      "angle_deg": 138.591,
+      "post_r": 4.2781,
+      "post_len": 9.123
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6587,
+      "angle_deg": 250.7239,
+      "post_r": 2.6802,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5107,
+      "angle_deg": 308.5375,
+      "post_r": 3.2245,
+      "post_len": 5.6005
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1186,
+      "angle_deg": 337.6837,
+      "post_r": 3.4043,
+      "post_len": 6.8891
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4766,
+      "angle_deg": 61.5573,
+      "post_r": 3.0326,
+      "post_len": 12.422
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4762,
+      "angle_deg": 7.9553,
+      "post_r": 2.8766,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.61,
+   "n_resolvable": 12,
+   "n_trackable": 20,
+   "eval_id": "08a92891076b97bf",
+   "seconds": 219.27,
+   "cached": false,
+   "n_dofs": 274620,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": true
+  },
+  {
+   "i": 39,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.7734,
+     "r_top": 30.2586
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4683,
+      "angle_deg": 169.1922,
+      "post_r": 4.211,
+      "post_len": 13.8185
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5807,
+      "angle_deg": 250.0443,
+      "post_r": 3.1403,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5472,
+      "angle_deg": 297.6853,
+      "post_r": 2.9797,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1136,
+      "angle_deg": 316.8948,
+      "post_r": 3.8115,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3891,
+      "angle_deg": 113.9975,
+      "post_r": 2.8503,
+      "post_len": 8.7694
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4859,
+      "angle_deg": 27.5344,
+      "post_r": 2.6128,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 18.42,
+   "n_resolvable": 12,
+   "n_trackable": 21,
+   "eval_id": "7d7b296e0c34db65",
+   "seconds": 729.42,
+   "cached": false,
+   "n_dofs": 252633,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.075,
+   "accepted": false
+  },
+  {
+   "i": 40,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.3998,
+     "r_top": 29.6685
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5215,
+      "angle_deg": 149.9283,
+      "post_r": 4.5801,
+      "post_len": 9.4148
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5987,
+      "angle_deg": 284.555,
+      "post_r": 3.2026,
+      "post_len": 8.8764
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4695,
+      "angle_deg": 311.8287,
+      "post_r": 2.9066,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1931,
+      "angle_deg": 335.9611,
+      "post_r": 3.2392,
+      "post_len": 7.0773
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4543,
+      "angle_deg": 59.6347,
+      "post_r": 3.1285,
+      "post_len": 8.8567
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4692,
+      "angle_deg": 338.6734,
+      "post_r": 2.6103,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 23.8,
+   "n_resolvable": 12,
+   "n_trackable": 22,
+   "eval_id": "031daf69e2a079b4",
+   "seconds": 866.56,
+   "cached": false,
+   "n_dofs": 268896,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.06,
+   "accepted": true
+  },
+  {
+   "i": 41,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 37.1287,
+     "r_top": 31.0066
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5006,
+      "angle_deg": 121.2211,
+      "post_r": 4.7631,
+      "post_len": 8.9094
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5864,
+      "angle_deg": 264.2333,
+      "post_r": 3.1109,
+      "post_len": 6.5314
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5314,
+      "angle_deg": 346.5392,
+      "post_r": 2.9014,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1048,
+      "angle_deg": 294.4478,
+      "post_r": 2.899,
+      "post_len": 9.5129
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4965,
+      "angle_deg": 49.0384,
+      "post_r": 1.9956,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4567,
+      "angle_deg": 8.5326,
+      "post_r": 2.331,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.68,
+   "n_resolvable": 11,
+   "n_trackable": 20,
+   "eval_id": "cbaf8d6f2583e3cb",
+   "seconds": 344.0,
+   "cached": false,
+   "n_dofs": 303411,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.09,
+   "accepted": false
+  },
+  {
+   "i": 42,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 34.1407,
+     "r_top": 29.0337
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5252,
+      "angle_deg": 165.1931,
+      "post_r": 4.594,
+      "post_len": 8.9939
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.591,
+      "angle_deg": 235.6027,
+      "post_r": 3.2327,
+      "post_len": 9.2747
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3501,
+      "angle_deg": 302.7229,
+      "post_r": 2.941,
+      "post_len": 7.8199
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1707,
+      "angle_deg": 354.246,
+      "post_r": 3.6252,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5565,
+      "angle_deg": 41.1585,
+      "post_r": 3.8255,
+      "post_len": 6.485
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.5448,
+      "angle_deg": 343.2168,
+      "post_r": 2.7873,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: NgException('Meshing failed!')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "335510015cdd4665",
+   "seconds": 0.291,
+   "cached": false,
+   "n_dofs": null,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.072,
+   "accepted": false
+  },
+  {
+   "i": 43,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 39.0633,
+     "r_top": 27.96
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.6216,
+      "angle_deg": 147.1204,
+      "post_r": 4.7548,
+      "post_len": 5.4707
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5546,
+      "angle_deg": 284.3399,
+      "post_r": 2.8597,
+      "post_len": 7.1267
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5732,
+      "angle_deg": 258.7935,
+      "post_r": 2.8076,
+      "post_len": 6.1172
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1836,
+      "angle_deg": 301.7217,
+      "post_r": 3.1426,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3942,
+      "angle_deg": 65.6105,
+      "post_r": 3.5993,
+      "post_len": 9.9668
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3933,
+      "angle_deg": 325.4597,
+      "post_r": 2.3763,
+      "post_len": 5.1076
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.76,
+   "n_resolvable": 11,
+   "n_trackable": 21,
+   "eval_id": "96daa5db45587d16",
+   "seconds": 318.34,
+   "cached": false,
+   "n_dofs": 266517,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0576,
+   "accepted": true
+  },
+  {
+   "i": 44,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 38.0444,
+     "r_top": 26.0973
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.6138,
+      "angle_deg": 115.5471,
+      "post_r": 4.6489,
+      "post_len": 5.7688
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.537,
+      "angle_deg": 254.7258,
+      "post_r": 2.8575,
+      "post_len": 8.2603
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5786,
+      "angle_deg": 216.9228,
+      "post_r": 3.239,
+      "post_len": 5.499
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.0804,
+      "angle_deg": 324.1694,
+      "post_r": 3.4892,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4238,
+      "angle_deg": 19.7907,
+      "post_r": 2.9158,
+      "post_len": 7.9831
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3668,
+      "angle_deg": 358.2921,
+      "post_r": 2.6407,
+      "post_len": 7.7546
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: ValueError('mesh too large for this machine: 379650 unknowns > 330000 (thin or long pins and large volumes refine the mesh; use a thicker/shorter pin or less volume)')",
+   "dof": null,
+   "n_resolvable": null,
+   "n_trackable": null,
+   "eval_id": "e6ac6d0bb83dde2d",
+   "seconds": 2.786,
+   "cached": false,
+   "n_dofs": null,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0864,
+   "accepted": false
+  },
+  {
+   "i": 45,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 39.1209,
+     "r_top": 26.8896
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.6131,
+      "angle_deg": 111.4481,
+      "post_r": 5.0523,
+      "post_len": 6.1788
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.618,
+      "angle_deg": 299.5294,
+      "post_r": 3.1046,
+      "post_len": 11.6334
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6081,
+      "angle_deg": 275.2443,
+      "post_r": 2.5244,
+      "post_len": 7.8321
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.0939,
+      "angle_deg": 282.7102,
+      "post_r": 3.279,
+      "post_len": 7.7461
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3892,
+      "angle_deg": 67.9998,
+      "post_r": 3.8965,
+      "post_len": 14.7696
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.4104,
+      "angle_deg": 339.3303,
+      "post_r": 2.1987,
+      "post_len": 5.9118
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.15,
+   "n_resolvable": 12,
+   "n_trackable": 20,
+   "eval_id": "e9854ab513c1944e",
+   "seconds": 803.95,
+   "cached": false,
+   "n_dofs": 250386,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 46,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 39.6247,
+     "r_top": 28.233
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.6243,
+      "angle_deg": 148.2411,
+      "post_r": 4.8184,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5578,
+      "angle_deg": 268.4583,
+      "post_r": 2.875,
+      "post_len": 9.5768
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.563,
+      "angle_deg": 243.973,
+      "post_r": 2.5897,
+      "post_len": 7.1923
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1497,
+      "angle_deg": 304.4127,
+      "post_r": 3.2874,
+      "post_len": 5.2537
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.4144,
+      "angle_deg": 72.2363,
+      "post_r": 3.4325,
+      "post_len": 12.9412
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3539,
+      "angle_deg": 330.2699,
+      "post_r": 2.4069,
+      "post_len": 5.0021
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 23.61,
+   "n_resolvable": 12,
+   "n_trackable": 21,
+   "eval_id": "17db061b3f7f8de3",
+   "seconds": 322.64,
+   "cached": false,
+   "n_dofs": 285966,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.04,
+   "accepted": false
+  },
+  {
+   "i": 47,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 39.1787,
+     "r_top": 28.3249
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.6223,
+      "angle_deg": 156.1011,
+      "post_r": 4.7142,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.6232,
+      "angle_deg": 282.9427,
+      "post_r": 2.7191,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5795,
+      "angle_deg": 248.2331,
+      "post_r": 2.9169,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.1782,
+      "angle_deg": 316.3542,
+      "post_r": 3.0411,
+      "post_len": 6.481
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3529,
+      "angle_deg": 68.4783,
+      "post_r": 3.6076,
+      "post_len": 10.9814
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3854,
+      "angle_deg": 318.5639,
+      "post_r": 2.3817,
+      "post_len": 5.6584
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 17.77,
+   "n_resolvable": 12,
+   "n_trackable": 20,
+   "eval_id": "03c9ba62dd373e42",
+   "seconds": 271.43,
+   "cached": false,
+   "n_dofs": 282975,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.032,
+   "accepted": false
+  },
+  {
+   "i": 48,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 39.5919,
+     "r_top": 28.129
+    },
+    "features3d": [
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.604,
+      "angle_deg": 134.4122,
+      "post_r": 4.6293,
+      "post_len": 5.1316
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5643,
+      "angle_deg": 282.1547,
+      "post_r": 2.7937,
+      "post_len": 5.0
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.5793,
+      "angle_deg": 251.3562,
+      "post_r": 2.9023,
+      "post_len": 6.5676
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.187,
+      "angle_deg": 318.352,
+      "post_r": 3.0392,
+      "post_len": 7.1914
+     },
+     {
+      "type": "offaxis_post",
+      "end": "bottom",
+      "r_frac": 0.3853,
+      "angle_deg": 69.5392,
+      "post_r": 3.69,
+      "post_len": 11.7727
+     },
+     {
+      "type": "offaxis_post",
+      "end": "top",
+      "r_frac": 0.3649,
+      "angle_deg": 326.6522,
+      "post_r": 2.3761,
+      "post_len": 5.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.35,
+   "n_resolvable": 12,
+   "n_trackable": 18,
+   "eval_id": "a3f40496a2062706",
+   "seconds": 308.66,
+   "cached": false,
+   "n_dofs": 280851,
+   "n_pins": 6,
+   "ends": [
+    "top",
+    "bottom",
+    "bottom",
+    "bottom",
+    "bottom",
+    "top"
+   ],
+   "mode": "greedy",
+   "phase": "climb",
+   "sigma": 0.0256,
+   "accepted": false
+  }
+ ],
+ "x_unit": [
+  [
+   0.8604144367749376,
+   0.32137482233751336,
+   0.31687460853267846,
+   0.29913400765044673,
+   0.6884899769535706,
+   0.32028226884508404
+  ],
+  [
+   0.06409010575320595,
+   0.16478835974904438,
+   0.9082636842342459,
+   0.5414058680395614,
+   0.6113414335329831,
+   0.2169347158917453
+  ],
+  [
+   0.4518649771812041,
+   0.30056292765311754,
+   0.3099487180081294,
+   0.32354314871682655,
+   0.40915024568762304,
+   0.11859860249977838
+  ],
+  [
+   0.42497237201354576,
+   0.4583770041368581,
+   0.7660616571706512,
+   0.22510973943187962,
+   0.6077238224090503,
+   0.07354966583699218
+  ],
+  [
+   0.8604144367749376,
+   0.32137482233751336,
+   0.31687460853267846,
+   0.29913400765044673,
+   0.6884899769535706,
+   0.32028226884508404,
+   0.5,
+   0.75,
+   0.3333333333333333,
+   0.0
+  ],
+  [
+   0.8560407347006634,
+   0.35653950152483854,
+   0.31637453135607635,
+   0.29628526532853505,
+   0.6743974672885663,
+   0.3121299001773738,
+   0.52702888515553,
+   0.8042150127155927,
+   0.3461932877355349,
+   0.0
+  ],
+  [
+   0.9331712579955,
+   0.368227406163001,
+   0.23865433013922632,
+   0.3960314971921419,
+   0.5630609073166144,
+   0.24521187349475182,
+   0.4110568301373246,
+   0.8104699924551035,
+   0.29588552638807863,
+   0.0
+  ],
+  [
+   1.0,
+   0.569545372869454,
+   0.18615068519532268,
+   0.32738846947255246,
+   0.5905687146107846,
+   0.09946043470240845,
+   0.46456616203191026,
+   0.6689212826736005,
+   0.3477848802635403,
+   0.0
+  ],
+  [
+   1.0,
+   0.45576777112056116,
+   0.34244386929871484,
+   0.3592042619075278,
+   0.1982793858690826,
+   0.06451808182418595,
+   0.40704319505520464,
+   0.8484175470554116,
+   0.3463701240316048,
+   0.02937352427456975
+  ],
+  [
+   1.0,
+   0.5739356939129642,
+   0.3351894916760796,
+   0.34830048389014606,
+   0.377648225691137,
+   0.11402606822164091,
+   0.22796917552078713,
+   0.5810121534740372,
+   0.33967553600609746,
+   0.05388817901026648
+  ],
+  [
+   0.867866994263174,
+   0.5139159605566361,
+   0.4491332109713253,
+   0.4558610426931438,
+   0.6461279604849558,
+   0.10469112479223354,
+   0.5426390334875065,
+   0.6476948144609449,
+   0.3183584516852566,
+   0.0
+  ],
+  [
+   0.8983764091345834,
+   0.2888978524821625,
+   0.465031780212267,
+   0.35746509441196583,
+   0.9975087746608116,
+   0.276604264170856,
+   0.7269593304381845,
+   0.6123159206619002,
+   0.3390697744187018,
+   0.04239414642490043
+  ],
+  [
+   0.867866994263174,
+   0.5139159605566361,
+   0.4491332109713253,
+   0.4558610426931438,
+   0.6461279604849558,
+   0.10469112479223354,
+   0.5426390334875065,
+   0.6476948144609449,
+   0.3183584516852566,
+   0.0,
+   0.5,
+   0.9166666666666666,
+   0.3333333333333333,
+   0.0
+  ],
+  [
+   0.8470941181872395,
+   0.4612370503050511,
+   0.44837629054036354,
+   0.514961566536122,
+   0.6669217507334334,
+   0.01952087610757086,
+   0.5350655331262973,
+   0.7459942669027931,
+   0.28026299390371556,
+   0.022356625797625602,
+   0.4748715030894092,
+   0.8947002688111071,
+   0.3221407527304742,
+   0.0
+  ],
+  [
+   0.8794291646588057,
+   0.5398011255524162,
+   0.5094263282780614,
+   0.43978514400424634,
+   0.7222304543142242,
+   0.11610775522051738,
+   0.5906381747299181,
+   0.6327058817039739,
+   0.25014260292961676,
+   0.034131760098475676,
+   0.5929316387886835,
+   0.9192445806297167,
+   0.3521299763653257,
+   0.0007133866551439841
+  ],
+  [
+   0.8733524673863367,
+   0.5308825386118345,
+   0.45622236843953257,
+   0.5263507596048065,
+   0.6389756527199437,
+   0.1225619573161991,
+   0.5644679478598378,
+   0.6498629609071096,
+   0.25328666325668203,
+   0.000995991581265616,
+   0.5416420011225584,
+   0.8592300722479849,
+   0.40186623670981336,
+   0.0
+  ],
+  [
+   0.874027104914732,
+   0.5724798094421899,
+   0.3815334033927793,
+   0.5226776234235185,
+   0.7388470412529071,
+   0.021531680276317453,
+   0.5673209421396472,
+   0.6079479811094743,
+   0.19879717399019536,
+   0.0,
+   0.5104644967059931,
+   0.8518087344120289,
+   0.4846466132665182,
+   0.0
+  ],
+  [
+   0.904470141489724,
+   0.5034367155223113,
+   0.4476043203315882,
+   0.49563020476585223,
+   0.6660392289146126,
+   0.09773590969738327,
+   0.5151672862048842,
+   0.6525828627150922,
+   0.21523795340243207,
+   0.06322598054729499,
+   0.49753422830417604,
+   0.8867080475359054,
+   0.36371976321912547,
+   0.038615654213702534
+  ],
+  [
+   0.8950354285722837,
+   0.582487393961382,
+   0.4573507602842094,
+   0.5671775028253159,
+   0.6738389881110391,
+   0.11879406234870592,
+   0.5890197500427573,
+   0.6732173044672043,
+   0.270848826022939,
+   0.0,
+   0.5248682851493602,
+   0.8413595920304155,
+   0.37146892014952804,
+   0.0
+  ],
+  [
+   0.8473681859161155,
+   0.5163638369648361,
+   0.4401487313498154,
+   0.4837188369181368,
+   0.6090772894480608,
+   0.12573221502896736,
+   0.6071189882725301,
+   0.6034945535251953,
+   0.2592503004933918,
+   0.0,
+   0.5257363606452611,
+   0.9293328132515042,
+   0.42569970563090387,
+   0.0
+  ],
+  [
+   0.8733524673863367,
+   0.5308825386118345,
+   0.45622236843953257,
+   0.5263507596048065,
+   0.6389756527199437,
+   0.1225619573161991,
+   0.5644679478598378,
+   0.6498629609071096,
+   0.25328666325668203,
+   0.000995991581265616,
+   0.5416420011225584,
+   0.8592300722479849,
+   0.40186623670981336,
+   0.0,
+   0.25,
+   0.9166666666666666,
+   0.3333333333333333,
+   0.0
+  ],
+  [
+   0.7637676125496832,
+   0.49284654513637116,
+   0.5246692063240472,
+   0.5207997911188901,
+   0.6195308154947272,
+   0.08253021822933769,
+   0.6286886640140411,
+   0.535703271859908,
+   0.2814277829832651,
+   0.0,
+   0.6154079315305669,
+   0.7834294158698332,
+   0.3968532161545848,
+   0.0,
+   0.23487369363989782,
+   0.9418102618887177,
+   0.31848464404595983,
+   0.0
+  ],
+  [
+   0.8933343629933034,
+   0.5585376890521947,
+   0.47760031204328396,
+   0.4265249140268892,
+   0.660000125106895,
+   0.1538928774898577,
+   0.6043774260357382,
+   0.684452373893517,
+   0.21921041784611295,
+   0.0765248988647983,
+   0.5527504454961325,
+   0.8725287088618572,
+   0.43551945930930913,
+   0.08022107039172958,
+   0.28283064270418856,
+   0.9572103053774248,
+   0.31305685638611325,
+   0.010401511972898568
+  ],
+  [
+   0.9272464805323496,
+   0.6088012062014088,
+   0.429293242251111,
+   0.4890863681579593,
+   0.6396948397230146,
+   0.08856790409507473,
+   0.5617626686569593,
+   0.6215107596184305,
+   0.2084368362391025,
+   0.0,
+   0.5163998970136567,
+   0.8434556449608407,
+   0.3855534022852625,
+   0.010075839501252605,
+   0.23021085925851573,
+   0.896592337371453,
+   0.3550271565146869,
+   0.0
+  ],
+  [
+   0.8856241454230437,
+   0.5344660144344425,
+   0.4292596668193981,
+   0.478152505484427,
+   0.6097885252293592,
+   0.08481626663778344,
+   0.5611463935721344,
+   0.6108664812345329,
+   0.3078228916585359,
+   0.0,
+   0.5559886246694203,
+   0.81587571203628,
+   0.41179225459625757,
+   0.0,
+   0.25339297873680144,
+   0.9162953861750965,
+   0.3536259027342268,
+   0.0
+  ],
+  [
+   0.8727593142753481,
+   0.505898518497997,
+   0.4694477478922344,
+   0.5398408132406791,
+   0.6588570299526487,
+   0.08653891738898709,
+   0.5636460720183084,
+   0.6377581942058282,
+   0.24284961362484128,
+   0.0,
+   0.5224030897173664,
+   0.862786266631898,
+   0.40509026051271163,
+   0.013595024539004505,
+   0.23651584517604984,
+   0.9259643420524575,
+   0.33053229467441914,
+   0.0
+  ],
+  [
+   0.8794815421492882,
+   0.5482141883138921,
+   0.4590962943656814,
+   0.5281417088092992,
+   0.6480878210667564,
+   0.13062212359353037,
+   0.5479547219155788,
+   0.6610960119136834,
+   0.25140281973617257,
+   0.0,
+   0.5398774710169055,
+   0.8507894940253682,
+   0.4004140985224367,
+   0.0,
+   0.2508029197908579,
+   0.9134123869625953,
+   0.34411889913086996,
+   0.0
+  ],
+  [
+   0.8737323664613508,
+   0.5714782161302904,
+   0.48015945795219095,
+   0.5606541091868648,
+   0.622112047323214,
+   0.1604848029048941,
+   0.53058106939139,
+   0.688624505447479,
+   0.24546258451064953,
+   0.0,
+   0.544513065456263,
+   0.8265967578900275,
+   0.4271720918395244,
+   0.0034335727978686173,
+   0.2619521460646258,
+   0.8964437393197561,
+   0.36324039023183324,
+   0.0
+  ],
+  [
+   0.8794815421492882,
+   0.5482141883138921,
+   0.4590962943656814,
+   0.5281417088092992,
+   0.6480878210667564,
+   0.13062212359353037,
+   0.5479547219155788,
+   0.6610960119136834,
+   0.25140281973617257,
+   0.0,
+   0.5398774710169055,
+   0.8507894940253682,
+   0.4004140985224367,
+   0.0,
+   0.2508029197908579,
+   0.9134123869625953,
+   0.34411889913086996,
+   0.0,
+   0.5,
+   0.25,
+   0.3333333333333333,
+   0.0
+  ],
+  [
+   0.8510796876913518,
+   0.4823983387103529,
+   0.524710997578464,
+   0.5447366886660304,
+   0.5983150738549604,
+   0.07606000783157182,
+   0.5192580746233852,
+   0.5859501186773208,
+   0.2529416058454797,
+   0.0,
+   0.597160505281602,
+   0.7429717741355892,
+   0.46560628808037374,
+   0.0,
+   0.2531765878036924,
+   0.9062588388741354,
+   0.38982877073911815,
+   0.08627296063974078,
+   0.4940433588211545,
+   0.30963155357526434,
+   0.3368486978279842,
+   0.0
+  ],
+  [
+   0.9071812089219099,
+   0.5802246555786075,
+   0.4631002820951824,
+   0.4583794422877188,
+   0.6900907826809002,
+   0.1346350034981669,
+   0.6170627848699186,
+   0.689086421668759,
+   0.23668207854542084,
+   0.0,
+   0.522160694796051,
+   0.8294510323659265,
+   0.3995385833933513,
+   0.011781156962813049,
+   0.20876591005014478,
+   0.9146904650622406,
+   0.35969694481631753,
+   0.0,
+   0.526321451892451,
+   0.23500405963801063,
+   0.32731660165901644,
+   0.09849378062204517
+  ],
+  [
+   0.8772681202113659,
+   0.5256384925807032,
+   0.5095208077866258,
+   0.44060478134813236,
+   0.8064462513552673,
+   0.10190058349139665,
+   0.6285824893039873,
+   0.7139147353174401,
+   0.1619272695278436,
+   0.0,
+   0.5325086644815978,
+   0.7981042859976608,
+   0.4880656274024201,
+   0.0,
+   0.18994434657149925,
+   0.033394452233407534,
+   0.3319871042525773,
+   0.0,
+   0.5209299052615483,
+   0.2753687895372502,
+   0.22430207876615,
+   0.1524209624592257
+  ],
+  [
+   0.9000760096223981,
+   0.6144367481888252,
+   0.41596583732063164,
+   0.48171470443317493,
+   0.7349656173093702,
+   0.14462834001282715,
+   0.6530911044250158,
+   0.7086822520366831,
+   0.2892161585790138,
+   0.007977476894753914,
+   0.5851921212371041,
+   0.8767815495955127,
+   0.25708477336940483,
+   0.027992723836930578,
+   0.2472446031353395,
+   0.8892966121075334,
+   0.3116274401282521,
+   0.0,
+   0.5564105595268154,
+   0.17890605804379728,
+   0.2696742039918725,
+   0.057262317570324364
+  ],
+  [
+   0.9071821121518082,
+   0.5944501671726653,
+   0.49755455560466877,
+   0.4506872438666913,
+   0.6942780764471994,
+   0.1601802176117107,
+   0.559883551630254,
+   0.6650026627522974,
+   0.1725450367712328,
+   0.0,
+   0.6205579856152104,
+   0.8294154757621892,
+   0.42223829161353105,
+   0.05874028007827756,
+   0.2951102357168177,
+   0.9303248327683846,
+   0.3587906991477834,
+   0.0,
+   0.4758828887607087,
+   0.17616460903816672,
+   0.3042697971576671,
+   0.08982799608016821
+  ],
+  [
+   0.9202423495250378,
+   0.6079248537261811,
+   0.46949311383606,
+   0.45170652586281984,
+   0.6785923763114488,
+   0.1288954274199236,
+   0.5668540184097346,
+   0.7035735796718214,
+   0.20724968180092243,
+   0.02699359093235555,
+   0.549259899230723,
+   0.838794743868179,
+   0.42269408620532,
+   0.034684329801532895,
+   0.1850251426875375,
+   0.9227632575179088,
+   0.3851783693270252,
+   0.0,
+   0.4768934283518572,
+   0.2344375621943917,
+   0.3101206279865703,
+   0.11101305965911469
+  ],
+  [
+   0.9258889262104272,
+   0.6002404587170043,
+   0.41450288385713163,
+   0.43203431312479584,
+   0.6938183863288677,
+   0.14164574018742318,
+   0.6313420474871231,
+   0.65648088399761,
+   0.27865755719662916,
+   0.0,
+   0.48973603358519174,
+   0.8711670600297767,
+   0.40038496080458247,
+   0.0,
+   0.2006949483505369,
+   0.9586988551420025,
+   0.3737460125171127,
+   0.0,
+   0.542079015046567,
+   0.231889307295163,
+   0.3475110716254066,
+   0.09836844374304872
+  ],
+  [
+   0.9071812089219099,
+   0.5802246555786075,
+   0.4631002820951824,
+   0.4583794422877188,
+   0.6900907826809002,
+   0.1346350034981669,
+   0.6170627848699186,
+   0.689086421668759,
+   0.23668207854542084,
+   0.0,
+   0.522160694796051,
+   0.8294510323659265,
+   0.3995385833933513,
+   0.011781156962813049,
+   0.20876591005014478,
+   0.9146904650622406,
+   0.35969694481631753,
+   0.0,
+   0.526321451892451,
+   0.23500405963801063,
+   0.32731660165901644,
+   0.09849378062204517,
+   0.5,
+   0.08333333333333333,
+   0.3333333333333333,
+   0.0
+  ],
+  [
+   0.9162769192133083,
+   0.56374312549562,
+   0.47605772347463604,
+   0.38497493873212085,
+   0.6173532749009857,
+   0.0749631570124362,
+   0.6586800001401615,
+   0.6964553343377028,
+   0.26226834905253393,
+   0.0,
+   0.5106867267349456,
+   0.8570486068574489,
+   0.3832249820357694,
+   0.010918805782377675,
+   0.118585332995695,
+   0.9380103339873664,
+   0.42318798714604106,
+   0.03434817748600815,
+   0.4766459934133525,
+   0.17099247191022168,
+   0.34056907416795934,
+   0.134945325927902,
+   0.4761694934384937,
+   0.022097928620308904,
+   0.3059143588267826,
+   0.0
+  ],
+  [
+   0.8533357206660047,
+   0.5572083729427183,
+   0.46833712383940995,
+   0.4699783573612726,
+   0.6024546234067216,
+   0.16033577331888366,
+   0.5807198861866778,
+   0.6945676193044183,
+   0.36450389909733494,
+   0.0,
+   0.5472217286686167,
+   0.8269035256458337,
+   0.3288270782416331,
+   0.0,
+   0.11358524671595419,
+   0.8802633984228179,
+   0.5136726995180076,
+   0.0,
+   0.38912392234883525,
+   0.3166598042460579,
+   0.3000628820963823,
+   0.06853410597730121,
+   0.4858979553682965,
+   0.07648433779198771,
+   0.24728505960101743,
+   0.0
+  ],
+  [
+   0.8818071882147218,
+   0.5303857785886061,
+   0.5214807242255823,
+   0.4164676285542353,
+   0.6844713202571002,
+   0.08026949141824334,
+   0.5986934930836904,
+   0.7904305484271184,
+   0.37836007417961875,
+   0.07047930181310384,
+   0.4695248935528136,
+   0.8661907057398928,
+   0.312569239753179,
+   0.0,
+   0.19314103184553189,
+   0.9332252390451846,
+   0.38647958507480307,
+   0.03776900064545994,
+   0.45430977833667563,
+   0.16565204602960817,
+   0.3618868552923401,
+   0.07012208782989716,
+   0.46919902458122387,
+   0.9407594834114998,
+   0.24674309591857074,
+   0.0
+  ],
+  [
+   0.869487358130944,
+   0.5912093068676358,
+   0.5005509708031703,
+   0.3367253427804216,
+   0.7251381128709714,
+   0.07108090533389494,
+   0.5864045615021491,
+   0.733981309228529,
+   0.3579810885819458,
+   0.0278442075932524,
+   0.5314313384447934,
+   0.9626089498136183,
+   0.31142638677651346,
+   0.0,
+   0.1048176924706122,
+   0.8179105098191088,
+   0.31088651564585074,
+   0.0820524984753197,
+   0.496484715666127,
+   0.1362178362896141,
+   0.11012581081660583,
+   0.0,
+   0.4567488507538327,
+   0.0237017289975201,
+   0.18465847870084914,
+   0.0
+  ],
+  [
+   0.7336700908072542,
+   0.5015311774670277,
+   0.5252028268367018,
+   0.4588696622028973,
+   0.6875633061771854,
+   0.07261711067153784,
+   0.5909722724200858,
+   0.6544518639901686,
+   0.3850405541554295,
+   0.07772235415933668,
+   0.3501082064893519,
+   0.8408968296668129,
+   0.3202127318709891,
+   0.0512708923043366,
+   0.1706617596107731,
+   0.9840165313892097,
+   0.4722681750023172,
+   0.0,
+   0.5564881090829594,
+   0.11432920345456692,
+   0.5167721751393948,
+   0.027000494991543535,
+   0.5448409686614839,
+   0.9533800010762005,
+   0.2860739951939424,
+   0.0
+  ],
+  [
+   0.9574243569119086,
+   0.4527281770237782,
+   0.621635544633156,
+   0.40866779305072654,
+   0.7232921429812224,
+   0.008559036400880835,
+   0.5545523803715195,
+   0.789833017361732,
+   0.30216240159970004,
+   0.03866795674799096,
+   0.5731809250240507,
+   0.7188708907932003,
+   0.29058516983228955,
+   0.02031233378042223,
+   0.18355669567332078,
+   0.8381157899856807,
+   0.36501689769483436,
+   0.0,
+   0.3942182853146716,
+   0.18225151042877458,
+   0.46651997157608455,
+   0.09030575600663202,
+   0.39328634581237654,
+   0.9040548419693174,
+   0.1947388354274876,
+   0.001956528677561441
+  ],
+  [
+   0.9111100869415645,
+   0.3680589593766218,
+   0.613751390721512,
+   0.320964297779053,
+   0.6997579364812863,
+   0.013978057514666605,
+   0.5369680170689158,
+   0.70757179898461,
+   0.30166033401669556,
+   0.059277661501570426,
+   0.5786185471422824,
+   0.602563428024473,
+   0.38644681968210814,
+   0.00907363394952703,
+   0.08038329636240428,
+   0.9004705455855598,
+   0.44204320119747254,
+   0.0,
+   0.42384174765979477,
+   0.05497423278073982,
+   0.3146116585326417,
+   0.054238647062831526,
+   0.36684423544149575,
+   0.9952557140054514,
+   0.25348788611780165,
+   0.05008360095365926
+  ],
+  [
+   0.9600396806790549,
+   0.4040732872062889,
+   0.6130887045675798,
+   0.30957813633605286,
+   0.789394155262542,
+   0.021432756045099453,
+   0.6180439613135845,
+   0.8320262413887743,
+   0.35658530745777567,
+   0.12060701713656935,
+   0.6081385973379034,
+   0.7645675954602311,
+   0.22763770094027772,
+   0.05149253915296356,
+   0.09386783918803206,
+   0.7853059777289898,
+   0.39532972668456895,
+   0.049928184534763526,
+   0.38921949294410896,
+   0.1888882594872649,
+   0.532561576893338,
+   0.17762822285543495,
+   0.4104082086527158,
+   0.9425843003438462,
+   0.15525959739646963,
+   0.016578523431636325
+  ],
+  [
+   0.9829389519147055,
+   0.4651356669538642,
+   0.6243412238839356,
+   0.4117807623773449,
+   0.7374267550162811,
+   0.0,
+   0.5577626359978256,
+   0.7457175025801119,
+   0.30556159337410316,
+   0.08321420325150239,
+   0.5629899735791287,
+   0.6777028328636637,
+   0.24216346541860018,
+   0.039859260133771265,
+   0.14971102597311323,
+   0.8455907265595191,
+   0.3971922949393526,
+   0.004613610979782514,
+   0.41444516791005775,
+   0.20065638982898382,
+   0.429454007213969,
+   0.1443855863447392,
+   0.35390400160892,
+   0.9174164253517055,
+   0.2015279830300046,
+   3.773954540779506e-05
+  ],
+  [
+   0.9626668590841255,
+   0.4693142868120776,
+   0.6223290209663066,
+   0.43361418278432623,
+   0.7142582843947295,
+   0.0,
+   0.6232430253640294,
+   0.7859519708715811,
+   0.27090410653953834,
+   0.0,
+   0.5795200535343435,
+   0.6895363153239964,
+   0.3148613622129459,
+   0.0,
+   0.17818308232294736,
+   0.8787617551305112,
+   0.3424575198211208,
+   0.026927708069239307,
+   0.35294880313997323,
+   0.1902175283134755,
+   0.4683650738274949,
+   0.10875241452213265,
+   0.38537406045945033,
+   0.8848998531626174,
+   0.19593783069107898,
+   0.011970653532118541
+  ],
+  [
+   0.9814508571980012,
+   0.46040864298160983,
+   0.6039664541592368,
+   0.3733670937424156,
+   0.695403444975097,
+   0.002393441514161183,
+   0.5643305154281983,
+   0.783762973489728,
+   0.2874854014048604,
+   0.0,
+   0.5793259336344286,
+   0.6982117833272885,
+   0.31162628662960645,
+   0.028501046752191696,
+   0.18702247333794597,
+   0.8843111004565836,
+   0.34203765071023984,
+   0.039843534487275456,
+   0.38529401280509984,
+   0.19316435873557533,
+   0.4866715636363099,
+   0.12313917608163827,
+   0.3648778625642527,
+   0.907367225912765,
+   0.1946990500689752,
+   0.0
+  ]
+ ],
+ "wall_s": 9753.1
+}

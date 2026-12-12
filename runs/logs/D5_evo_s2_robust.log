@@ -1,0 +1,34 @@
+
+==== START 12-01 18:28:32 attempt 1
+   call  1  nominal  16.80  jitter mean  15.12  p10   9.73
+   call  3  nominal   0.62  jitter mean   0.60  p10   0.35
+   call  4  nominal  18.84  jitter mean  15.49  p10  10.64
+   call  5  nominal  12.58  jitter mean  10.21  p10   4.41
+   call  7  nominal  31.93  jitter mean  27.29  p10  18.93
+   call  8  nominal  12.63  jitter mean   8.69  p10   4.17
+   call  9  nominal  26.02  jitter mean  22.76  p10  14.63
+   call 10  nominal  35.23  jitter mean  32.68  p10  26.93
+   call 11  nominal  24.61  jitter mean  23.44  p10  19.81
+   call 12  nominal  25.04  jitter mean  25.12  p10  22.13
+   call 14  nominal  33.59  jitter mean  24.25  p10  16.14
+   call 16  nominal  27.19  jitter mean  24.10  p10  17.98
+   call 17  nominal  23.13  jitter mean  18.64  p10  15.05
+   call 18  nominal  26.97  jitter mean  21.71  p10  15.47
+   call 19  nominal  31.41  jitter mean  29.33  p10  25.80
+   call 23  nominal  35.13  jitter mean  26.52  p10  20.35
+   call 24  nominal  28.92  jitter mean  19.39  p10   9.59
+   call 25  nominal  42.67  jitter mean  33.33  p10  27.25
+   call 30  nominal  29.46  jitter mean  23.16  p10  16.25
+   call 32  nominal  43.13  jitter mean  30.68  p10  21.83
+   call 33  nominal  28.67  jitter mean  23.68  p10  15.21
+   call 36  nominal  46.81  jitter mean  41.47  p10  35.91
+   call 38  nominal  44.16  jitter mean  33.12  p10  27.09
+   call 40  nominal  41.82  jitter mean  35.07  p10  28.90
+   call 42  nominal  39.36  jitter mean  30.45  p10  22.43
+   call 43  nominal  27.52  jitter mean  24.91  p10  18.19
+   call 47  nominal  32.11  jitter mean  27.33  p10  21.79
+   tolerance copy 0: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 1: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 2: 33.75
+   tolerance copy 3: FAILED solver: NgException('Meshing failed!')
+{"run": "D5_evo_s2", "nominal": 46.81, "jitter_mean": 41.473, "jitter_p10": 35.905, "robust_pick_i": 36, "robust_pick_mean": 41.473, "tolerance_mean": 33.75, "tolerance_min": 33.75}

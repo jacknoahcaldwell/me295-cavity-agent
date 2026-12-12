@@ -1,0 +1,45 @@
+12-08 09:27:42  ######## recheck start: 4 designs, 20 fresh copies each (4 at once), mesh [4.0, 3.5] (2 at once)
+12-08 09:27:42  copies  F1_finish_s1_d7f67221_all_c250: 20 fresh copies of 09303342 (53.6)
+12-08 09:27:42  mesh    09303342 at 4 mm: start
+12-08 09:27:42  mesh    09303342 at 3.5 mm: start
+12-08 09:30:31  mesh    09303342 at 4 mm: 53.7 (381744 unknowns)
+12-08 09:30:31  mesh    0af31a5e at 4 mm: start
+12-08 09:30:39  mesh    09303342 at 3.5 mm: 53.7 (399546 unknowns)
+12-08 09:30:39  mesh    0af31a5e at 3.5 mm: start
+12-08 09:32:01  mesh    0af31a5e at 4 mm: 48.3 (160668 unknowns)
+12-08 09:32:01  mesh    c7f66c19 at 4 mm: start
+12-08 09:32:12  mesh    0af31a5e at 3.5 mm: 52.2 (190845 unknowns)
+12-08 09:32:12  mesh    c7f66c19 at 3.5 mm: start
+12-08 09:33:43  mesh    c7f66c19 at 4 mm: 44.1 (261180 unknowns)
+12-08 09:33:43  mesh    34b9062e at 4 mm: start
+12-08 09:34:13  mesh    c7f66c19 at 3.5 mm: 44.1 (281652 unknowns)
+12-08 09:34:13  mesh    34b9062e at 3.5 mm: start
+12-08 09:35:37  mesh    34b9062e at 4 mm: 48.9 (182652 unknowns)
+12-08 09:36:10  mesh    34b9062e at 3.5 mm: 49.3 (213705 unknowns)
+12-08 09:46:43  ######## recheck start: 4 designs, 0 fresh copies each (4 at once), mesh ['3.5c3'] (2 at once)
+12-08 09:46:43  mesh    09303342 at 3.5c3: start
+12-08 09:46:43  mesh    0af31a5e at 3.5c3: start
+12-08 09:48:53  mesh    0af31a5e at 3.5c3: 48.3 (281031 unknowns)
+12-08 09:48:53  mesh    c7f66c19 at 3.5c3: start
+12-08 09:50:32  mesh    09303342 at 3.5c3: 53.7 (563643 unknowns)
+12-08 09:50:32  mesh    34b9062e at 3.5c3: start
+12-08 09:51:38  mesh    c7f66c19 at 3.5c3: 44.1 (458712 unknowns)
+12-08 09:52:31  mesh    34b9062e at 3.5c3: 49.5 (369354 unknowns)
+12-08 09:52:31  ######## recheck finished. Report: freeform/results/recheck.md
+12-08 09:54:13  copies  09303342: [43.9, 37.5, 38.0, 49.0, 48.0, 39.4, 40.2, 43.2, 47.1, 39.3, 50.5, 46.1, 43.5, 46.6, 46.7, 46.5, 40.9, 'failed', 44.6, 48.7]
+12-08 09:54:13  copies  F1_finish_finish_s0_afb9f1c8_body_c250_54d2777f_metal_c250: 20 fresh copies of 0af31a5e (52.2)
+12-08 10:05:09  copies  0af31a5e: [39.8, 41.1, 42.5, 40.6, 43.1, 38.2, 45.4, 41.5, 44.3, 44.2, 38.5, 49.2, 36.2, 49.3, 41.4, 48.5, 46.0, 42.9, 31.6, 41.7]
+12-08 10:05:09  copies  F1_rand_s3: 20 fresh copies of c7f66c19 (44.1)
+12-08 10:24:44  copies  c7f66c19: [38.7, 38.0, 43.6, 40.6, 40.7, 40.3, 41.3, 36.1, 29.6, 37.9, 37.1, 35.7, 39.6, 35.7, 35.4, 41.6, 31.4, 39.3, 41.3, 43.2]
+12-08 10:24:44  copies  F1_finish_finish_s3_885224e4_metal_c250_9ee119a5_body_c250: 20 fresh copies of 34b9062e (48.5)
+12-08 10:36:23  copies  34b9062e: [36.1, 38.7, 43.1, 45.2, 35.0, 43.6, 30.7, 45.6, 36.1, 37.7, 49.0, 34.3, 41.3, 34.6, 29.0, 45.2, 43.8, 36.9, 37.2, 45.1]
+12-08 10:38:28  ######## recheck start: 4 designs, 20 fresh copies each (5 at once), mesh [] (2 at once)
+12-08 10:38:28  copies  F1_finish_rand_s4_ddea63e3_metal_c250: 20 fresh copies of 4db1c057 (44.6)
+12-08 10:49:33  copies  4db1c057: [38.7, 40.8, 32.7, 33.6, 32.3, 38.2, 40.9, 40.3, 31.3, 41.5, 28.9, 43.2, 42.5, 38.2, 37.0, 33.5, 35.2, 45.2, 26.9, 40.5]
+12-08 10:49:33  copies  F1_rand_s6: 20 fresh copies of 76890ee1 (46.6)
+12-08 11:15:42  copies  76890ee1: [39.1, 28.6, 40.7, 43.6, 30.2, 42.1, 33.6, 'failed', 35.7, 36.3, 44.5, 47.3, 42.2, 45.4, 44.2, 45.8, 43.9, 36.5, 40.1, 44.4]
+12-08 11:15:42  copies  F1_finish_rand_s2_ec027ae6_metal_c250: 20 fresh copies of 78b7d606 (49.6)
+12-08 12:12:39  copies  78b7d606: [31.3, 'failed', 31.2, 46.3, 38.6, 46.1, 43.3, 43.1, 39.5, 35.9, 38.4, 35.2, 28.2, 38.0, 28.8, 36.7, 39.4, 47.7, 'failed', 26.1]
+12-08 12:12:39  copies  F1_finish_rand_s1_e1f68e33_metal_c250: 20 fresh copies of ce8f6a52 (43.5)
+12-08 12:53:00  copies  ce8f6a52: [25.5, 27.7, 40.2, 38.9, 28.3, 40.9, 34.0, 37.6, 40.9, 37.6, 39.5, 34.9, 32.0, 42.2, 34.9, 37.7, 36.7, 39.0, 37.8, 38.8]
+12-08 12:53:01  ######## recheck finished. Report: freeform/results/recheck.md

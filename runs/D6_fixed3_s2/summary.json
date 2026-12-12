@@ -1,0 +1,4155 @@
+{
+ "run_id": "D6_fixed3_s2",
+ "arm": "fixed3",
+ "mode": "fixed3",
+ "brief": "D6",
+ "budget": 48,
+ "seed": 2,
+ "params": {
+  "explore": 16,
+  "ends": [
+   "bottom",
+   "bottom",
+   "top"
+  ]
+ },
+ "best": {
+  "i": 34,
+  "call": 33,
+  "charged": true,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 29.6933,
+    "r_top": 22.5197
+   },
+   "metal": [
+    {
+     "type": "rod",
+     "a": [
+      0.0,
+      0.4588,
+      239.4797
+     ],
+     "b": [
+      0.8311,
+      0.5741,
+      239.4797
+     ],
+     "ra": 4.3978,
+     "rb": 4.3978
+    },
+    {
+     "type": "rod",
+     "a": [
+      0.0,
+      0.8455,
+      169.7803
+     ],
+     "b": [
+      0.3113,
+      0.9143,
+      169.7803
+     ],
+     "ra": 4.9245,
+     "rb": 4.9245
+    },
+    {
+     "type": "rod",
+     "a": [
+      1.0,
+      0.5856,
+      326.7361
+     ],
+     "b": [
+      0.7152,
+      0.5369,
+      326.7361
+     ],
+     "ra": 4.8666,
+     "rb": 4.8666
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 38.964,
+  "nominal": 37.53,
+  "n_trackable": 25,
+  "eval_id": "238aa9ad9f079df0",
+  "seconds": 44.2,
+  "cached": false,
+  "n_dofs": 114897,
+  "failed_stage": null,
+  "n_prims": 3,
+  "kinds": [
+   "rod",
+   "rod",
+   "rod"
+  ],
+  "mode": "fixed3",
+  "phase": "climb",
+  "sigma": 0.005,
+  "accepted": true
+ },
+ "best_dof": 38.964,
+ "best_nominal": 37.53,
+ "best_n_prims": 3,
+ "best_kinds": [
+  "rod",
+  "rod",
+  "rod"
+ ],
+ "best_so_far": [
+  8.08,
+  10.863,
+  10.863,
+  10.863,
+  14.451,
+  14.451,
+  14.883,
+  14.883,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  19.492,
+  28.909,
+  28.909,
+  28.909,
+  28.909,
+  28.909,
+  28.909,
+  28.909,
+  34.655,
+  34.655,
+  34.655,
+  34.655,
+  34.655,
+  34.655,
+  34.655,
+  34.655,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964,
+  38.964
+ ],
+ "n_failed": 0,
+ "n_free_fails": 3,
+ "history": [
+  {
+   "i": 1,
+   "call": 1,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 22.6063,
+     "r_top": 24.7174
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.2224,
+       234.5878
+      ],
+      "b": [
+       0.5882,
+       0.2108,
+       234.5878
+      ],
+      "ra": 3.1854,
+      "rb": 3.1854
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6555,
+       163.5366
+      ],
+      "b": [
+       0.8769,
+       0.6059,
+       163.5366
+      ],
+      "ra": 5.5349,
+      "rb": 5.5349
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.9176,
+       114.9285
+      ],
+      "b": [
+       0.4961,
+       0.9588,
+       114.9285
+      ],
+      "ra": 3.3918,
+      "rb": 3.3918
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 8.08,
+   "nominal": 18.9,
+   "n_trackable": 23,
+   "eval_id": "57b7ee39dd4689df",
+   "seconds": 330.08,
+   "cached": false,
+   "n_dofs": 199224,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 2,
+   "call": 2,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.0252,
+     "r_top": 28.1898
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.7329,
+       224.6628
+      ],
+      "b": [
+       0.1245,
+       0.7324,
+       224.6628
+      ],
+      "ra": 4.7899,
+      "rb": 4.7899
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4971,
+       35.0394
+      ],
+      "b": [
+       0.1324,
+       0.4967,
+       35.0394
+      ],
+      "ra": 4.7876,
+      "rb": 4.7876
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.7246,
+       349.4121
+      ],
+      "b": [
+       0.2317,
+       0.7279,
+       349.4121
+      ],
+      "ra": 2.5718,
+      "rb": 2.5718
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.863,
+   "nominal": 11.45,
+   "n_trackable": 22,
+   "eval_id": "f17cb93310491eff",
+   "seconds": 83.44,
+   "cached": false,
+   "n_dofs": 151824,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 3,
+   "call": 3,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.9168,
+     "r_top": 35.2775
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.7361,
+       241.133
+      ],
+      "b": [
+       0.7339,
+       0.6506,
+       241.133
+      ],
+      "ra": 2.6133,
+      "rb": 2.6133
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6652,
+       247.3902
+      ],
+      "b": [
+       0.1668,
+       0.6459,
+       247.3902
+      ],
+      "ra": 4.5565,
+      "rb": 4.5565
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6926,
+       298.065
+      ],
+      "b": [
+       0.3337,
+       0.7706,
+       298.065
+      ],
+      "ra": 4.7245,
+      "rb": 4.7245
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 7.319,
+   "nominal": 8.79,
+   "n_trackable": 19,
+   "eval_id": "f1f306031aef0472",
+   "seconds": 47.41,
+   "cached": false,
+   "n_dofs": 109857,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 4,
+   "call": 4,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.853,
+     "r_top": 20.7449
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.9063,
+       299.87
+      ],
+      "b": [
+       0.6692,
+       1.1608,
+       299.87
+      ],
+      "ra": 1.592,
+      "rb": 1.592
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8544,
+       351.3815
+      ],
+      "b": [
+       0.266,
+       0.936,
+       351.3815
+      ],
+      "ra": 5.8293,
+      "rb": 5.8293
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.612,
+       6.4068
+      ],
+      "b": [
+       0.7061,
+       0.5354,
+       6.4068
+      ],
+      "ra": 2.6523,
+      "rb": 2.6523
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 4.867,
+   "nominal": 7.18,
+   "n_trackable": 20,
+   "eval_id": "8d1317f6ad183119",
+   "seconds": 79.4,
+   "cached": false,
+   "n_dofs": 176394,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 5,
+   "call": 5,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 25.735,
+     "r_top": 36.5642
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6789,
+       346.9897
+      ],
+      "b": [
+       0.8397,
+       0.5017,
+       346.9897
+      ],
+      "ra": 4.4965,
+      "rb": 4.4965
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.7632,
+       78.3724
+      ],
+      "b": [
+       0.2205,
+       0.6984,
+       78.3724
+      ],
+      "ra": 3.5166,
+      "rb": 3.5166
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.3494,
+       44.8493
+      ],
+      "b": [
+       0.4342,
+       0.4197,
+       44.8493
+      ],
+      "ra": 3.2332,
+      "rb": 3.2332
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.451,
+   "nominal": 16.18,
+   "n_trackable": 19,
+   "eval_id": "eabf2f740047b0d3",
+   "seconds": 88.91,
+   "cached": false,
+   "n_dofs": 139287,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 6,
+   "call": 6,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 28.2736,
+     "r_top": 18.8349
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4689,
+       58.5846
+      ],
+      "b": [
+       0.0858,
+       0.4828,
+       58.5846
+      ],
+      "ra": 3.0184,
+      "rb": 3.0184
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8824,
+       285.6315
+      ],
+      "b": [
+       0.4811,
+       1.0513,
+       285.6315
+      ],
+      "ra": 3.8581,
+      "rb": 3.8581
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.721,
+       165.6192
+      ],
+      "b": [
+       0.351,
+       0.544,
+       165.6192
+      ],
+      "ra": 4.0935,
+      "rb": 4.0935
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 8.851,
+   "nominal": 18.56,
+   "n_trackable": 22,
+   "eval_id": "9a7667733990c1aa",
+   "seconds": 72.74,
+   "cached": false,
+   "n_dofs": 156375,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 7,
+   "call": 7,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 35.2577,
+     "r_top": 20.8488
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5617,
+       345.0441
+      ],
+      "b": [
+       0.3336,
+       0.6504,
+       345.0441
+      ],
+      "ra": 5.9562,
+      "rb": 5.9562
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8483,
+       29.7205
+      ],
+      "b": [
+       0.6057,
+       1.1273,
+       29.7205
+      ],
+      "ra": 1.6288,
+      "rb": 1.6288
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.2994,
+       201.3217
+      ],
+      "b": [
+       0.1522,
+       0.1888,
+       201.3217
+      ],
+      "ra": 4.3316,
+      "rb": 4.3316
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.883,
+   "nominal": 15.63,
+   "n_trackable": 20,
+   "eval_id": "d654f612ea5073d6",
+   "seconds": 76.1,
+   "cached": false,
+   "n_dofs": 167130,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 8,
+   "call": 8,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 27.2954,
+     "r_top": 39.6711
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.94,
+       16.1548
+      ],
+      "b": [
+       0.6242,
+       0.7327,
+       16.1548
+      ],
+      "ra": 5.8505,
+      "rb": 5.8505
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.5267,
+       80.2912
+      ],
+      "b": [
+       0.3682,
+       0.4514,
+       80.2912
+      ],
+      "ra": 4.9041,
+      "rb": 4.9041
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6256,
+       240.2279
+      ],
+      "b": [
+       0.3983,
+       0.7701,
+       240.2279
+      ],
+      "ra": 2.3896,
+      "rb": 2.3896
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 8.754,
+   "nominal": 11.55,
+   "n_trackable": 19,
+   "eval_id": "f9d4c8d8ba15573b",
+   "seconds": 60.63,
+   "cached": false,
+   "n_dofs": 126510,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 9,
+   "call": 9,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 31.114,
+     "r_top": 23.4041
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4488,
+       257.196
+      ],
+      "b": [
+       0.7637,
+       0.5536,
+       257.196
+      ],
+      "ra": 4.1673,
+      "rb": 4.1673
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.9429,
+       171.4339
+      ],
+      "b": [
+       0.2988,
+       1.0184,
+       171.4339
+      ],
+      "ra": 4.8266,
+      "rb": 4.8266
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5791,
+       301.898
+      ],
+      "b": [
+       0.7069,
+       0.5281,
+       301.898
+      ],
+      "ra": 4.8659,
+      "rb": 4.8659
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.492,
+   "nominal": 22.54,
+   "n_trackable": 23,
+   "eval_id": "adfdda8f1d78ab59",
+   "seconds": 56.56,
+   "cached": false,
+   "n_dofs": 109848,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 10,
+   "call": 10,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 36.7917,
+     "r_top": 32.9897
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.1154,
+       337.4603
+      ],
+      "b": [
+       0.2403,
+       0.1183,
+       337.4603
+      ],
+      "ra": 2.1993,
+      "rb": 2.1993
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6848,
+       41.9908
+      ],
+      "b": [
+       0.2986,
+       0.7066,
+       41.9908
+      ],
+      "ra": 4.2782,
+      "rb": 4.2782
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.8839,
+       224.1171
+      ],
+      "b": [
+       0.3244,
+       0.8201,
+       224.1171
+      ],
+      "ra": 1.9237,
+      "rb": 1.9237
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 1.977,
+   "nominal": 2.13,
+   "n_trackable": 16,
+   "eval_id": "720c2ab1cc642831",
+   "seconds": 236.74,
+   "cached": false,
+   "n_dofs": 176697,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 11,
+   "call": 11,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 22.5603,
+     "r_top": 32.351
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.1866,
+       90.001
+      ],
+      "b": [
+       0.3257,
+       0.1635,
+       90.001
+      ],
+      "ra": 1.6824,
+      "rb": 1.6824
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.7164,
+       50.9216
+      ],
+      "b": [
+       0.2623,
+       0.6432,
+       50.9216
+      ],
+      "ra": 4.4295,
+      "rb": 4.4295
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.595,
+       161.5959
+      ],
+      "b": [
+       0.531,
+       0.6934,
+       161.5959
+      ],
+      "ra": 1.7823,
+      "rb": 1.7823
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 5.003,
+   "nominal": 5.91,
+   "n_trackable": 18,
+   "eval_id": "3fb4d930fe0f4c0c",
+   "seconds": 185.62,
+   "cached": false,
+   "n_dofs": 281445,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 12,
+   "call": 12,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 25.0335,
+     "r_top": 26.1584
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4916,
+       345.3058
+      ],
+      "b": [
+       0.4452,
+       0.482,
+       345.3058
+      ],
+      "ra": 4.3473,
+      "rb": 4.3473
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6297,
+       235.8615
+      ],
+      "b": [
+       0.2678,
+       0.6222,
+       235.8615
+      ],
+      "ra": 2.3289,
+      "rb": 2.3289
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.9068,
+       80.0104
+      ],
+      "b": [
+       0.8346,
+       0.9133,
+       80.0104
+      ],
+      "ra": 2.8434,
+      "rb": 2.8434
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 14.183,
+   "nominal": 24.33,
+   "n_trackable": 22,
+   "eval_id": "c2e2da5cbe4719e0",
+   "seconds": 85.99,
+   "cached": false,
+   "n_dofs": 155346,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 13,
+   "call": 13,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 20.9133,
+     "r_top": 36.0966
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.2734,
+       315.4921
+      ],
+      "b": [
+       0.1225,
+       0.2511,
+       315.4921
+      ],
+      "ra": 4.6485,
+      "rb": 4.6485
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6068,
+       162.3991
+      ],
+      "b": [
+       0.1114,
+       0.5614,
+       162.3991
+      ],
+      "ra": 1.8056,
+      "rb": 1.8056
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5729,
+       135.4554
+      ],
+      "b": [
+       0.6525,
+       0.671,
+       135.4554
+      ],
+      "ra": 2.0268,
+      "rb": 2.0268
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 4.908,
+   "nominal": 4.84,
+   "n_trackable": 18,
+   "eval_id": "25325727f36b2e5a",
+   "seconds": 194.35,
+   "cached": false,
+   "n_dofs": 171954,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 14,
+   "call": 14,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 21.2016,
+     "r_top": 33.632
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4513,
+       109.1866
+      ],
+      "b": [
+       0.5237,
+       0.3453,
+       109.1866
+      ],
+      "ra": 3.359,
+      "rb": 3.359
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.7278,
+       15.4145
+      ],
+      "b": [
+       0.6629,
+       0.5241,
+       15.4145
+      ],
+      "ra": 4.5454,
+      "rb": 4.5454
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.1993,
+       119.732
+      ],
+      "b": [
+       0.8272,
+       0.2129,
+       119.732
+      ],
+      "ra": 4.5123,
+      "rb": 4.5123
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.341,
+   "nominal": 16.45,
+   "n_trackable": 22,
+   "eval_id": "950bd1b67ef1f5cc",
+   "seconds": 68.84,
+   "cached": false,
+   "n_dofs": 143073,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 15,
+   "call": 15,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 26.3557,
+     "r_top": 39.8512
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.3037,
+       117.9306
+      ],
+      "b": [
+       0.4039,
+       0.2516,
+       117.9306
+      ],
+      "ra": 1.6206,
+      "rb": 1.6206
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8784,
+       287.3124
+      ],
+      "b": [
+       0.726,
+       0.6404,
+       287.3124
+      ],
+      "ra": 2.4941,
+      "rb": 2.4941
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5133,
+       80.5296
+      ],
+      "b": [
+       0.2948,
+       0.6744,
+       80.5296
+      ],
+      "ra": 3.2044,
+      "rb": 3.2044
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 5.811,
+   "nominal": 11.03,
+   "n_trackable": 20,
+   "eval_id": "32783f593fe75101",
+   "seconds": 351.77,
+   "cached": false,
+   "n_dofs": 227490,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 16,
+   "call": 16,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 23.5305,
+     "r_top": 37.27
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.2682,
+       183.4767
+      ],
+      "b": [
+       0.1832,
+       0.2423,
+       183.4767
+      ],
+      "ra": 2.5457,
+      "rb": 2.5457
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.6867,
+       76.6128
+      ],
+      "b": [
+       0.6117,
+       0.506,
+       76.6128
+      ],
+      "ra": 2.131,
+      "rb": 2.131
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6303,
+       186.7975
+      ],
+      "b": [
+       0.3046,
+       0.8476,
+       186.7975
+      ],
+      "ra": 5.7848,
+      "rb": 5.7848
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 6.03,
+   "nominal": 8.62,
+   "n_trackable": 18,
+   "eval_id": "a4bf8f34078a793a",
+   "seconds": 96.38,
+   "cached": false,
+   "n_dofs": 153618,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "explore"
+  },
+  {
+   "i": 17,
+   "call": 17,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 31.1557,
+     "r_top": 22.1466
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4235,
+       285.6876
+      ],
+      "b": [
+       0.7562,
+       0.542,
+       285.6876
+      ],
+      "ra": 4.3506,
+      "rb": 4.3506
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.95,
+       165.8174
+      ],
+      "b": [
+       0.1902,
+       1.0053,
+       165.8174
+      ],
+      "ra": 4.8208,
+      "rb": 4.8208
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5765,
+       311.4771
+      ],
+      "b": [
+       0.6214,
+       0.4995,
+       311.4771
+      ],
+      "ra": 4.5314,
+      "rb": 4.5314
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.389,
+   "nominal": 16.53,
+   "n_trackable": 20,
+   "eval_id": "87c38c1590573c5a",
+   "seconds": 48.66,
+   "cached": false,
+   "n_dofs": 112101,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 18,
+   "call": 18,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5376,
+     "r_top": 22.5994
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.466,
+       248.6516
+      ],
+      "b": [
+       0.8203,
+       0.5772,
+       248.6516
+      ],
+      "ra": 4.1773,
+      "rb": 4.1773
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8485,
+       172.7881
+      ],
+      "b": [
+       0.3193,
+       0.9173,
+       172.7881
+      ],
+      "ra": 4.966,
+      "rb": 4.966
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5938,
+       326.049
+      ],
+      "b": [
+       0.7273,
+       0.548,
+       326.049
+      ],
+      "ra": 4.8107,
+      "rb": 4.8107
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 28.909,
+   "nominal": 35.41,
+   "n_trackable": 25,
+   "eval_id": "7c2689cef9b0856b",
+   "seconds": 62.3,
+   "cached": false,
+   "n_dofs": 137589,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.04,
+   "accepted": true
+  },
+  {
+   "i": 19,
+   "call": 19,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.1173,
+     "r_top": 23.2911
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.439,
+       264.6183
+      ],
+      "b": [
+       0.7935,
+       0.5353,
+       264.6183
+      ],
+      "ra": 4.3666,
+      "rb": 4.3666
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.766,
+       189.5692
+      ],
+      "b": [
+       0.226,
+       0.8074,
+       189.5692
+      ],
+      "ra": 4.651,
+      "rb": 4.651
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6126,
+       315.0044
+      ],
+      "b": [
+       0.6652,
+       0.5578,
+       315.0044
+      ],
+      "ra": 4.66,
+      "rb": 4.66
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.421,
+   "nominal": 22.34,
+   "n_trackable": 22,
+   "eval_id": "cfe561947d6a9616",
+   "seconds": 53.84,
+   "cached": false,
+   "n_dofs": 121053,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.06,
+   "accepted": false
+  },
+  {
+   "i": 20,
+   "call": 20,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.1615,
+     "r_top": 21.4565
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4341,
+       227.9044
+      ],
+      "b": [
+       0.8194,
+       0.5686,
+       227.9044
+      ],
+      "ra": 4.1182,
+      "rb": 4.1182
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8619,
+       176.6108
+      ],
+      "b": [
+       0.3436,
+       0.9568,
+       176.6108
+      ],
+      "ra": 4.9463,
+      "rb": 4.9463
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6345,
+       321.6678
+      ],
+      "b": [
+       0.7517,
+       0.5764,
+       321.6678
+      ],
+      "ra": 4.6292,
+      "rb": 4.6292
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.28,
+   "nominal": 23.78,
+   "n_trackable": 23,
+   "eval_id": "5d7d1db81ebaf02c",
+   "seconds": 62.33,
+   "cached": false,
+   "n_dofs": 133212,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.048,
+   "accepted": false
+  },
+  {
+   "i": 21,
+   "call": 21,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 27.9766,
+     "r_top": 22.7746
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4757,
+       262.7617
+      ],
+      "b": [
+       0.8218,
+       0.5614,
+       262.7617
+      ],
+      "ra": 4.2321,
+      "rb": 4.2321
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8161,
+       179.222
+      ],
+      "b": [
+       0.3205,
+       0.8678,
+       179.222
+      ],
+      "ra": 5.0702,
+      "rb": 5.0702
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5833,
+       318.0353
+      ],
+      "b": [
+       0.7343,
+       0.5499,
+       318.0353
+      ],
+      "ra": 4.8361,
+      "rb": 4.8361
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 26.94,
+   "nominal": 32.74,
+   "n_trackable": 25,
+   "eval_id": "d3b7ed6ec8942be5",
+   "seconds": 62.51,
+   "cached": false,
+   "n_dofs": 135705,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.0384,
+   "accepted": false
+  },
+  {
+   "i": 22,
+   "call": 22,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.3229,
+     "r_top": 22.7092
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4974,
+       235.5341
+      ],
+      "b": [
+       0.8227,
+       0.6107,
+       235.5341
+      ],
+      "ra": 4.1754,
+      "rb": 4.1754
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8195,
+       180.5512
+      ],
+      "b": [
+       0.3384,
+       0.8873,
+       180.5512
+      ],
+      "ra": 5.2537,
+      "rb": 5.2537
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5978,
+       343.33
+      ],
+      "b": [
+       0.6837,
+       0.5474,
+       343.33
+      ],
+      "ra": 4.7907,
+      "rb": 4.7907
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.039,
+   "nominal": 19.66,
+   "n_trackable": 21,
+   "eval_id": "7b850743677d5c6b",
+   "seconds": 58.52,
+   "cached": false,
+   "n_dofs": 136959,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.03072,
+   "accepted": false
+  },
+  {
+   "i": 23,
+   "call": 23,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.0799,
+     "r_top": 22.6972
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4707,
+       252.1481
+      ],
+      "b": [
+       0.8199,
+       0.574,
+       252.1481
+      ],
+      "ra": 4.1906,
+      "rb": 4.1906
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8193,
+       195.6773
+      ],
+      "b": [
+       0.3099,
+       0.8791,
+       195.6773
+      ],
+      "ra": 4.9337,
+      "rb": 4.9337
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.606,
+       330.9939
+      ],
+      "b": [
+       0.7119,
+       0.5606,
+       330.9939
+      ],
+      "ra": 4.6876,
+      "rb": 4.6876
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 22.859,
+   "nominal": 29.66,
+   "n_trackable": 22,
+   "eval_id": "8f34cb22f02b820b",
+   "seconds": 63.83,
+   "cached": false,
+   "n_dofs": 139761,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.02458,
+   "accepted": false
+  },
+  {
+   "i": 24,
+   "call": 24,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.9519,
+     "r_top": 21.9564
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4856,
+       260.1851
+      ],
+      "b": [
+       0.8537,
+       0.629,
+       260.1851
+      ],
+      "ra": 4.1629,
+      "rb": 4.1629
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8304,
+       171.5196
+      ],
+      "b": [
+       0.3539,
+       0.917,
+       171.5196
+      ],
+      "ra": 4.9142,
+      "rb": 4.9142
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.6193,
+       319.0523
+      ],
+      "b": [
+       0.7181,
+       0.5617,
+       319.0523
+      ],
+      "ra": 4.6879,
+      "rb": 4.6879
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 22.723,
+   "nominal": 26.46,
+   "n_trackable": 22,
+   "eval_id": "7cfce2da93220716",
+   "seconds": 57.4,
+   "cached": false,
+   "n_dofs": 137520,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.01966,
+   "accepted": false
+  },
+  {
+   "i": 25,
+   "call": 25,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5418,
+     "r_top": 22.3908
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4571,
+       242.1734
+      ],
+      "b": [
+       0.8349,
+       0.5728,
+       242.1734
+      ],
+      "ra": 4.4079,
+      "rb": 4.4079
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8496,
+       171.6362
+      ],
+      "b": [
+       0.3119,
+       0.919,
+       171.6362
+      ],
+      "ra": 4.9287,
+      "rb": 4.9287
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5819,
+       326.789
+      ],
+      "b": [
+       0.7155,
+       0.5334,
+       326.789
+      ],
+      "ra": 4.8754,
+      "rb": 4.8754
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 34.655,
+   "nominal": 37.49,
+   "n_trackable": 24,
+   "eval_id": "479393744b6f1f25",
+   "seconds": 48.47,
+   "cached": false,
+   "n_dofs": 110811,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.01573,
+   "accepted": true
+  },
+  {
+   "i": 26,
+   "call": 26,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6852,
+     "r_top": 22.6813
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4342,
+       242.2347
+      ],
+      "b": [
+       0.8388,
+       0.5414,
+       242.2347
+      ],
+      "ra": 4.5511,
+      "rb": 4.5511
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.829,
+       163.289
+      ],
+      "b": [
+       0.3198,
+       0.8967,
+       163.289
+      ],
+      "ra": 4.936,
+      "rb": 4.936
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5778,
+       333.4764
+      ],
+      "b": [
+       0.7238,
+       0.5324,
+       333.4764
+      ],
+      "ra": 4.7909,
+      "rb": 4.7909
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 26.904,
+   "nominal": 28.0,
+   "n_trackable": 22,
+   "eval_id": "f58efe62b4ae7d88",
+   "seconds": 44.54,
+   "cached": false,
+   "n_dofs": 115299,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.02359,
+   "accepted": false
+  },
+  {
+   "i": 27,
+   "call": 27,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.038,
+     "r_top": 22.7049
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4637,
+       252.8395
+      ],
+      "b": [
+       0.8372,
+       0.5828,
+       252.8395
+      ],
+      "ra": 4.4347,
+      "rb": 4.4347
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8387,
+       170.8621
+      ],
+      "b": [
+       0.2977,
+       0.9045,
+       170.8621
+      ],
+      "ra": 5.1615,
+      "rb": 5.1615
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5698,
+       331.6286
+      ],
+      "b": [
+       0.6936,
+       0.5185,
+       331.6286
+      ],
+      "ra": 4.7462,
+      "rb": 4.7462
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 21.363,
+   "nominal": 29.82,
+   "n_trackable": 23,
+   "eval_id": "72b5e202e8bbf85e",
+   "seconds": 55.34,
+   "cached": false,
+   "n_dofs": 118542,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.01887,
+   "accepted": false
+  },
+  {
+   "i": 28,
+   "call": 28,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 30.1143,
+     "r_top": 22.4883
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4545,
+       238.6162
+      ],
+      "b": [
+       0.8236,
+       0.5743,
+       238.6162
+      ],
+      "ra": 4.4021,
+      "rb": 4.4021
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8606,
+       173.9356
+      ],
+      "b": [
+       0.3192,
+       0.9363,
+       173.9356
+      ],
+      "ra": 4.9166,
+      "rb": 4.9166
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5994,
+       327.2028
+      ],
+      "b": [
+       0.6963,
+       0.5434,
+       327.2028
+      ],
+      "ra": 4.73,
+      "rb": 4.73
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 17.663,
+   "nominal": 24.88,
+   "n_trackable": 22,
+   "eval_id": "42cc49bc4603afb3",
+   "seconds": 48.61,
+   "cached": false,
+   "n_dofs": 119961,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.0151,
+   "accepted": false
+  },
+  {
+   "i": 29,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.803,
+     "r_top": 21.7548
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4508,
+       244.0225
+      ],
+      "b": [
+       0.835,
+       0.582,
+       244.0225
+      ],
+      "ra": 4.3521,
+      "rb": 4.3521
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.867,
+       172.1649
+      ],
+      "b": [
+       0.3001,
+       0.9435,
+       172.1649
+      ],
+      "ra": 4.9282,
+      "rb": 4.9282
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5807,
+       327.6237
+      ],
+      "b": [
+       0.6982,
+       0.5224,
+       327.6237
+      ],
+      "ra": 4.815,
+      "rb": 4.815
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver: RuntimeError('Standard_OutOfRange: ')",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": "7200d969ff153f48",
+   "seconds": 7.409,
+   "cached": false,
+   "n_dofs": null,
+   "failed_stage": "mesh",
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.01208,
+   "accepted": false
+  },
+  {
+   "i": 30,
+   "call": 29,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.4207,
+     "r_top": 22.1559
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.453,
+       237.3742
+      ],
+      "b": [
+       0.8295,
+       0.5697,
+       237.3742
+      ],
+      "ra": 4.4278,
+      "rb": 4.4278
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8515,
+       163.5136
+      ],
+      "b": [
+       0.3115,
+       0.9225,
+       163.5136
+      ],
+      "ra": 4.9878,
+      "rb": 4.9878
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5975,
+       326.7992
+      ],
+      "b": [
+       0.7115,
+       0.5459,
+       326.7992
+      ],
+      "ra": 4.9094,
+      "rb": 4.9094
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 26.159,
+   "nominal": 31.08,
+   "n_trackable": 22,
+   "eval_id": "9de70f13ee39be22",
+   "seconds": 45.65,
+   "cached": false,
+   "n_dofs": 116271,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.00966,
+   "accepted": false
+  },
+  {
+   "i": 31,
+   "call": 30,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6333,
+     "r_top": 22.3281
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4625,
+       239.4732
+      ],
+      "b": [
+       0.8356,
+       0.5825,
+       239.4732
+      ],
+      "ra": 4.3644,
+      "rb": 4.3644
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8482,
+       169.2289
+      ],
+      "b": [
+       0.3091,
+       0.9182,
+       169.2289
+      ],
+      "ra": 4.9621,
+      "rb": 4.9621
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5723,
+       327.3491
+      ],
+      "b": [
+       0.7051,
+       0.5219,
+       327.3491
+      ],
+      "ra": 4.8829,
+      "rb": 4.8829
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.693,
+   "nominal": 33.35,
+   "n_trackable": 24,
+   "eval_id": "2dba185fbd4b8437",
+   "seconds": 47.35,
+   "cached": false,
+   "n_dofs": 114381,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.00773,
+   "accepted": false
+  },
+  {
+   "i": 32,
+   "call": 31,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5895,
+     "r_top": 22.4564
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4651,
+       241.9932
+      ],
+      "b": [
+       0.8413,
+       0.5834,
+       241.9932
+      ],
+      "ra": 4.4001,
+      "rb": 4.4001
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.845,
+       173.3199
+      ],
+      "b": [
+       0.3078,
+       0.9127,
+       173.3199
+      ],
+      "ra": 4.9225,
+      "rb": 4.9225
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5864,
+       324.603
+      ],
+      "b": [
+       0.7179,
+       0.5382,
+       324.603
+      ],
+      "ra": 4.8699,
+      "rb": 4.8699
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.502,
+   "nominal": 33.89,
+   "n_trackable": 22,
+   "eval_id": "c511327518c4b1f4",
+   "seconds": 45.34,
+   "cached": false,
+   "n_dofs": 112983,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.00618,
+   "accepted": false
+  },
+  {
+   "i": 33,
+   "call": 32,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5062,
+     "r_top": 22.4385
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4557,
+       243.1211
+      ],
+      "b": [
+       0.8339,
+       0.5695,
+       243.1211
+      ],
+      "ra": 4.4046,
+      "rb": 4.4046
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8565,
+       171.3405
+      ],
+      "b": [
+       0.3079,
+       0.9247,
+       171.3405
+      ],
+      "ra": 4.9001,
+      "rb": 4.9001
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5895,
+       326.3424
+      ],
+      "b": [
+       0.717,
+       0.5413,
+       326.3424
+      ],
+      "ra": 4.8957,
+      "rb": 4.8957
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 19.354,
+   "nominal": 23.49,
+   "n_trackable": 21,
+   "eval_id": "7633f0b52e6fdf0f",
+   "seconds": 44.82,
+   "cached": false,
+   "n_dofs": 114249,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 34,
+   "call": 33,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6933,
+     "r_top": 22.5197
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4588,
+       239.4797
+      ],
+      "b": [
+       0.8311,
+       0.5741,
+       239.4797
+      ],
+      "ra": 4.3978,
+      "rb": 4.3978
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8455,
+       169.7803
+      ],
+      "b": [
+       0.3113,
+       0.9143,
+       169.7803
+      ],
+      "ra": 4.9245,
+      "rb": 4.9245
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5856,
+       326.7361
+      ],
+      "b": [
+       0.7152,
+       0.5369,
+       326.7361
+      ],
+      "ra": 4.8666,
+      "rb": 4.8666
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 38.964,
+   "nominal": 37.53,
+   "n_trackable": 25,
+   "eval_id": "238aa9ad9f079df0",
+   "seconds": 44.2,
+   "cached": false,
+   "n_dofs": 114897,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": true
+  },
+  {
+   "i": 35,
+   "call": 34,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6124,
+     "r_top": 22.3527
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4638,
+       236.7669
+      ],
+      "b": [
+       0.8227,
+       0.581,
+       236.7669
+      ],
+      "ra": 4.3428,
+      "rb": 4.3428
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8513,
+       170.0429
+      ],
+      "b": [
+       0.3085,
+       0.921,
+       170.0429
+      ],
+      "ra": 4.9452,
+      "rb": 4.9452
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5728,
+       326.8808
+      ],
+      "b": [
+       0.7148,
+       0.5243,
+       326.8808
+      ],
+      "ra": 4.7441,
+      "rb": 4.7441
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.251,
+   "nominal": 30.18,
+   "n_trackable": 23,
+   "eval_id": "1ff5390f8a1e6329",
+   "seconds": 45.39,
+   "cached": false,
+   "n_dofs": 115098,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.0075,
+   "accepted": false
+  },
+  {
+   "i": 36,
+   "call": 35,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7476,
+     "r_top": 22.5962
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4602,
+       239.7548
+      ],
+      "b": [
+       0.8414,
+       0.5769,
+       239.7548
+      ],
+      "ra": 4.3744,
+      "rb": 4.3744
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8415,
+       170.8887
+      ],
+      "b": [
+       0.3092,
+       0.909,
+       170.8887
+      ],
+      "ra": 4.9472,
+      "rb": 4.9472
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5889,
+       326.998
+      ],
+      "b": [
+       0.7177,
+       0.5406,
+       326.998
+      ],
+      "ra": 4.878,
+      "rb": 4.878
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 34.712,
+   "nominal": 37.31,
+   "n_trackable": 24,
+   "eval_id": "f416569196f3e26e",
+   "seconds": 47.28,
+   "cached": false,
+   "n_dofs": 115755,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.006,
+   "accepted": false
+  },
+  {
+   "i": 37,
+   "call": 36,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7524,
+     "r_top": 22.561
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4658,
+       242.1525
+      ],
+      "b": [
+       0.8349,
+       0.5836,
+       242.1525
+      ],
+      "ra": 4.4058,
+      "rb": 4.4058
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8459,
+       167.0774
+      ],
+      "b": [
+       0.308,
+       0.9139,
+       167.0774
+      ],
+      "ra": 4.964,
+      "rb": 4.964
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5844,
+       324.7115
+      ],
+      "b": [
+       0.7181,
+       0.5362,
+       324.7115
+      ],
+      "ra": 4.875,
+      "rb": 4.875
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.928,
+   "nominal": 27.34,
+   "n_trackable": 22,
+   "eval_id": "8dfe289b42690226",
+   "seconds": 53.48,
+   "cached": false,
+   "n_dofs": 115881,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 38,
+   "call": 37,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7204,
+     "r_top": 22.5176
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4634,
+       243.3292
+      ],
+      "b": [
+       0.8363,
+       0.5812,
+       243.3292
+      ],
+      "ra": 4.4155,
+      "rb": 4.4155
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8489,
+       171.0332
+      ],
+      "b": [
+       0.3143,
+       0.9189,
+       171.0332
+      ],
+      "ra": 4.9461,
+      "rb": 4.9461
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5852,
+       326.7684
+      ],
+      "b": [
+       0.7139,
+       0.5361,
+       326.7684
+      ],
+      "ra": 4.8592,
+      "rb": 4.8592
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 33.535,
+   "nominal": 35.36,
+   "n_trackable": 24,
+   "eval_id": "463b40535444f05a",
+   "seconds": 44.74,
+   "cached": false,
+   "n_dofs": 114333,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 39,
+   "call": 38,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5912,
+     "r_top": 22.5255
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4605,
+       238.564
+      ],
+      "b": [
+       0.8282,
+       0.574,
+       238.564
+      ],
+      "ra": 4.4073,
+      "rb": 4.4073
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8426,
+       168.8918
+      ],
+      "b": [
+       0.3087,
+       0.9097,
+       168.8918
+      ],
+      "ra": 4.9453,
+      "rb": 4.9453
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5874,
+       326.5622
+      ],
+      "b": [
+       0.7134,
+       0.539,
+       326.5622
+      ],
+      "ra": 4.863,
+      "rb": 4.863
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 29.666,
+   "nominal": 42.2,
+   "n_trackable": 24,
+   "eval_id": "6c4c09b7f304dcf3",
+   "seconds": 43.42,
+   "cached": false,
+   "n_dofs": 112125,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 40,
+   "call": 39,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7563,
+     "r_top": 22.4579
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4679,
+       239.892
+      ],
+      "b": [
+       0.8284,
+       0.5872,
+       239.892
+      ],
+      "ra": 4.4035,
+      "rb": 4.4035
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8432,
+       168.042
+      ],
+      "b": [
+       0.309,
+       0.9123,
+       168.042
+      ],
+      "ra": 4.9034,
+      "rb": 4.9034
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5833,
+       325.0766
+      ],
+      "b": [
+       0.7161,
+       0.5341,
+       325.0766
+      ],
+      "ra": 4.8704,
+      "rb": 4.8704
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 31.527,
+   "nominal": 33.81,
+   "n_trackable": 24,
+   "eval_id": "9137b87e8ebb2d43",
+   "seconds": 45.72,
+   "cached": false,
+   "n_dofs": 114123,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 41,
+   "call": 40,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5296,
+     "r_top": 22.5264
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4579,
+       236.8194
+      ],
+      "b": [
+       0.8336,
+       0.5707,
+       236.8194
+      ],
+      "ra": 4.3625,
+      "rb": 4.3625
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8466,
+       170.0618
+      ],
+      "b": [
+       0.31,
+       0.9137,
+       170.0618
+      ],
+      "ra": 4.9316,
+      "rb": 4.9316
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5854,
+       326.2944
+      ],
+      "b": [
+       0.7115,
+       0.5372,
+       326.2944
+      ],
+      "ra": 4.8854,
+      "rb": 4.8854
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 33.426,
+   "nominal": 40.5,
+   "n_trackable": 24,
+   "eval_id": "623a6a45beb688cd",
+   "seconds": 63.75,
+   "cached": false,
+   "n_dofs": 149241,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 42,
+   "call": 41,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6379,
+     "r_top": 22.5903
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4583,
+       239.1068
+      ],
+      "b": [
+       0.8298,
+       0.5709,
+       239.1068
+      ],
+      "ra": 4.3793,
+      "rb": 4.3793
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8425,
+       169.1472
+      ],
+      "b": [
+       0.3085,
+       0.9092,
+       169.1472
+      ],
+      "ra": 4.9536,
+      "rb": 4.9536
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.592,
+       324.4783
+      ],
+      "b": [
+       0.7143,
+       0.5436,
+       324.4783
+      ],
+      "ra": 4.8688,
+      "rb": 4.8688
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 28.368,
+   "nominal": 29.38,
+   "n_trackable": 22,
+   "eval_id": "ea75de71a77e2b0b",
+   "seconds": 51.07,
+   "cached": false,
+   "n_dofs": 113529,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 43,
+   "call": 42,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7049,
+     "r_top": 22.5608
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4604,
+       238.1823
+      ],
+      "b": [
+       0.8286,
+       0.5749,
+       238.1823
+      ],
+      "ra": 4.4039,
+      "rb": 4.4039
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8471,
+       170.0435
+      ],
+      "b": [
+       0.3117,
+       0.9158,
+       170.0435
+      ],
+      "ra": 4.9435,
+      "rb": 4.9435
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5913,
+       326.1188
+      ],
+      "b": [
+       0.708,
+       0.5412,
+       326.1188
+      ],
+      "ra": 4.8386,
+      "rb": 4.8386
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 32.421,
+   "nominal": 37.94,
+   "n_trackable": 24,
+   "eval_id": "12af0e7cf2e48806",
+   "seconds": 44.71,
+   "cached": false,
+   "n_dofs": 113820,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 44,
+   "call": 43,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.8698,
+     "r_top": 22.666
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4495,
+       237.9546
+      ],
+      "b": [
+       0.8314,
+       0.5622,
+       237.9546
+      ],
+      "ra": 4.3599,
+      "rb": 4.3599
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8462,
+       170.3777
+      ],
+      "b": [
+       0.312,
+       0.9151,
+       170.3777
+      ],
+      "ra": 4.9084,
+      "rb": 4.9084
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5798,
+       326.398
+      ],
+      "b": [
+       0.7164,
+       0.5319,
+       326.398
+      ],
+      "ra": 4.8858,
+      "rb": 4.8858
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 30.343,
+   "nominal": 34.8,
+   "n_trackable": 23,
+   "eval_id": "85da3f22975f6624",
+   "seconds": 47.27,
+   "cached": false,
+   "n_dofs": 113571,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 45,
+   "call": 44,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.5602,
+     "r_top": 22.5324
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4559,
+       238.9415
+      ],
+      "b": [
+       0.8271,
+       0.5676,
+       238.9415
+      ],
+      "ra": 4.4059,
+      "rb": 4.4059
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8465,
+       170.3218
+      ],
+      "b": [
+       0.3135,
+       0.9146,
+       170.3218
+      ],
+      "ra": 4.9,
+      "rb": 4.9
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.586,
+       321.9562
+      ],
+      "b": [
+       0.712,
+       0.5377,
+       321.9562
+      ],
+      "ra": 4.8544,
+      "rb": 4.8544
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 31.262,
+   "nominal": 35.57,
+   "n_trackable": 23,
+   "eval_id": "1b6d74d15601da47",
+   "seconds": 44.24,
+   "cached": false,
+   "n_dofs": 115512,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 46,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.8531,
+     "r_top": 22.5432
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4587,
+       244.3518
+      ],
+      "b": [
+       0.8287,
+       0.5755,
+       244.3518
+      ],
+      "ra": 4.3763,
+      "rb": 4.3763
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8453,
+       168.9582
+      ],
+      "b": [
+       0.3148,
+       0.9159,
+       168.9582
+      ],
+      "ra": 4.9222,
+      "rb": 4.9222
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.58,
+       325.9946
+      ],
+      "b": [
+       0.7131,
+       0.5307,
+       325.9946
+      ],
+      "ra": 4.8832,
+      "rb": 4.8832
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver process crashed (exit 3221225477)",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": null,
+   "seconds": null,
+   "cached": null,
+   "n_dofs": null,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 47,
+   "call": 45,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6368,
+     "r_top": 22.4258
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4552,
+       242.3374
+      ],
+      "b": [
+       0.8292,
+       0.5702,
+       242.3374
+      ],
+      "ra": 4.3543,
+      "rb": 4.3543
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8475,
+       168.9031
+      ],
+      "b": [
+       0.3064,
+       0.9158,
+       168.9031
+      ],
+      "ra": 4.9127,
+      "rb": 4.9127
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5844,
+       326.9661
+      ],
+      "b": [
+       0.7195,
+       0.536,
+       326.9661
+      ],
+      "ra": 4.8971,
+      "rb": 4.8971
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 25.502,
+   "nominal": 33.68,
+   "n_trackable": 23,
+   "eval_id": "075c89895fe6d776",
+   "seconds": 44.72,
+   "cached": false,
+   "n_dofs": 113706,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 48,
+   "call": null,
+   "charged": false,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.8036,
+     "r_top": 22.4048
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4588,
+       236.8049
+      ],
+      "b": [
+       0.8346,
+       0.5787,
+       236.8049
+      ],
+      "ra": 4.4004,
+      "rb": 4.4004
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8496,
+       169.5004
+      ],
+      "b": [
+       0.3013,
+       0.9183,
+       169.5004
+      ],
+      "ra": 4.9421,
+      "rb": 4.9421
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5918,
+       327.2022
+      ],
+      "b": [
+       0.7149,
+       0.5408,
+       327.2022
+      ],
+      "ra": 4.8727,
+      "rb": 4.8727
+     }
+    ]
+   },
+   "ok": false,
+   "reason": "solver process crashed (exit 3221226356)",
+   "dof": null,
+   "nominal": null,
+   "n_trackable": null,
+   "eval_id": null,
+   "seconds": null,
+   "cached": null,
+   "n_dofs": null,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 49,
+   "call": 46,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.7233,
+     "r_top": 22.4759
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4532,
+       242.7727
+      ],
+      "b": [
+       0.8294,
+       0.5681,
+       242.7727
+      ],
+      "ra": 4.4005,
+      "rb": 4.4005
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8432,
+       171.18
+      ],
+      "b": [
+       0.31,
+       0.9121,
+       171.18
+      ],
+      "ra": 4.9158,
+      "rb": 4.9158
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5899,
+       326.9226
+      ],
+      "b": [
+       0.7148,
+       0.5402,
+       326.9226
+      ],
+      "ra": 4.8905,
+      "rb": 4.8905
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 31.586,
+   "nominal": 34.81,
+   "n_trackable": 23,
+   "eval_id": "f8a831f634d3d5cf",
+   "seconds": 54.81,
+   "cached": false,
+   "n_dofs": 114660,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 50,
+   "call": 47,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6738,
+     "r_top": 22.7633
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4583,
+       239.9796
+      ],
+      "b": [
+       0.8375,
+       0.5694,
+       239.9796
+      ],
+      "ra": 4.4337,
+      "rb": 4.4337
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8508,
+       170.3967
+      ],
+      "b": [
+       0.3132,
+       0.9178,
+       170.3967
+      ],
+      "ra": 4.9251,
+      "rb": 4.9251
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5805,
+       324.7967
+      ],
+      "b": [
+       0.7239,
+       0.5356,
+       324.7967
+      ],
+      "ra": 4.8549,
+      "rb": 4.8549
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 33.126,
+   "nominal": 34.58,
+   "n_trackable": 24,
+   "eval_id": "4fe549a0ae000653",
+   "seconds": 47.79,
+   "cached": false,
+   "n_dofs": 117114,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  },
+  {
+   "i": 51,
+   "call": 48,
+   "charged": true,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 29.6779,
+     "r_top": 22.5463
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.4622,
+       238.9578
+      ],
+      "b": [
+       0.8181,
+       0.5752,
+       238.9578
+      ],
+      "ra": 4.3496,
+      "rb": 4.3496
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0,
+       0.8435,
+       170.0105
+      ],
+      "b": [
+       0.3123,
+       0.9119,
+       170.0105
+      ],
+      "ra": 4.9423,
+      "rb": 4.9423
+     },
+     {
+      "type": "rod",
+      "a": [
+       1.0,
+       0.5804,
+       328.6792
+      ],
+      "b": [
+       0.7166,
+       0.5326,
+       328.6792
+      ],
+      "ra": 4.8843,
+      "rb": 4.8843
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 31.918,
+   "nominal": 34.21,
+   "n_trackable": 23,
+   "eval_id": "83b3cdaa2e788c4d",
+   "seconds": 44.64,
+   "cached": false,
+   "n_dofs": 112638,
+   "failed_stage": null,
+   "n_prims": 3,
+   "kinds": [
+    "rod",
+    "rod",
+    "rod"
+   ],
+   "mode": "fixed3",
+   "phase": "climb",
+   "sigma": 0.005,
+   "accepted": false
+  }
+ ],
+ "wall_s": 4109.0
+}

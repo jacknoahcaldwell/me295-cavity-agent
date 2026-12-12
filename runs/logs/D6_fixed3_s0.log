@@ -1,0 +1,58 @@
+
+==== START 12-02 14:59:34 attempt 1
+[D6_fixed3_s0]  1/48 explore  prims=3 obj=8.101 best=8.101
+[D6_fixed3_s0]  2/48 explore  prims=3 obj=4.553 best=8.101
+[D6_fixed3_s0]  3/48 explore  prims=3 obj=9.868 best=9.868
+[D6_fixed3_s0]  4/48 explore  prims=3 obj=5.934 best=9.868
+[D6_fixed3_s0]  5/48 explore  prims=3 obj=20.539 best=20.539
+[D6_fixed3_s0]  6/48 explore  prims=3 obj=5.396 best=20.539
+[D6_fixed3_s0]  7/48 explore  prims=3 obj=3.728 best=20.539
+[D6_fixed3_s0]  7/48 explore  prims=3 obj=0.000 best=20.539  FAILED, not charged (1 of 20): solver: NgException('Meshing failed!')
+[D6_fixed3_s0]  8/48 explore  prims=3 obj=11.616 best=20.539
+[D6_fixed3_s0]  9/48 explore  prims=3 obj=5.614 best=20.539
+[D6_fixed3_s0] 10/48 explore  prims=3 obj=10.584 best=20.539
+[D6_fixed3_s0] 11/48 explore  prims=3 obj=9.573 best=20.539
+[D6_fixed3_s0] 12/48 explore  prims=3 obj=12.770 best=20.539
+[D6_fixed3_s0] 13/48 explore  prims=3 obj=4.004 best=20.539
+[D6_fixed3_s0] 14/48 explore  prims=3 obj=8.898 best=20.539
+[D6_fixed3_s0] 15/48 explore  prims=3 obj=3.809 best=20.539
+[D6_fixed3_s0] 16/48 explore  prims=3 obj=14.637 best=20.539
+[D6_fixed3_s0] 17/48 climb    prims=3 obj=11.533 best=20.539
+[D6_fixed3_s0] 18/48 climb    prims=3 obj=22.178 best=22.178
+   solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 18/48 climb    prims=3 obj=0.000 best=22.178  FAILED, not charged (2 of 20): solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 19/48 climb    prims=3 obj=17.260 best=22.178
+[D6_fixed3_s0] 20/48 climb    prims=3 obj=9.351 best=22.178
+[D6_fixed3_s0] 21/48 climb    prims=3 obj=26.789 best=26.789
+[D6_fixed3_s0] 22/48 climb    prims=3 obj=17.141 best=26.789
+   solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 22/48 climb    prims=3 obj=0.000 best=26.789  FAILED, not charged (3 of 20): solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 23/48 climb    prims=3 obj=14.857 best=26.789
+[D6_fixed3_s0] 24/48 climb    prims=3 obj=24.187 best=26.789
+[D6_fixed3_s0] 25/48 climb    prims=3 obj=33.163 best=33.163
+[D6_fixed3_s0] 26/48 climb    prims=3 obj=17.961 best=33.163
+[D6_fixed3_s0] 27/48 climb    prims=3 obj=18.364 best=33.163
+[D6_fixed3_s0] 28/48 climb    prims=3 obj=19.332 best=33.163
+[D6_fixed3_s0] 29/48 climb    prims=3 obj=21.763 best=33.163
+[D6_fixed3_s0] 30/48 climb    prims=3 obj=28.488 best=33.163
+[D6_fixed3_s0] 31/48 climb    prims=3 obj=16.447 best=33.163
+[D6_fixed3_s0] 32/48 climb    prims=3 obj=20.075 best=33.163
+[D6_fixed3_s0] 33/48 climb    prims=3 obj=21.533 best=33.163
+[D6_fixed3_s0] 34/48 climb    prims=3 obj=20.859 best=33.163
+[D6_fixed3_s0] 35/48 climb    prims=3 obj=32.512 best=33.163
+[D6_fixed3_s0] 36/48 climb    prims=3 obj=30.099 best=33.163
+[D6_fixed3_s0] 37/48 climb    prims=3 obj=18.401 best=33.163
+[D6_fixed3_s0] 38/48 climb    prims=3 obj=19.351 best=33.163
+   solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 38/48 climb    prims=3 obj=0.000 best=33.163  FAILED, not charged (4 of 20): solver process crashed (exit 3221225477)
+[D6_fixed3_s0] 39/48 climb    prims=3 obj=26.926 best=33.163
+[D6_fixed3_s0] 40/48 climb    prims=3 obj=34.940 best=34.940
+[D6_fixed3_s0] 41/48 climb    prims=3 obj=20.577 best=34.940
+[D6_fixed3_s0] 42/48 climb    prims=3 obj=16.928 best=34.940
+[D6_fixed3_s0] 43/48 climb    prims=3 obj=22.708 best=34.940
+[D6_fixed3_s0] 44/48 climb    prims=3 obj=21.961 best=34.940
+[D6_fixed3_s0] 45/48 climb    prims=3 obj=33.465 best=34.940
+[D6_fixed3_s0] 46/48 climb    prims=3 obj=18.905 best=34.940
+[D6_fixed3_s0] 47/48 climb    prims=3 obj=24.652 best=34.940
+[D6_fixed3_s0] 48/48 climb    prims=3 obj=27.599 best=34.940
+{"run_id": "D6_fixed3_s0", "best_dof": 34.94, "best_nominal": 38.5, "best_n_prims": 3, "n_failed": 0, "n_free_fails": 4, "wall_s": 9161.6}

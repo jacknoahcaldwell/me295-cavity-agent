@@ -1,0 +1,220 @@
+{
+ "run_id": "D4_bo_posts3_s3_agent_v2a",
+ "baseline": "D4_bo_posts3_s3",
+ "extra": 12,
+ "returncode": 0,
+ "wall_s": 2701.7,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "prompt_version": "v2",
+ "cost_usd": 2.6146632,
+ "usage": {
+  "input_tokens": 26,
+  "cache_creation_input_tokens": 115484,
+  "cache_read_input_tokens": 788236,
+  "output_tokens": 76652,
+  "output_tokens_details": {
+   "thinking_tokens": 65853
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 115484,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2231,
+    "cache_read_input_tokens": 107403,
+    "cache_creation_input_tokens": 8081,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 8081
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "parameter",
+  "diagnosis": "Baseline best 4ea6cd179456bd94 scores 36.53 (localizable_3d 0.3653). Precision is not the binding loss: precise_3d = 0.661 but ambiguous_3d = 0.548, so twins cap the score. The twin shares are same_height_ring 0.22 and other 0.297; the mirror classes are already broken (top-bottom 0.028, left-right 0.003). The spectrum is not the limit either: 31 modes in band, 30 windows, 26 tracked, 0 crowded, and the 4 dark windows are visible to some other pair. Only the port/apex end zones (0.00-0.08, 0.96-1.00) fall below 3 sigma. The barrel is thin (r 19.5-22.6 mm), so modes stay close to single-|m| patterns that are blind to rotation about the axis except where a pin breaks the symmetry. The worst height fifth is the middle one (0.284 vs 0.32-0.45), which holds the gap between bottom pin 0 (post_len 54.7) and top pin 2 (post_len 33.8) in the 97.7 mm barrel. The baseline BO stopped at the edge of its box (post_r 5.68 and 5.54 against a max of 6.0, post_len 54.7 against 60) and found it on its last call. 8 of its 20 calls failed: 5 mesh too large, each with a pin of radius <= 2.07 mm, and 3 Meshing failed. This round (b712f3dd455bc72a, 40.9): localizable_3d 0.409, ambiguous_3d 0.5162, middle fifth 0.46, second fifth 0.474, 28 of 31 windows tracked. same_height_ring only fell to 0.211 and other to 0.284. The top fifth dropped to 0.201 after pin 2 shortened to 26.7 mm. Pin 0 length (65.27) again sits at its upper bound (66). 1 of 12 calls failed.",
+  "targeted_deficiency": "symmetry_twins",
+  "rationale": "Parameter, not structural. Off-axis pins are the only symmetry breaker the kit can combine with a body: the harmonic and loft families build but silently drop features3d (n_offaxis_posts 0). The pinned frustum family was not exhausted, since its best sat on three bounds. So the family is kept and re-bounded around the discovered pin arrangement. Ends, angles and r_frac are fixed at the baseline best; only the barrel radii (narrow) and the six pin radii and lengths are free: 8 variables instead of 14, sized for 12 calls. Pin radii are allowed to 6.6 and lengths to 66 (pin 0) and 50 (pin 2), so the bottom and top pins can overlap in height and close the mid-height gap. The pin-radius floor is raised to 2.5 mm to stay clear of the thin-pin mesh failures. Free audits confirmed the corners print (shortest barrel 87.0 mm, up to 13.07 mL of pin metal). The 21.5/24.5 corner was unprintable (pins overlap), so r_bot was capped at 21 and r_top at 24. Result: 36.53 -> 40.9 from a longer, thicker pin 0 (65.27 mm, r 2.82) and thicker, shorter pins 1 and 2 (r 6.05 and 6.18), at the same total metal (6.13 vs 6.15 mL). The gain came from mid-height coverage and two more tracked windows, not from more metal.",
+  "template": {
+   "family": "frustum",
+   "params": {
+    "r_bot": "$r_bot",
+    "r_top": "$r_top"
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.7599,
+     "angle_deg": 346.6629,
+     "post_r": "$pr0",
+     "post_len": "$pl0"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.0857,
+     "angle_deg": 87.5681,
+     "post_r": "$pr1",
+     "post_len": "$pl1"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.5974,
+     "angle_deg": 163.0594,
+     "post_r": "$pr2",
+     "post_len": "$pl2"
+    }
+   ]
+  },
+  "bounds": {
+   "r_bot": [
+    19,
+    21
+   ],
+   "r_top": [
+    21,
+    24
+   ],
+   "pr0": [
+    2.5,
+    3.8
+   ],
+   "pl0": [
+    45,
+    66
+   ],
+   "pr1": [
+    5,
+    6.6
+   ],
+   "pl1": [
+    14,
+    28
+   ],
+   "pr2": [
+    4.8,
+    6.6
+   ],
+   "pl2": [
+    26,
+    50
+   ]
+  },
+  "binding_constraint": "Twin ambiguity (ambiguous_3d 0.548 vs precise_3d 0.661), mainly rotation (same-height ring) twins of a thin, nearly axisymmetric barrel. Within the baseline template, the pin-size bounds (post_r <= 6, post_len <= 60) at which its best sat. Pin 0 length is again at its new bound (65.27 of 66).",
+  "proposed_relaxation": null,
+  "best_eval_id": "b712f3dd455bc72a",
+  "expected_effect": "Expected: ambiguous_3d and the same_height_ring share fall, and the middle height fifth rises, as pin coverage closes the mid-height gap; fewer failed calls. Observed: the middle fifth rose 0.284 -> 0.46, ambiguous_3d fell 0.548 -> 0.5162, tracked windows rose 26 -> 28, and localizable_3d rose 0.3653 -> 0.409 (objective 40.9). Failed calls fell from 8 of 20 to 1 of 12. same_height_ring moved only 0.22 -> 0.211 and the top fifth fell to 0.201. The next step is to lengthen pin 0 beyond 66 mm (the barrel is 95.9 mm) and restore pin-2 coverage of the top fifth."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "solver_calls_used": 12,
+ "agent_best": {
+  "eval_id": "b712f3dd455bc72a",
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 20.431,
+    "r_top": 22.01
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.7599,
+     "angle_deg": 346.6629,
+     "post_r": 2.8243,
+     "post_len": 65.2727
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.0857,
+     "angle_deg": 87.5681,
+     "post_r": 6.0533,
+     "post_len": 15.4477
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.5974,
+     "angle_deg": 163.0594,
+     "post_r": 6.1825,
+     "post_len": 26.7154
+    }
+   ]
+  },
+  "ok": true,
+  "dof": 40.9,
+  "n_resolvable": 18,
+  "via": "optimize"
+ },
+ "baseline_best_dof": 36.53,
+ "control_best_dof": 32.58,
+ "control_best": {
+  "i": 11,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 20.4577,
+    "r_top": 25.6665
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6117,
+     "angle_deg": 201.0447,
+     "post_r": 5.1715,
+     "post_len": 54.8821
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6643,
+     "angle_deg": 13.7368,
+     "post_r": 5.271,
+     "post_len": 15.4275
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.6336,
+     "angle_deg": 83.4148,
+     "post_r": 2.7976,
+     "post_len": 14.6644
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 32.58,
+  "n_resolvable": 16,
+  "n_trackable": 26,
+  "eval_id": "ecbd0b56dddf2521",
+  "seconds": 267.86,
+  "cached": false,
+  "lengthscale": 0.27,
+  "noise": 0.0001,
+  "ei_max": 0.04191391760543778,
+  "mode": "ei"
+ }
+}

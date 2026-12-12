@@ -35,7 +35,7 @@ def feasible(spec, brief):
     b = BRIEFS[brief]
     try:
         vol = brief_volume(spec, brief)
-        prof, posts, info, issues = solid3d.audit(spec, vol)
+        prof, posts, info, issues = solid3d.audit(spec, vol, rules=b.get("print_rules"))
     except (ValueError, KeyError, TypeError):
         return False
     if b.get("max_length_mm") and info["length_mm"] > b["max_length_mm"]:
@@ -88,7 +88,7 @@ _CHILD = ("import json,sys; from pathlib import Path; from cavity.evaluate impor
 EVAL_TIMEOUT_S = 20 * 60     # normal solves take 1-9 min; a looping mesher is killed and scored as failed
 
 
-def evaluate_isolated(spec, brief, log, run_id, fn=None):
+def evaluate_isolated(spec, brief, log, run_id, fn=None, timeout_s=None):
     """evaluate() in a child process: a native mesher crash (e.g. Netgen heap corruption, 0xC0000374,
     which killed D1's multi-family arm on s1 twice) or a mesher stuck in a loop (D2 bo s1, 11-16)
     kills only the child and is scored as a failed evaluation instead of killing or hanging the run.
@@ -101,13 +101,14 @@ def evaluate_isolated(spec, brief, log, run_id, fn=None):
     arg = json.dumps(dict(spec=spec, brief=brief, log=str(log), tag=run_id))
     p = subprocess.Popen([sys.executable, "-c", _CHILD, arg], cwd=REPO, stdout=subprocess.PIPE,
                          stderr=subprocess.PIPE, text=True)
+    limit = timeout_s or EVAL_TIMEOUT_S
     try:
-        out, _ = p.communicate(timeout=EVAL_TIMEOUT_S)
+        out, _ = p.communicate(timeout=limit)
         reason = "solver process crashed (exit %d)" % p.returncode
     except subprocess.TimeoutExpired:
         subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)  # venv shim + interpreter
         p.communicate()
-        out, reason = "", "solver timed out after %d min (killed)" % (EVAL_TIMEOUT_S // 60)
+        out, reason = "", "solver timed out after %d min (killed)" % (limit // 60)
     for line in reversed(out.splitlines()):
         if line.startswith("@@RESULT@@"):
             return json.loads(line[len("@@RESULT@@"):])

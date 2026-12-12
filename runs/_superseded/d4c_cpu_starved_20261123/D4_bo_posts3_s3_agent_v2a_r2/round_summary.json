@@ -1,0 +1,74 @@
+{
+ "run_id": "D4_bo_posts3_s3_agent_v2a_r2",
+ "baseline": "D4_bo_posts3_s3",
+ "extra": 12,
+ "returncode": 1,
+ "wall_s": 11001.9,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "prompt_version": "v2",
+ "cost_usd": null,
+ "usage": null,
+ "num_turns": null,
+ "result_subtype": null,
+ "decision": null,
+ "validator": {
+  "verdict": "FAIL",
+  "errors": [
+   "no structured output"
+  ]
+ },
+ "solver_calls_used": 12,
+ "agent_best": null,
+ "baseline_best_dof": 36.53,
+ "control_best_dof": 0.0,
+ "control_best": {
+  "i": 1,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 18.5604,
+    "r_top": 25.6587
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6346,
+     "angle_deg": 243.5742,
+     "post_r": 2.3137,
+     "post_len": 57.7246
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.5008,
+     "angle_deg": 155.962,
+     "post_r": 5.7023,
+     "post_len": 28.465
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.9671,
+     "angle_deg": 111.1332,
+     "post_r": 5.6806,
+     "post_len": 34.6919
+    }
+   ]
+  },
+  "ok": false,
+  "reason": "solver timed out after 20 min (killed)",
+  "dof": null,
+  "n_resolvable": null,
+  "n_trackable": null,
+  "eval_id": null,
+  "seconds": null,
+  "cached": null,
+  "lengthscale": 0.4,
+  "noise": 0.0001,
+  "ei_max": 0.05212019590596734,
+  "mode": "ei"
+ }
+}

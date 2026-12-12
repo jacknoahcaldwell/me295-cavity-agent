@@ -1,0 +1,200 @@
+
+==== START 12-07 03:44:07 attempt 1
+   drew tube (radius x2, dimple) + 3 bump, 2 rod, 2 plate  (17 print checks, 105 s)
+[F1_rand_s5]  1/120 explore obj=23.408 best=23.408  tube (radius x2, dimple) + 3 bump, 2 rod, 2 plate
+   drew tube (radius x2, lobes m3) + 2 rod, 1 bump  (7 print checks, 69 s)
+[F1_rand_s5]  2/120 explore obj=19.024 best=23.408  tube (radius x2, lobes m3) + 2 rod, 1 bump
+   drew tube (bent x4) + 1 rod, 1 bump, 3 plate  (14 print checks, 101 s)
+[F1_rand_s5]  3/120 explore obj=14.620 best=23.408  tube (bent x4) + 1 rod, 1 bump, 3 plate
+   drew tube (radius x2) + 1 plate, 1 rod, 1 bump  (6 print checks, 35 s)
+[F1_rand_s5]  4/120 explore obj=10.876 best=23.408  tube (radius x2) + 1 plate, 1 rod, 1 bump
+   drew tube (bent x4, radius x3) + 2 plate, plate x6, 2 bump  (18 print checks, 155 s)
+[F1_rand_s5]  5/120 explore obj=1.754 best=23.408  tube (bent x4, radius x3) + 2 plate, plate x6, 2 bump
+   drew tube (bent x2, radius x4) + 3 rod, rod x2, 1 plate  (10 print checks, 79 s)
+[F1_rand_s5]  6/120 explore obj=17.366 best=23.408  tube (bent x2, radius x4) + 3 rod, rod x2, 1 plate
+   drew tube (bent x3, radius x2) + 1 rod  (3 print checks, 32 s)
+[F1_rand_s5]  7/120 explore obj=0.497 best=23.408  tube (bent x3, radius x2) + 1 rod
+   drew tube (radius x2, lobes m4, dimple) + 3 bump, 2 plate, 1 rod  (12 print checks, 75 s)
+[F1_rand_s5]  8/120 explore obj=9.890 best=23.408  tube (radius x2, lobes m4, dimple) + 3 bump, 2 plate, 1 rod
+   drew tube (bent x3, radius x2, lobes m5, lobes m2) + 4 rod, 2 plate, rod x3, 1 bump  (14 print checks, 191 s)
+[F1_rand_s5]  8/120 explore obj=0.000 best=23.408  tube (bent x3, radius x2, lobes m5, lobes m2) + 4 rod, 2 pla  FAILED, not charged (1 of 30): solver timed out after 40 min (killed)
+   drew tube (bent x2, lobes m1) + 2 bump, 2 rod, 1 plate  (15 print checks, 165 s)
+[F1_rand_s5]  9/120 explore obj=30.661 best=30.661  tube (bent x2, lobes m1) + 2 bump, 2 rod, 1 plate
+   drew tube (radius x4) + 2 bump, 3 rod, 2 plate  (9 print checks, 57 s)
+[F1_rand_s5] 10/120 explore obj=14.692 best=30.661  tube (radius x4) + 2 bump, 3 rod, 2 plate
+   drew tube (bent x4, ribs n6) + 2 plate, 1 rod, 1 bump  (9 print checks, 60 s)
+[F1_rand_s5] 11/120 explore obj=6.414 best=30.661  tube (bent x4, ribs n6) + 2 plate, 1 rod, 1 bump
+   drew tube (radius x4, dimple) + 3 rod  (5 print checks, 37 s)
+[F1_rand_s5] 12/120 explore obj=4.816 best=30.661  tube (radius x4, dimple) + 3 rod
+   drew tube (bent x4, radius x2, ribs n5, lobes m2) + 1 rod, rod x2  (3 print checks, 26 s)
+[F1_rand_s5] 13/120 explore obj=19.727 best=30.661  tube (bent x4, radius x2, ribs n5, lobes m2) + 1 rod, rod x2
+   drew tube (radius x4, lobes m2) + 1 rod, 2 plate  (6 print checks, 58 s)
+[F1_rand_s5] 14/120 explore obj=33.101 best=33.101  tube (radius x4, lobes m2) + 1 rod, 2 plate
+   drew tube (radius x3) + 2 rod, bump x3  (10 print checks, 61 s)
+[F1_rand_s5] 15/120 explore obj=6.545 best=33.101  tube (radius x3) + 2 rod, bump x3
+   drew tube (bent x4, ribs n5, ribs n5, ribs n2) + 2 rod, 2 bump, rod x5  (13 print checks, 126 s)
+[F1_rand_s5] 15/120 explore obj=0.000 best=33.101  tube (bent x4, ribs n5, ribs n5, ribs n2) + 2 rod, 2 bump, r  FAILED, not charged (2 of 30): solver timed out after 40 min (killed)
+   drew tube (round, straight) + bump x3, 1 rod, 1 bump, plate x4  (7 print checks, 29 s)
+[F1_rand_s5] 16/120 explore obj=15.418 best=33.101  tube (round, straight) + bump x3, 1 rod, 1 bump, plate x4
+   drew tube (bent x2, radius x4, lobes m5, lobes m5) + 2 rod, 1 bump, rod x2  (7 print checks, 45 s)
+[F1_rand_s5] 16/120 explore obj=0.000 best=33.101  tube (bent x2, radius x4, lobes m5, lobes m5) + 2 rod, 1 bum  FAILED, not charged (3 of 30): solver timed out after 40 min (killed)
+   drew grid 5x12 + 2 rod, 3 bump, 3 plate  (23 print checks, 219 s)
+[F1_rand_s5] 17/120 explore obj=15.724 best=33.101  grid 5x12 + 2 rod, 3 bump, 3 plate
+   drew tube (radius x4) + 2 rod, 1 bump, rod x4  (7 print checks, 44 s)
+[F1_rand_s5] 18/120 explore obj=7.819 best=33.101  tube (radius x4) + 2 rod, 1 bump, rod x4
+   drew tube (round, straight) + 2 bump, 2 plate, 2 rod  (21 print checks, 115 s)
+[F1_rand_s5] 19/120 explore obj=16.341 best=33.101  tube (round, straight) + 2 bump, 2 plate, 2 rod
+   drew tube (bent x4, radius x2, lobes m2) + 2 plate, 1 bump  (5 print checks, 41 s)
+[F1_rand_s5] 20/120 explore obj=15.881 best=33.101  tube (bent x4, radius x2, lobes m2) + 2 plate, 1 bump
+   drew tube (radius x4) + 3 plate, 3 rod, 1 bump  (8 print checks, 53 s)
+[F1_rand_s5] 21/120 explore obj=11.516 best=33.101  tube (radius x4) + 3 plate, 3 rod, 1 bump
+   drew tube (lobes m1) + 2 rod, 1 plate  (18 print checks, 120 s)
+[F1_rand_s5] 22/120 explore obj=21.035 best=33.101  tube (lobes m1) + 2 rod, 1 plate
+   drew grid 7x12 + 3 plate, 3 rod, 1 bump  (12 print checks, 57 s)
+[F1_rand_s5] 23/120 explore obj=20.590 best=33.101  grid 7x12 + 3 plate, 3 rod, 1 bump
+   drew tube (bent x2, radius x4, lobes m3) + 1 plate, 2 bump, 3 rod, bump x6  (11 print checks, 87 s)
+[F1_rand_s5] 24/120 explore obj=19.248 best=33.101  tube (bent x2, radius x4, lobes m3) + 1 plate, 2 bump, 3 rod
+   drew tube (round, straight) + 1 bump  (3 print checks, 13 s)
+[F1_rand_s5] 25/120 explore obj=0.000 best=33.101  tube (round, straight) + 1 bump
+   drew tube (bent x2, radius x2) + 1 plate, 3 rod, bump x2, rod x3  (14 print checks, 80 s)
+[F1_rand_s5] 26/120 explore obj=10.614 best=33.101  tube (bent x2, radius x2) + 1 plate, 3 rod, bump x2, rod x3
+   drew tube (bent x3, radius x3, dimple) + 1 bump, 1 rod, 1 plate  (7 print checks, 28 s)
+[F1_rand_s5] 27/120 explore obj=6.303 best=33.101  tube (bent x3, radius x3, dimple) + 1 bump, 1 rod, 1 plate
+   drew tube (radius x2) + 2 bump, 3 plate, 3 rod  (26 print checks, 158 s)
+[F1_rand_s5] 28/120 explore obj=19.422 best=33.101  tube (radius x2) + 2 bump, 3 plate, 3 rod
+   drew tube (bent x3, lobes m4) + 2 bump, 2 plate, 2 rod  (15 print checks, 94 s)
+[F1_rand_s5] 29/120 explore obj=30.184 best=33.101  tube (bent x3, lobes m4) + 2 bump, 2 plate, 2 rod
+   drew tube (bent x2, lobes m2, lobes m1) + 3 rod, 2 plate  (8 print checks, 54 s)
+[F1_rand_s5] 30/120 explore obj=11.697 best=33.101  tube (bent x2, lobes m2, lobes m1) + 3 rod, 2 plate
+   drew tube (radius x4, lobes m5, lobes m2) + 1 plate  (3 print checks, 22 s)
+[F1_rand_s5] 31/120 explore obj=4.167 best=33.101  tube (radius x4, lobes m5, lobes m2) + 1 plate
+   drew tube (bent x2, lobes m1, ribs n2, dimple) + 2 bump  (6 print checks, 40 s)
+[F1_rand_s5] 32/120 explore obj=7.986 best=33.101  tube (bent x2, lobes m1, ribs n2, dimple) + 2 bump
+   drew tube (bent x4, radius x3, ribs n5) + 2 bump, 2 plate, 1 rod, plate x2  (10 print checks, 60 s)
+[F1_rand_s5] 33/120 explore obj=19.454 best=33.101  tube (bent x4, radius x3, ribs n5) + 2 bump, 2 plate, 1 rod,
+   drew tube (bent x2, lobes m5, ribs n5) + 2 rod, 3 bump  (17 print checks, 73 s)
+[F1_rand_s5] 34/120 explore obj=8.446 best=33.101  tube (bent x2, lobes m5, ribs n5) + 2 rod, 3 bump
+   drew tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump, 1 plate, rod x2  (9 print checks, 55 s)
+[F1_rand_s5] 35/120 explore obj=39.694 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+   drew tube (bent x3, ribs n4, ribs n3) + 2 rod  (7 print checks, 27 s)
+[F1_rand_s5] 36/120 explore obj=3.713 best=39.694  tube (bent x3, ribs n4, ribs n3) + 2 rod
+   drew tube (radius x3) + 3 rod, bump x3, 2 bump  (10 print checks, 38 s)
+[F1_rand_s5] 37/120 explore obj=6.144 best=39.694  tube (radius x3) + 3 rod, bump x3, 2 bump
+   drew grid 8x12 + 1 bump, 1 rod, 1 plate  (8 print checks, 43 s)
+[F1_rand_s5] 38/120 explore obj=8.569 best=39.694  grid 8x12 + 1 bump, 1 rod, 1 plate
+   drew tube (bent x4, radius x2, dimple, dimple, lobes m5) + 1 rod, bump x5  (9 print checks, 45 s)
+[F1_rand_s5] 39/120 explore obj=11.127 best=39.694  tube (bent x4, radius x2, dimple, dimple, lobes m5) + 1 rod,
+   drew tube (radius x2) + 3 bump, 1 rod  (29 print checks, 95 s)
+[F1_rand_s5] 40/120 explore obj=0.063 best=39.694  tube (radius x2) + 3 bump, 1 rod
+[F1_rand_s5] 41/120 climb   obj=16.789 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 41/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (4 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 42/120 climb   obj=18.826 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 43/120 climb   obj=28.308 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 44/120 climb   obj=21.418 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 45/120 climb   obj=31.938 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 45/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (5 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 45/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (6 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 45/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (7 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 46/120 climb   obj=38.012 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 46/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (8 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 47/120 climb   obj=30.430 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 48/120 climb   obj=25.301 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 48/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (9 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 48/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (10 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 48/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (11 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 49/120 climb   obj=24.816 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 50/120 climb   obj=35.784 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 50/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (12 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 51/120 climb   obj=35.675 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 52/120 climb   obj=26.129 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 53/120 climb   obj=33.699 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 53/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (13 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 53/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (14 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 54/120 climb   obj=31.864 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 55/120 climb   obj=26.707 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 56/120 climb   obj=27.459 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 57/120 climb   obj=26.071 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 58/120 climb   obj=27.892 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 59/120 climb   obj=35.977 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 59/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (15 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 60/120 climb   obj=22.434 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 61/120 climb   obj=19.706 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 62/120 climb   obj=30.727 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 63/120 climb   obj=31.336 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 63/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (16 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 64/120 climb   obj=35.411 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 64/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (17 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 65/120 climb   obj=29.436 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 66/120 climb   obj=34.731 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 67/120 climb   obj=28.885 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 67/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (18 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 67/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (19 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 68/120 climb   obj=27.876 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 69/120 climb   obj=24.953 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 70/120 climb   obj=30.277 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 71/120 climb   obj=33.259 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 72/120 climb   obj=27.877 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 73/120 climb   obj=25.133 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 74/120 climb   obj=33.915 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 75/120 climb   obj=34.663 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 76/120 climb   obj=32.277 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 77/120 climb   obj=32.643 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 78/120 climb   obj=24.383 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 79/120 climb   obj=13.919 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 79/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (20 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+   waiting for memory: 10.0 GB free, 10 GB wanted
+[F1_rand_s5] 80/120 climb   obj=24.371 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 81/120 climb   obj=28.706 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 81/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (21 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 81/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (22 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 82/120 climb   obj=29.821 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 83/120 climb   obj=32.407 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 84/120 climb   obj=29.407 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 85/120 climb   obj=33.231 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 86/120 climb   obj=22.604 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 87/120 climb   obj=33.166 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 87/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (23 of 30): solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 88/120 climb   obj=25.536 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 89/120 climb   obj=30.281 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 89/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (24 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 90/120 climb   obj=28.823 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 91/120 climb   obj=27.289 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 92/120 climb   obj=24.607 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 93/120 climb   obj=23.122 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 93/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (25 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 94/120 climb   obj=29.433 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 94/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (26 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 95/120 climb   obj=29.781 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 96/120 climb   obj=26.648 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 97/120 climb   obj=18.304 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 98/120 climb   obj=28.672 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 98/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (27 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 99/120 climb   obj=35.593 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 99/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (28 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 100/120 climb   obj=32.018 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 101/120 climb   obj=26.188 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 101/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (29 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 102/120 climb   obj=22.513 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 102/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED, not charged (30 of 30): solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 103/120 climb   obj=21.377 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 104/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED: solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 105/120 climb   obj=22.304 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 106/120 climb   obj=25.557 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 107/120 climb   obj=22.918 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 108/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED: solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 109/120 climb   obj=37.418 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 110/120 climb   obj=37.812 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 111/120 climb   obj=30.502 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 112/120 climb   obj=30.274 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 113/120 climb   obj=26.619 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 114/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED: solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 115/120 climb   obj=38.267 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 116/120 climb   obj=29.779 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+   waiting for memory: 9.2 GB free, 10 GB wanted
+[F1_rand_s5] 117/120 climb   obj=30.975 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+[F1_rand_s5] 118/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED: solver: no mesh after 5 samplings of the body: RuntimeError('Standard_
+[F1_rand_s5] 119/120 climb   obj=0.000 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump  FAILED: solver: no mesh after 5 samplings of the body: GeometryError('the geom
+[F1_rand_s5] 120/120 climb   obj=31.774 best=39.694  tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump
+   0b48fc719ebff6d1 (39.7): copies [35.5, 'failed', 36.2, 27.9, 23.6, 'failed']
+wrote C:\Users\Navatar\Desktop\CaldueRes\vna\ME295\SweepProject\me295-d4\freeform\results\gallery\F1_rand_s5\gallery.md (1 concepts)
+{"run_id": "F1_rand_s5", "best": 39.694, "nominal": 44.38, "structure": "tube (bent x2, radius x2, lobes m4, ribs n2) + 2 rod, 2 bump, 1 plate, rod x2", "failed": 5, "uncharged": 30, "wall_s": 38049.9}

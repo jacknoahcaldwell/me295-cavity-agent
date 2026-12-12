@@ -1,0 +1,113 @@
+{
+ "run_id": "D4_bo_posts3_s2_agent_v2a_r2",
+ "baseline": "D4_bo_posts3_s2",
+ "extra": 12,
+ "returncode": 1,
+ "wall_s": 11092.5,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "prompt_version": "v2",
+ "cost_usd": null,
+ "usage": null,
+ "num_turns": null,
+ "result_subtype": null,
+ "decision": null,
+ "validator": {
+  "verdict": "FAIL",
+  "errors": [
+   "no structured output"
+  ]
+ },
+ "solver_calls_used": 12,
+ "agent_best": {
+  "eval_id": "1d88252bcedc6d8d",
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 20.19,
+    "r_top": 20.19
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.3568,
+     "angle_deg": 278.5,
+     "post_r": 6.9066,
+     "post_len": 60.4926
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.3568,
+     "angle_deg": 20.6,
+     "post_r": 6.9066,
+     "post_len": 39.0708
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.3568,
+     "angle_deg": 146.2,
+     "post_r": 6.9066,
+     "post_len": 51.3179
+    }
+   ]
+  },
+  "ok": true,
+  "dof": 30.44,
+  "n_resolvable": 19,
+  "via": "optimize"
+ },
+ "baseline_best_dof": 42.34,
+ "control_best_dof": 28.64,
+ "control_best": {
+  "i": 9,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 26.4227,
+    "r_top": 18.9652
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.7066,
+     "angle_deg": 298.6133,
+     "post_r": 5.843,
+     "post_len": 27.4331
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.4535,
+     "angle_deg": 17.3033,
+     "post_r": 3.5178,
+     "post_len": 8.809
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.5177,
+     "angle_deg": 102.3125,
+     "post_r": 5.8577,
+     "post_len": 38.4876
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 28.64,
+  "n_resolvable": 16,
+  "n_trackable": 21,
+  "eval_id": "104040004a139dfe",
+  "seconds": 917.74,
+  "cached": true,
+  "lengthscale": 0.08,
+  "noise": 0.0001,
+  "ei_max": 0.2036627787721791,
+  "mode": "ei"
+ }
+}

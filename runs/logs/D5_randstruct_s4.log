@@ -1,0 +1,51 @@
+
+==== START 12-01 16:50:24 attempt 1
+[D5_randstruct_s4]  1/48 explore   pins=3 obj=25.600 best=25.600
+[D5_randstruct_s4]  2/48 explore   pins=6 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4]  3/48 explore   pins=5 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 375888 unknowns >
+[D5_randstruct_s4]  4/48 explore   pins=5 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4]  5/48 explore   pins=6 obj=25.270 best=25.600
+[D5_randstruct_s4]  6/48 explore   pins=2 obj=20.860 best=25.600
+[D5_randstruct_s4]  7/48 explore   pins=3 obj=11.990 best=25.600
+[D5_randstruct_s4]  8/48 explore   pins=6 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4]  9/48 explore   pins=1 obj=0.800 best=25.600
+[D5_randstruct_s4] 10/48 explore   pins=3 obj=14.370 best=25.600
+[D5_randstruct_s4] 11/48 explore   pins=2 obj=0.000 best=25.600  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 12/48 explore   pins=6 obj=0.000 best=25.600  FAILED: solver: ValueError('mesh too large for this machine: 529218 unknowns >
+[D5_randstruct_s4] 13/48 explore   pins=4 obj=26.460 best=26.460
+[D5_randstruct_s4] 14/48 explore   pins=3 obj=0.000 best=26.460  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 15/48 explore   pins=4 obj=24.080 best=26.460
+[D5_randstruct_s4] 16/48 explore   pins=2 obj=0.000 best=26.460  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 17/48 climb     pins=4 obj=18.270 best=26.460
+[D5_randstruct_s4] 18/48 climb     pins=4 obj=21.200 best=26.460
+[D5_randstruct_s4] 19/48 climb     pins=4 obj=20.810 best=26.460
+[D5_randstruct_s4] 20/48 climb     pins=4 obj=0.000 best=26.460  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 21/48 climb     pins=4 obj=22.760 best=26.460
+[D5_randstruct_s4] 22/48 climb     pins=4 obj=0.000 best=26.460  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 23/48 climb     pins=4 obj=0.000 best=26.460  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 24/48 climb     pins=4 obj=24.020 best=26.460
+[D5_randstruct_s4] 25/48 climb     pins=4 obj=28.630 best=28.630
+[D5_randstruct_s4] 26/48 climb     pins=4 obj=0.000 best=28.630  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 27/48 climb     pins=4 obj=18.770 best=28.630
+[D5_randstruct_s4] 28/48 climb     pins=4 obj=28.620 best=28.630
+[D5_randstruct_s4] 29/48 climb     pins=4 obj=21.690 best=28.630
+[D5_randstruct_s4] 30/48 climb     pins=4 obj=0.000 best=28.630  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 31/48 climb     pins=4 obj=24.030 best=28.630
+[D5_randstruct_s4] 32/48 climb     pins=4 obj=22.190 best=28.630
+[D5_randstruct_s4] 33/48 climb     pins=4 obj=24.990 best=28.630
+[D5_randstruct_s4] 34/48 climb     pins=4 obj=0.000 best=28.630  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 35/48 climb     pins=4 obj=19.970 best=28.630
+[D5_randstruct_s4] 36/48 climb     pins=4 obj=26.140 best=28.630
+[D5_randstruct_s4] 37/48 climb     pins=4 obj=0.000 best=28.630  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 38/48 climb     pins=4 obj=29.530 best=29.530
+[D5_randstruct_s4] 39/48 climb     pins=4 obj=19.780 best=29.530
+[D5_randstruct_s4] 40/48 climb     pins=4 obj=20.380 best=29.530
+[D5_randstruct_s4] 41/48 climb     pins=4 obj=0.000 best=29.530  FAILED: solver: NgException('Meshing failed!')
+[D5_randstruct_s4] 42/48 climb     pins=4 obj=32.010 best=32.010
+[D5_randstruct_s4] 43/48 climb     pins=4 obj=18.400 best=32.010
+[D5_randstruct_s4] 44/48 climb     pins=4 obj=31.930 best=32.010
+[D5_randstruct_s4] 45/48 climb     pins=4 obj=26.870 best=32.010
+[D5_randstruct_s4] 46/48 climb     pins=4 obj=18.620 best=32.010
+[D5_randstruct_s4] 47/48 climb     pins=4 obj=24.550 best=32.010
+[D5_randstruct_s4] 48/48 climb     pins=4 obj=23.260 best=32.010
+{"run_id": "D5_randstruct_s4", "best_dof": 32.01, "best_n_pins": 4, "n_failed": 16, "wall_s": 13285.5}

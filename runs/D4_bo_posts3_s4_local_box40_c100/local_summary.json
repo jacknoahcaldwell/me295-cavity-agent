@@ -1,0 +1,149 @@
+{
+ "run_id": "D4_bo_posts3_s4_local_box40_c100",
+ "baseline": "D4_bo_posts3_s4",
+ "method": "box",
+ "tag": "box40",
+ "seed": 100,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 36.1,
+ "best_dof": 42.74,
+ "best": {
+  "i": 5,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 23.5032,
+    "r_top": 22.4673
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6436,
+     "angle_deg": 33.868,
+     "post_r": 5.5143,
+     "post_len": 20.8304
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.3161,
+     "angle_deg": 285.6635,
+     "post_r": 3.7436,
+     "post_len": 47.0713
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.5892,
+     "angle_deg": 116.1758,
+     "post_r": 4.2131,
+     "post_len": 37.9153
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 42.74,
+  "n_resolvable": 16,
+  "n_trackable": 26,
+  "eval_id": "4725e44cb5517ab7",
+  "seconds": 423.01,
+  "cached": false,
+  "mode": "random"
+ },
+ "best_so_far": [
+  14.31,
+  20.4,
+  37.21,
+  37.21,
+  42.74,
+  42.74,
+  42.74,
+  42.74,
+  42.74,
+  42.74,
+  42.74,
+  42.74
+ ],
+ "n_failed": 1,
+ "wall_s": 2122.5,
+ "width": 0.4,
+ "free": [
+  "r_bot",
+  "r_top",
+  "rf0",
+  "th0",
+  "pr0",
+  "pl0",
+  "rf1",
+  "th1",
+  "pr1",
+  "pl1",
+  "rf2",
+  "th2",
+  "pr2",
+  "pl2"
+ ],
+ "n_free": 14,
+ "n_total": 14,
+ "bounds": {
+  "r_bot": [
+   21.061333,
+   29.861333
+  ],
+  "r_top": [
+   19.866261,
+   28.666261
+  ],
+  "rf0": [
+   0.403455,
+   0.803455
+  ],
+  "th0": [
+   25.827018,
+   169.827018
+  ],
+  "pr0": [
+   4.2,
+   6.0
+  ],
+  "pl0": [
+   14.391901,
+   36.391901
+  ],
+  "rf1": [
+   0.0,
+   0.4
+  ],
+  "th1": [
+   216.0,
+   360.0
+  ],
+  "pr1": [
+   2.350089,
+   4.150089
+  ],
+  "pl1": [
+   25.684035,
+   47.684035
+  ],
+  "rf2": [
+   0.265799,
+   0.665799
+  ],
+  "th2": [
+   0.0,
+   144.0
+  ],
+  "pr2": [
+   4.2,
+   6.0
+  ],
+  "pl2": [
+   36.362964,
+   58.362964
+  ]
+ }
+}

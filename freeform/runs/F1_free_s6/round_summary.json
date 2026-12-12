@@ -1,0 +1,166 @@
+{
+ "run_id": "F1_free_s6",
+ "seed": 6,
+ "budget": 120,
+ "returncode": 0,
+ "wall_s": 21846.4,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "agent_host": "WSAMZN-C0D4EPIR",
+ "cost_usd": 4.9902574,
+ "usage": {
+  "input_tokens": 84,
+  "cache_creation_input_tokens": 267645,
+  "cache_read_input_tokens": 4598107,
+  "output_tokens": 96457,
+  "output_tokens_details": {
+   "thinking_tokens": 76924
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 267645,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3099,
+    "cache_read_input_tokens": 259413,
+    "cache_creation_input_tokens": 12408,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12408
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 44,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "deliver",
+  "summary": "Explored eight structures with all 120 calls (one solver crash was not charged). The objective is 100 x localizable_3d averaged over 16 jitter draws, and in every design the main loss was ambiguity: a distant position giving the same set of line shifts. Single solves were poor predictors. They ranged from 0.863 (grid potato) to 17.782 (round taper + 3 rods), while the six concepts that got a real climb all rose to between 20.47 and 36.924. Metal stubs were the strongest lever: designs with rods or vanes had 28 to 31 modes in the band (lowest line near 2.0 to 2.2 GHz) against 25 to 27 for metal-free bodies, no doublets, and few dark lines. Breaking the body rotation cut same-height-ring twins from 0.259 (round taper + rods) to 0.11 (lobed body + rods). Best design a0e4700c3044ca9e, a twisted lobed bent tube with 3 wall rods: objective 36.924 (nominal 40.24, jitter p10 31.245), localizable_3d 0.4024, 25 of 28 lines tracked. It was reached from a 17.581 single solve through climbs to 29.171, 31.424, 33.831 and 36.924; the last three came from rod-only climbs.",
+  "concepts": [
+   {
+    "eval_id": "a0e4700c3044ca9e",
+    "name": "Twisted lobed bent tube + 3 wall rods",
+    "idea": "A chaotic body (m1 and m3 lobes twisting in opposite senses, a wandering centreline, radius bulging at mid-height) removes rotational and mirror symmetry so no two heights or angles look alike. Three steep wall rods act as quarter-wave stubs: they add low resonances, concentrate field near their tips and split any remaining near-degeneracies.",
+    "evidence": "Objective 36.924 (nominal 40.24, jitter p10 31.245, min 29.77). localizable_3d 0.4024, precise_3d 0.6611, ambiguous_3d 0.5743, median 3D error 2.785 mm. 28 modes in band, 25 tracked, 3 dark, 0 crowded, 0 doublets; n_resolvable 16, dof 15.92. Twins: same-height ring 0.11, top-bottom 0.006, left-right 0.003, other 0.456. Blind regions: height fifths 1 and 5 (localizable 0.151 and 0.105 against 0.521 in the middle fifth) and axial zones 0-0.08 and 0.92-1.00 below 3 sigma. Chosen probes both at 0 deg, at heights 0.472 and 0.632. Climb path: 17.581 single solve, then 29.171, 31.424, 33.831, 36.924."
+   },
+   {
+    "eval_id": "ba5e5095f43a4938",
+    "name": "Round taper + 3 steep wall rods",
+    "idea": "Keep the body simple and axisymmetric and let three rising rods (anchored in the wall, tips inside) do all the symmetry breaking and add rod resonances near 2.2 to 2.6 GHz. A rod passing beside a probe site raises the coupling, so fewer lines are dark.",
+    "evidence": "Single solve 17.782 (nominal 24.35, 22 tracked, 6 dark), climbed in 20 calls to 27.569 (nominal 30.53, p10 22.49, min 18.37). localizable_3d 0.3053. 28 modes, 25 tracked, 2 dark, 1 crowded. The chosen probes at 120 deg / 0.585 and 240 deg / 0.754 sit beside the second and third rods, and the rod lines at 2.2429 and 2.5501 GHz couple with beta 2.669 and 5.0. Main loss: same-height-ring twins 0.259 because the body is round (other 0.364)."
+   },
+   {
+    "eval_id": "0f9e81933c18f473",
+    "name": "Bent tube + 2 tilted vanes",
+    "idea": "Two wide metal plates rising from the wall at more than 45 deg act as broad stubs and partial baffles in a gently bent tube. They perturb large regions and lift degeneracies while staying printable and draining.",
+    "evidence": "Single solve 10.799 (9 dark), climbed in 10 calls to 27.537 (nominal 27.53). The most robust design of the round: jitter std 0.068, min 27.44, 23 lines tracked in every draw. 28 modes, 23 tracked, 5 dark, 0 crowded; localizable_3d 0.2753; twins: same-height ring 0.149, other 0.493."
+   },
+   {
+    "eval_id": "1ba5543ba80d1985",
+    "name": "Round taper + 6-rod forest",
+    "idea": "More stubs, more lines: six rods of different lengths at six angles and staggered heights add more rod resonances to the band and put a high-field tip in every height band, including the top.",
+    "evidence": "Single solve 8.441 (30 modes but 9 dark), climbed in 10 calls to 26.664 (nominal 30.94, std 4.541, min 14.67). Most modes in band of any design (31) and the most axial information (n_resolvable 18, dof 18.32); 25 tracked, 6 dark. Top height fifth localizable 0.264, against at most 0.106 in the other climbed designs; localizable_3d 0.3094. Less robust to jitter than the vanes."
+   },
+   {
+    "eval_id": "8d2fc08cfe37338a",
+    "name": "Metal-free twisted lobed bent tube",
+    "idea": "Shape alone: a twisted m1 + m3 lobed, bent tube with no metal, relying on chaotic wave scattering so that every position gives a distinct set of line shifts.",
+    "evidence": "Single solve 8.678, climbed in 10 calls to 26.307 (nominal 24.97). 27 modes in band, 22 tracked, 4 dark; n_resolvable 12, dof 11.92; the 9th axial singular value is 2.5467 against 9.6825 in the best rod design. Twins: same-height ring 0.116, top-bottom 0.075, other 0.539; localizable_3d 0.2497. Metal is not required, but the same body with three rods reached 36.924."
+   },
+   {
+    "eval_id": "138c652af2cbdb6e",
+    "name": "Compact lemon + 3 rods",
+    "idea": "Minimise wall area and dead end-cone volume with a short, spheroid-like body (narrow ends, wide middle), with three rods for symmetry breaking.",
+    "evidence": "Single solve 10.137, climbed in 8 calls to 20.47 (nominal 20.96). 29 modes, 23 tracked, 5 dark, 1 crowded. The short body limits axial information: the 7th axial singular value is 7.255 and localizable_axial is 0.3767; other twins 0.621; localizable_3d 0.2096. Lowest of the climbed concepts."
+   }
+  ],
+  "best_eval_id": "a0e4700c3044ca9e",
+  "lessons": "What worked: (1) Wall rods rising at 45 deg or more (printable) were the strongest single feature. Each adds a rod resonance in the band and breaks symmetry, and a rod passing a probe site gives strong coupling. (2) An asymmetric body (opposite-twist m1 and m3 lobes on a bent centreline) cut same-height-ring twins from 0.259 to 0.11 and left no doublets. (3) Climbing mattered more than the first guess. The landscape is very rugged (climb neighbours scored from 4.601 to 36.924), most moves were rejected, and gains came in bursts. Rod-only climbs (free = metal) on the best design gave its last three gains, while a body-only climb found nothing better than 30.226. What did not work: a 6x8 grid potato (0.863: nearly azimuthally uniform modes, 11 m0 lines, ring twins 0.237); six small wall bumps of r 7 (5.194: too weak, 3 doublet windows left, first azimuthal harmonic 0.109); horizontal rods and r 8 bumps fail the 45 deg overhang rule; the compact lemon (20.47) loses axial resolution. Blind regions remain in every design: the two end fifths and the end cones (axial zones 0-0.08 and 0.92-1.00). Next: more rod-only climbs from a0e4700c3044ca9e; 4 or 5 rods on the lobed body, to combine the extra modes of the 6-rod forest (31 in band, dof 18.32) with the lobed asymmetry; aim a rod tip into the top and bottom fifths; and aim for the jitter robustness of the vane design (std 0.068), since the best design scores nominal 40.24 but a jitter mean of 36.924."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "calls_by_agent": 120,
+ "uncharged_failures": 1,
+ "charged_failures": 0,
+ "free_cmds": {
+  "status": 3,
+  "check": 14,
+  "show": 2,
+  "validate": 1
+ },
+ "best_dof": 36.924,
+ "best_nominal": 40.24,
+ "best_eval_id": "a0e4700c3044ca9e",
+ "best_structure": "tube (bent x4, radius x4, lobes m1, lobes m3) + 3 rod",
+ "structures": [
+  {
+   "structure": "tube (bent x4, radius x4, lobes m1, lobes m3) + 3 rod",
+   "calls": 55,
+   "solved": 55,
+   "best_objective": 36.924,
+   "best_eval_id": "a0e4700c3044ca9e"
+  },
+  {
+   "structure": "tube (radius x3) + 3 rod",
+   "calls": 21,
+   "solved": 21,
+   "best_objective": 27.569,
+   "best_eval_id": "ba5e5095f43a4938"
+  },
+  {
+   "structure": "tube (bent x3, radius x3) + 2 plate",
+   "calls": 11,
+   "solved": 11,
+   "best_objective": 27.537,
+   "best_eval_id": "0f9e81933c18f473"
+  },
+  {
+   "structure": "tube (radius x3) + 6 rod",
+   "calls": 11,
+   "solved": 11,
+   "best_objective": 26.664,
+   "best_eval_id": "1ba5543ba80d1985"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m1, lobes m3)",
+   "calls": 11,
+   "solved": 11,
+   "best_objective": 26.307,
+   "best_eval_id": "8d2fc08cfe37338a"
+  },
+  {
+   "structure": "tube (bent x5, radius x5) + 3 rod",
+   "calls": 9,
+   "solved": 9,
+   "best_objective": 20.47,
+   "best_eval_id": "138c652af2cbdb6e"
+  },
+  {
+   "structure": "tube (radius x3) + bump x6",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 5.194,
+   "best_eval_id": "23ef0dd532bf5d9e"
+  },
+  {
+   "structure": "grid 6x8",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 0.863,
+   "best_eval_id": "83bd36cd32cc12ff"
+  }
+ ]
+}

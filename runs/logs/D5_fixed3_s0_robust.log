@@ -1,0 +1,46 @@
+
+==== START 12-01 17:18:58 attempt 1
+   call  1  nominal  21.88  jitter mean  16.79  p10  12.59
+   call  2  nominal  21.26  jitter mean  16.63  p10  12.91
+   call  3  nominal  20.20  jitter mean  17.96  p10  14.29
+   call  8  nominal  25.34  jitter mean  22.55  p10  20.24
+   call  9  nominal  12.85  jitter mean  10.35  p10   6.70
+   call 10  nominal   6.84  jitter mean   6.40  p10   3.83
+   call 11  nominal  30.08  jitter mean  23.28  p10  19.97
+   call 12  nominal  17.17  jitter mean  14.88  p10  12.07
+   call 14  nominal  11.21  jitter mean  10.65  p10   9.60
+   call 15  nominal  16.72  jitter mean  13.34  p10  10.14
+   call 16  nominal  17.93  jitter mean  13.55  p10   4.98
+   call 17  nominal  31.49  jitter mean  24.52  p10  17.32
+   call 18  nominal  12.02  jitter mean   7.66  p10   3.75
+   call 19  nominal  33.21  jitter mean  26.80  p10  21.32
+   call 20  nominal  40.16  jitter mean  31.03  p10  23.61
+   call 21  nominal  34.96  jitter mean  29.21  p10  22.77
+   call 22  nominal  21.50  jitter mean  19.62  p10  14.49
+   call 23  nominal  44.18  jitter mean  33.07  p10  25.15
+   call 24  nominal  28.54  jitter mean  19.96  p10   8.45
+   call 25  nominal  31.98  jitter mean  27.67  p10  22.75
+   call 26  nominal  31.10  jitter mean  27.91  p10  21.26
+   call 27  nominal  43.46  jitter mean  32.64  p10  24.69
+   call 28  nominal  35.21  jitter mean  20.93  p10  13.27
+   call 29  nominal  19.06  jitter mean  16.99  p10  12.75
+   call 32  nominal  33.44  jitter mean  27.04  p10  19.38
+   call 34  nominal  35.73  jitter mean  21.32  p10  13.53
+   call 35  nominal  21.11  jitter mean  16.00  p10   8.53
+   call 36  nominal  31.62  jitter mean  25.44  p10  18.74
+   call 38  nominal  30.79  jitter mean  25.47  p10  18.00
+   call 39  nominal  26.11  jitter mean  20.06  p10  14.08
+   call 40  nominal  28.13  jitter mean  24.58  p10  20.29
+   call 41  nominal  37.59  jitter mean  29.38  p10  22.92
+   call 42  nominal  31.07  jitter mean  15.63  p10   6.79
+   call 43  nominal  38.68  jitter mean  29.25  p10  20.79
+   call 44  nominal  35.73  jitter mean  20.23  p10  11.51
+   call 45  nominal  37.99  jitter mean  29.33  p10  22.70
+   call 46  nominal  28.71  jitter mean  25.41  p10  19.07
+   call 47  nominal  31.34  jitter mean  23.59  p10  17.88
+   call 48  nominal  35.95  jitter mean  28.61  p10  20.41
+   tolerance copy 0: 32.69
+   tolerance copy 1: 33.07
+   tolerance copy 2: 32.15
+   tolerance copy 3: FAILED solver: NgException('Meshing failed!')
+{"run": "D5_fixed3_s0", "nominal": 44.18, "jitter_mean": 33.067, "jitter_p10": 25.149, "robust_pick_i": 23, "robust_pick_mean": 33.067, "tolerance_mean": 32.637, "tolerance_min": 32.15}

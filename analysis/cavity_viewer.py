@@ -90,7 +90,8 @@ def surface(spec, brief):
     """spec -> (verts mm (n,3), tris (m,3), post-face flags per tri, prof, posts, info)."""
     from netgen.occ import OCCGeometry
     from netgen.meshing import MeshingStep
-    prof, posts, info, issues = solid3d.audit(spec, brief_volume(spec, brief))
+    from cavity.briefs import print_rules
+    prof, posts, info, issues = solid3d.audit(spec, brief_volume(spec, brief), rules=print_rules(brief))
     solid = prof.solid() if hasattr(prof, "solid") else solid3d.solid_from(prof, posts)
     mesh = OCCGeometry(solid).GenerateMesh(maxh=0.004, perfstepsend=MeshingStep.MESHSURFACE)
     V = np.array([p.p for p in mesh.Points()]) * 1e3

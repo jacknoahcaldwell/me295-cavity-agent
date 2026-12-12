@@ -1,0 +1,1722 @@
+{
+ "F1_finish_s1_d7f67221_all_c250:09303342": {
+  "objective": 53.572,
+  "structure": "tube (radius x2) + 8 rod",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 43.896,
+    "nominal": 51.32,
+    "tracked": 32,
+    "eval_id": "7d8a56c2f1cea4fe",
+    "n_dofs": 344343
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 37.521,
+    "nominal": 40.7,
+    "tracked": 27,
+    "eval_id": "d74833494827e00e",
+    "n_dofs": 366723
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 38.012,
+    "nominal": 41.86,
+    "tracked": 29,
+    "eval_id": "eff434ea23207ec6",
+    "n_dofs": 363951
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 48.956,
+    "nominal": 54.09,
+    "tracked": 33,
+    "eval_id": "01269269f38d65df",
+    "n_dofs": 364305
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 48.009,
+    "nominal": 52.78,
+    "tracked": 34,
+    "eval_id": "c7a4e457a49df453",
+    "n_dofs": 370914
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 39.419,
+    "nominal": 45.83,
+    "tracked": 29,
+    "eval_id": "f16b934ca109d3d1",
+    "n_dofs": 363108
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 40.168,
+    "nominal": 49.95,
+    "tracked": 32,
+    "eval_id": "bfa437335c270968",
+    "n_dofs": 358965
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 43.212,
+    "nominal": 46.66,
+    "tracked": 31,
+    "eval_id": "50aba4ae316cd4ae",
+    "n_dofs": 359085
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 47.102,
+    "nominal": 51.76,
+    "tracked": 32,
+    "eval_id": "84b56dd1b7d84e3a",
+    "n_dofs": 363222
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 39.344,
+    "nominal": 39.8,
+    "tracked": 29,
+    "eval_id": "c6603bc8f5e3c51a",
+    "n_dofs": 357831
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 50.531,
+    "nominal": 54.49,
+    "tracked": 35,
+    "eval_id": "e268da50b596ab6c",
+    "n_dofs": 367233
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 46.084,
+    "nominal": 51.75,
+    "tracked": 33,
+    "eval_id": "2edc7023b7b2e69c",
+    "n_dofs": 357093
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 43.533,
+    "nominal": 48.81,
+    "tracked": 32,
+    "eval_id": "e558fa059e6ab2aa",
+    "n_dofs": 373749
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 46.605,
+    "nominal": 50.43,
+    "tracked": 32,
+    "eval_id": "c2e89427ed270d81",
+    "n_dofs": 357291
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 46.741,
+    "nominal": 52.43,
+    "tracked": 32,
+    "eval_id": "743c54fc40861bb3",
+    "n_dofs": 355038
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 46.492,
+    "nominal": 48.08,
+    "tracked": 31,
+    "eval_id": "ae1564d26a55f584",
+    "n_dofs": 355077
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 40.886,
+    "nominal": 45.57,
+    "tracked": 28,
+    "eval_id": "786748be46a24220",
+    "n_dofs": 363726
+   },
+   {
+    "k": 17,
+    "ok": false,
+    "reason": "solver: no mesh after 5 samplings of the body: RuntimeError('Standard_OutOfRange: ')",
+    "objective": null,
+    "nominal": null,
+    "tracked": null,
+    "eval_id": "678ad561a41b15fa",
+    "n_dofs": null
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 44.613,
+    "nominal": 50.58,
+    "tracked": 32,
+    "eval_id": "400729d604717732",
+    "n_dofs": 359103
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 48.667,
+    "nominal": 52.58,
+    "tracked": 35,
+    "eval_id": "8c20cf15866526a1",
+    "n_dofs": 365691
+   }
+  ],
+  "n_ok": 19,
+  "mean": 44.2,
+  "sd": 3.978,
+  "min": 37.521,
+  "mean_failed_as_zero": 41.99,
+  "run": "F1_finish_s1_d7f67221_all_c250",
+  "eval_id": "0930334262da4b1a",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_finish_finish_s0_afb9f1c8_body_c250_54d2777f_metal_c250:0af31a5e": {
+  "objective": 52.238,
+  "structure": "tube (bent x4, radius x4, lobes m3) + 1 rod",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 39.769,
+    "nominal": 41.58,
+    "tracked": 22,
+    "eval_id": "f2e06f75caa416a0",
+    "n_dofs": 141354
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 41.144,
+    "nominal": 44.41,
+    "tracked": 23,
+    "eval_id": "4fc13c719e7cd230",
+    "n_dofs": 144252
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 42.549,
+    "nominal": 46.32,
+    "tracked": 24,
+    "eval_id": "48ae37bbdd0f1d7c",
+    "n_dofs": 143877
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 40.551,
+    "nominal": 46.67,
+    "tracked": 24,
+    "eval_id": "cc14188727f8a436",
+    "n_dofs": 142755
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 43.105,
+    "nominal": 45.05,
+    "tracked": 24,
+    "eval_id": "c17aba762b1b8ac2",
+    "n_dofs": 143208
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 38.185,
+    "nominal": 41.25,
+    "tracked": 22,
+    "eval_id": "e8daf7096ab6c192",
+    "n_dofs": 146499
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 45.367,
+    "nominal": 49.91,
+    "tracked": 24,
+    "eval_id": "2829f858ba30367f",
+    "n_dofs": 135444
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 41.489,
+    "nominal": 43.09,
+    "tracked": 24,
+    "eval_id": "ea340b1e9622dc7f",
+    "n_dofs": 143775
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 44.282,
+    "nominal": 45.51,
+    "tracked": 24,
+    "eval_id": "9b07ec87bb0b9ee1",
+    "n_dofs": 138456
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 44.226,
+    "nominal": 46.39,
+    "tracked": 24,
+    "eval_id": "24290779c762104a",
+    "n_dofs": 137484
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 38.484,
+    "nominal": 43.87,
+    "tracked": 23,
+    "eval_id": "cf31b5460e157ae5",
+    "n_dofs": 138927
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 49.172,
+    "nominal": 50.62,
+    "tracked": 25,
+    "eval_id": "ff6612a63c2e325f",
+    "n_dofs": 145761
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 36.183,
+    "nominal": 39.4,
+    "tracked": 23,
+    "eval_id": "41d64f89b714107a",
+    "n_dofs": 141642
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 49.309,
+    "nominal": 50.43,
+    "tracked": 25,
+    "eval_id": "c3ad7d6c247f69ef",
+    "n_dofs": 136119
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 41.363,
+    "nominal": 46.31,
+    "tracked": 24,
+    "eval_id": "41f965962a93fd5c",
+    "n_dofs": 195126
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 48.456,
+    "nominal": 49.77,
+    "tracked": 24,
+    "eval_id": "00c316ac4ab59ce6",
+    "n_dofs": 135618
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 45.986,
+    "nominal": 48.91,
+    "tracked": 24,
+    "eval_id": "11369aa65e505992",
+    "n_dofs": 152214
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 42.888,
+    "nominal": 44.04,
+    "tracked": 23,
+    "eval_id": "6c334ff1a28c7eb7",
+    "n_dofs": 140715
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 31.576,
+    "nominal": 33.41,
+    "tracked": 21,
+    "eval_id": "6a23dfaf7855b63f",
+    "n_dofs": 149910
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 41.697,
+    "nominal": 46.28,
+    "tracked": 24,
+    "eval_id": "2f7d5fa989e98ace",
+    "n_dofs": 144753
+   }
+  ],
+  "n_ok": 20,
+  "mean": 42.289,
+  "sd": 4.368,
+  "min": 31.576,
+  "mean_failed_as_zero": 42.289,
+  "run": "F1_finish_finish_s0_afb9f1c8_body_c250_54d2777f_metal_c250",
+  "eval_id": "0af31a5efe1a595f",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_rand_s3:c7f66c19": {
+  "objective": 44.091,
+  "structure": "tube (bent x4) + 2 rod, rod x5, plate x2",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 38.726,
+    "nominal": 41.18,
+    "tracked": 32,
+    "eval_id": "6f0db27559c1a5fb",
+    "n_dofs": 242286
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 37.996,
+    "nominal": 43.46,
+    "tracked": 27,
+    "eval_id": "677a0e6a52fe4d06",
+    "n_dofs": 244380
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 43.609,
+    "nominal": 46.82,
+    "tracked": 31,
+    "eval_id": "01a9ebf8ee23c917",
+    "n_dofs": 243789
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 40.563,
+    "nominal": 43.51,
+    "tracked": 30,
+    "eval_id": "e38d9bb488018792",
+    "n_dofs": 235527
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 40.713,
+    "nominal": 44.78,
+    "tracked": 32,
+    "eval_id": "380f8830c91be0a0",
+    "n_dofs": 244782
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 40.349,
+    "nominal": 44.31,
+    "tracked": 31,
+    "eval_id": "0e1af93e2802039b",
+    "n_dofs": 244023
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 41.264,
+    "nominal": 42.81,
+    "tracked": 31,
+    "eval_id": "7663c477875b99da",
+    "n_dofs": 233838
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 36.103,
+    "nominal": 42.25,
+    "tracked": 31,
+    "eval_id": "7d4d5580d0698bcb",
+    "n_dofs": 246774
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 29.566,
+    "nominal": 37.69,
+    "tracked": 30,
+    "eval_id": "dbdf21d9a9fd0ee3",
+    "n_dofs": 234984
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 37.858,
+    "nominal": 41.06,
+    "tracked": 32,
+    "eval_id": "44712baad4d079c5",
+    "n_dofs": 243030
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 37.101,
+    "nominal": 42.1,
+    "tracked": 29,
+    "eval_id": "eed253783e04b0e3",
+    "n_dofs": 239844
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 35.656,
+    "nominal": 41.13,
+    "tracked": 31,
+    "eval_id": "9763fb913167232d",
+    "n_dofs": 242469
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 39.627,
+    "nominal": 41.38,
+    "tracked": 31,
+    "eval_id": "3a3d17737db53b4b",
+    "n_dofs": 237750
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 35.663,
+    "nominal": 41.97,
+    "tracked": 28,
+    "eval_id": "98cc6bba538e04c5",
+    "n_dofs": 233772
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 35.388,
+    "nominal": 43.14,
+    "tracked": 32,
+    "eval_id": "d64a081f10ee1ac5",
+    "n_dofs": 232884
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 41.597,
+    "nominal": 43.94,
+    "tracked": 31,
+    "eval_id": "831cbe0a5e131070",
+    "n_dofs": 236994
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 31.402,
+    "nominal": 44.07,
+    "tracked": 28,
+    "eval_id": "d1545e35aebf865a",
+    "n_dofs": 242499
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 39.269,
+    "nominal": 44.88,
+    "tracked": 30,
+    "eval_id": "545c147b279ae7e6",
+    "n_dofs": 238908
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 41.348,
+    "nominal": 47.86,
+    "tracked": 31,
+    "eval_id": "17a39e36ff5c4a08",
+    "n_dofs": 243012
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 43.169,
+    "nominal": 45.3,
+    "tracked": 30,
+    "eval_id": "714054168eb34845",
+    "n_dofs": 238314
+   }
+  ],
+  "n_ok": 20,
+  "mean": 38.348,
+  "sd": 3.639,
+  "min": 29.566,
+  "mean_failed_as_zero": 38.348,
+  "run": "F1_rand_s3",
+  "eval_id": "c7f66c19e54ba2c8",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_finish_finish_s3_885224e4_metal_c250_9ee119a5_body_c250:34b9062e": {
+  "objective": 48.468,
+  "structure": "tube (bent x4, radius x4, lobes m2) + 2 rod",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 36.062,
+    "nominal": 39.61,
+    "tracked": 25,
+    "eval_id": "17fa2f54109e6ca5",
+    "n_dofs": 132846
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 38.718,
+    "nominal": 42.12,
+    "tracked": 26,
+    "eval_id": "2ec6b6373c629e27",
+    "n_dofs": 142035
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 43.149,
+    "nominal": 44.32,
+    "tracked": 26,
+    "eval_id": "163b4dc568517f42",
+    "n_dofs": 160830
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 45.188,
+    "nominal": 52.67,
+    "tracked": 28,
+    "eval_id": "31d91723faff3d2c",
+    "n_dofs": 146847
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 35.016,
+    "nominal": 40.84,
+    "tracked": 25,
+    "eval_id": "b25a316b91acfe41",
+    "n_dofs": 159693
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 43.567,
+    "nominal": 47.6,
+    "tracked": 27,
+    "eval_id": "b821be15fa099c7b",
+    "n_dofs": 156204
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 30.652,
+    "nominal": 38.16,
+    "tracked": 24,
+    "eval_id": "33f51f26479a9008",
+    "n_dofs": 160854
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 45.611,
+    "nominal": 50.57,
+    "tracked": 28,
+    "eval_id": "0f30b60f010f29a3",
+    "n_dofs": 125952
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 36.069,
+    "nominal": 39.84,
+    "tracked": 26,
+    "eval_id": "d5726eac36f6a8bf",
+    "n_dofs": 145062
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 37.651,
+    "nominal": 38.43,
+    "tracked": 25,
+    "eval_id": "ee6c1f9667965072",
+    "n_dofs": 131691
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 48.999,
+    "nominal": 48.32,
+    "tracked": 27,
+    "eval_id": "7fc9288a7ca8bdce",
+    "n_dofs": 154290
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 34.26,
+    "nominal": 37.05,
+    "tracked": 25,
+    "eval_id": "f7c7c91ac8b1447c",
+    "n_dofs": 136647
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 41.251,
+    "nominal": 49.61,
+    "tracked": 27,
+    "eval_id": "66589bb8b3a522a8",
+    "n_dofs": 126189
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 34.559,
+    "nominal": 33.67,
+    "tracked": 23,
+    "eval_id": "4ce5cbe3fb46d4de",
+    "n_dofs": 154941
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 29.028,
+    "nominal": 31.72,
+    "tracked": 24,
+    "eval_id": "6c8a8ce50109d8d6",
+    "n_dofs": 143505
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 45.244,
+    "nominal": 51.86,
+    "tracked": 29,
+    "eval_id": "8f16c53627f664f2",
+    "n_dofs": 145431
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 43.849,
+    "nominal": 47.54,
+    "tracked": 26,
+    "eval_id": "80df9bad085b356d",
+    "n_dofs": 168099
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 36.876,
+    "nominal": 39.19,
+    "tracked": 25,
+    "eval_id": "83543406a6b27a8b",
+    "n_dofs": 215010
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 37.188,
+    "nominal": 42.51,
+    "tracked": 26,
+    "eval_id": "4614173ee8b8a73b",
+    "n_dofs": 153660
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 45.104,
+    "nominal": 47.42,
+    "tracked": 27,
+    "eval_id": "28cee81489b1b116",
+    "n_dofs": 145365
+   }
+  ],
+  "n_ok": 20,
+  "mean": 39.402,
+  "sd": 5.505,
+  "min": 29.028,
+  "mean_failed_as_zero": 39.402,
+  "run": "F1_finish_finish_s3_885224e4_metal_c250_9ee119a5_body_c250",
+  "eval_id": "34b9062e6d55fe33",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_finish_rand_s4_ddea63e3_metal_c250:4db1c057": {
+  "objective": 44.623,
+  "structure": "tube (bent x2, lobes m3, lobes m3) + 1 plate",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 38.658,
+    "nominal": 38.59,
+    "tracked": 23,
+    "eval_id": "35a3a9130c7a6f89",
+    "n_dofs": 176604
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 40.767,
+    "nominal": 41.46,
+    "tracked": 24,
+    "eval_id": "260d393e20cd924b",
+    "n_dofs": 177099
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 32.701,
+    "nominal": 34.85,
+    "tracked": 22,
+    "eval_id": "a50b22bba9ac711f",
+    "n_dofs": 176121
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 33.616,
+    "nominal": 36.04,
+    "tracked": 22,
+    "eval_id": "4f9613b905bd9bff",
+    "n_dofs": 175713
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 32.293,
+    "nominal": 36.33,
+    "tracked": 21,
+    "eval_id": "6febf3b8c3aec166",
+    "n_dofs": 174822
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 38.157,
+    "nominal": 42.36,
+    "tracked": 23,
+    "eval_id": "feef22a6ddf16220",
+    "n_dofs": 177306
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 40.889,
+    "nominal": 44.73,
+    "tracked": 24,
+    "eval_id": "a20208bfe30d86c2",
+    "n_dofs": 180096
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 40.303,
+    "nominal": 41.11,
+    "tracked": 24,
+    "eval_id": "93a0b5f1174fb570",
+    "n_dofs": 182349
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 31.254,
+    "nominal": 38.19,
+    "tracked": 21,
+    "eval_id": "ac524a2fbc0ed5cb",
+    "n_dofs": 177318
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 41.518,
+    "nominal": 44.38,
+    "tracked": 24,
+    "eval_id": "1fc893fe2276a041",
+    "n_dofs": 176508
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 28.948,
+    "nominal": 30.52,
+    "tracked": 20,
+    "eval_id": "2b6a72db6d000d19",
+    "n_dofs": 177987
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 43.207,
+    "nominal": 44.6,
+    "tracked": 24,
+    "eval_id": "b9d6ed0fa5d46a70",
+    "n_dofs": 171048
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 42.46,
+    "nominal": 43.52,
+    "tracked": 23,
+    "eval_id": "a850efbe94c3b76b",
+    "n_dofs": 169245
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 38.179,
+    "nominal": 40.75,
+    "tracked": 23,
+    "eval_id": "09fb5b18012d3292",
+    "n_dofs": 173769
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 37.002,
+    "nominal": 39.24,
+    "tracked": 23,
+    "eval_id": "206345a4058acc21",
+    "n_dofs": 181200
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 33.52,
+    "nominal": 40.35,
+    "tracked": 22,
+    "eval_id": "ddf18ab6e249147b",
+    "n_dofs": 173553
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 35.232,
+    "nominal": 37.21,
+    "tracked": 22,
+    "eval_id": "55b06fd0a7599e65",
+    "n_dofs": 173595
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 45.209,
+    "nominal": 46.35,
+    "tracked": 25,
+    "eval_id": "3265d00357ac8a6b",
+    "n_dofs": 177642
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 26.902,
+    "nominal": 28.79,
+    "tracked": 20,
+    "eval_id": "ce6fdc7004775cc3",
+    "n_dofs": 178044
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 40.544,
+    "nominal": 40.6,
+    "tracked": 24,
+    "eval_id": "6f680cc40f314b5f",
+    "n_dofs": 171033
+   }
+  ],
+  "n_ok": 20,
+  "mean": 37.068,
+  "sd": 5.034,
+  "min": 26.902,
+  "mean_failed_as_zero": 37.068,
+  "run": "F1_finish_rand_s4_ddea63e3_metal_c250",
+  "eval_id": "4db1c057d38e71b6",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_rand_s6:76890ee1": {
+  "objective": 46.57,
+  "structure": "grid 11x12 + rod x5, 3 rod, 1 bump, bump x6, 1 plate",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 39.117,
+    "nominal": 43.56,
+    "tracked": 27,
+    "eval_id": "3839d2d5506f0e61",
+    "n_dofs": 391203
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 28.592,
+    "nominal": 32.06,
+    "tracked": 25,
+    "eval_id": "4ead9510df5af63d",
+    "n_dofs": 375663
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 40.739,
+    "nominal": 42.48,
+    "tracked": 28,
+    "eval_id": "3a58d454226f9e11",
+    "n_dofs": 394954
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 43.634,
+    "nominal": 46.78,
+    "tracked": 31,
+    "eval_id": "fcea6a5d5b1a6c75",
+    "n_dofs": 546171
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 30.216,
+    "nominal": 36.04,
+    "tracked": 27,
+    "eval_id": "81fcc5fb10a4f29a",
+    "n_dofs": 421983
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 42.074,
+    "nominal": 45.48,
+    "tracked": 30,
+    "eval_id": "c0b19d2567846b47",
+    "n_dofs": 394056
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 33.566,
+    "nominal": 43.64,
+    "tracked": 27,
+    "eval_id": "af47cef948141367",
+    "n_dofs": 411210
+   },
+   {
+    "k": 7,
+    "ok": false,
+    "reason": "solver: no mesh after 5 samplings of the body: GeometryError('the geometry kernel did not build this design: it removed 18.48 mL of metal, the design has 18.64 mL')",
+    "objective": null,
+    "nominal": null,
+    "tracked": null,
+    "eval_id": "7056074a13a30e56",
+    "n_dofs": null
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 35.691,
+    "nominal": 43.09,
+    "tracked": 27,
+    "eval_id": "74a789c98e3157e0",
+    "n_dofs": 388980
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 36.32,
+    "nominal": 45.34,
+    "tracked": 27,
+    "eval_id": "f28f4bc97f8331e7",
+    "n_dofs": 377640
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 44.503,
+    "nominal": 51.41,
+    "tracked": 30,
+    "eval_id": "0f4a0047c953a15d",
+    "n_dofs": 400038
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 47.27,
+    "nominal": 52.15,
+    "tracked": 31,
+    "eval_id": "a7b75c3dc43e4d50",
+    "n_dofs": 394743
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 42.236,
+    "nominal": 42.17,
+    "tracked": 29,
+    "eval_id": "46d568c9dba9febc",
+    "n_dofs": 398553
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 45.392,
+    "nominal": 51.75,
+    "tracked": 31,
+    "eval_id": "3c4be025cd456cef",
+    "n_dofs": 387333
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 44.175,
+    "nominal": 45.44,
+    "tracked": 31,
+    "eval_id": "b113cd0cf6adf0b8",
+    "n_dofs": 409446
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 45.834,
+    "nominal": 48.84,
+    "tracked": 29,
+    "eval_id": "0d68b9c03b0c818d",
+    "n_dofs": 402015
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 43.866,
+    "nominal": 47.88,
+    "tracked": 30,
+    "eval_id": "6843f3de698f7147",
+    "n_dofs": 389422
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 36.472,
+    "nominal": 43.11,
+    "tracked": 28,
+    "eval_id": "985864d46fcc9d04",
+    "n_dofs": 384765
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 40.051,
+    "nominal": 44.29,
+    "tracked": 30,
+    "eval_id": "6de46fb3b22e10d9",
+    "n_dofs": 391608
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 44.411,
+    "nominal": 46.97,
+    "tracked": 30,
+    "eval_id": "68d0350c5fe82a01",
+    "n_dofs": 394164
+   }
+  ],
+  "n_ok": 19,
+  "mean": 40.219,
+  "sd": 5.389,
+  "min": 28.592,
+  "mean_failed_as_zero": 38.208,
+  "run": "F1_rand_s6",
+  "eval_id": "76890ee140ede086",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_finish_rand_s2_ec027ae6_metal_c250:78b7d606": {
+  "objective": 49.555,
+  "structure": "grid 6x16 + 3 rod, 2 bump, rod x2",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 31.335,
+    "nominal": 40.61,
+    "tracked": 24,
+    "eval_id": "f5d742048755e62f",
+    "n_dofs": 192582
+   },
+   {
+    "k": 1,
+    "ok": false,
+    "reason": "solver timed out after 40 min (killed)",
+    "objective": null,
+    "nominal": null,
+    "tracked": null,
+    "eval_id": null,
+    "n_dofs": null
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 31.179,
+    "nominal": 34.02,
+    "tracked": 23,
+    "eval_id": "98576756cef1a68f",
+    "n_dofs": 191748
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 46.314,
+    "nominal": 51.09,
+    "tracked": 27,
+    "eval_id": "89f86d5bd2c33e1b",
+    "n_dofs": 188193
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 38.6,
+    "nominal": 45.08,
+    "tracked": 27,
+    "eval_id": "184090392a6a3f40",
+    "n_dofs": 178812
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 46.109,
+    "nominal": 49.64,
+    "tracked": 28,
+    "eval_id": "9ea253fbc7a27924",
+    "n_dofs": 184569
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 43.291,
+    "nominal": 49.46,
+    "tracked": 27,
+    "eval_id": "caf6b52b436cbdd2",
+    "n_dofs": 187764
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 43.115,
+    "nominal": 48.76,
+    "tracked": 28,
+    "eval_id": "f822ed893ae67b18",
+    "n_dofs": 187944
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 39.529,
+    "nominal": 41.42,
+    "tracked": 26,
+    "eval_id": "b00a000edf15bde0",
+    "n_dofs": 187722
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 35.914,
+    "nominal": 42.38,
+    "tracked": 26,
+    "eval_id": "eb9e4424b534b3cc",
+    "n_dofs": 190332
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 38.359,
+    "nominal": 42.26,
+    "tracked": 26,
+    "eval_id": "e4bbe89f9e5ebe57",
+    "n_dofs": 185997
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 35.153,
+    "nominal": 38.55,
+    "tracked": 26,
+    "eval_id": "4aad7e2d3327d2ab",
+    "n_dofs": 184188
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 28.168,
+    "nominal": 35.49,
+    "tracked": 24,
+    "eval_id": "a6ed6b73a6eef2f7",
+    "n_dofs": 180198
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 37.966,
+    "nominal": 40.98,
+    "tracked": 26,
+    "eval_id": "9bc0fb3cb665a2c4",
+    "n_dofs": 191793
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 28.804,
+    "nominal": 32.96,
+    "tracked": 24,
+    "eval_id": "cab680f77bfb13d1",
+    "n_dofs": 174678
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 36.674,
+    "nominal": 42.71,
+    "tracked": 27,
+    "eval_id": "523f64e89d3f0242",
+    "n_dofs": 187962
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 39.357,
+    "nominal": 44.96,
+    "tracked": 26,
+    "eval_id": "435ad22d8369ee51",
+    "n_dofs": 186591
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 47.713,
+    "nominal": 50.16,
+    "tracked": 28,
+    "eval_id": "25c068c40476bbb6",
+    "n_dofs": 186315
+   },
+   {
+    "k": 18,
+    "ok": false,
+    "reason": "solver timed out after 40 min (killed)",
+    "objective": null,
+    "nominal": null,
+    "tracked": null,
+    "eval_id": null,
+    "n_dofs": null
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 26.082,
+    "nominal": 35.2,
+    "tracked": 23,
+    "eval_id": "8b6b040ff650cc33",
+    "n_dofs": 172797
+   }
+  ],
+  "n_ok": 18,
+  "mean": 37.426,
+  "sd": 6.465,
+  "min": 26.082,
+  "mean_failed_as_zero": 33.683,
+  "run": "F1_finish_rand_s2_ec027ae6_metal_c250",
+  "eval_id": "78b7d6063a51a5fd",
+  "seed": 9001,
+  "tol_mm": 0.15
+ },
+ "F1_finish_rand_s1_e1f68e33_metal_c250:ce8f6a52": {
+  "objective": 43.504,
+  "structure": "tube (bent x3, radius x3, dimple, lobes m4) + 4 rod, 1 plate, 1 bump, rod x3",
+  "copies": [
+   {
+    "k": 0,
+    "ok": true,
+    "reason": null,
+    "objective": 25.458,
+    "nominal": 35.51,
+    "tracked": 23,
+    "eval_id": "c636ffe30fcb2407",
+    "n_dofs": 273510
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "reason": null,
+    "objective": 27.669,
+    "nominal": 36.67,
+    "tracked": 24,
+    "eval_id": "101382edc01c143d",
+    "n_dofs": 266892
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "reason": null,
+    "objective": 40.162,
+    "nominal": 44.03,
+    "tracked": 28,
+    "eval_id": "71ef8ae302af7310",
+    "n_dofs": 293283
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "reason": null,
+    "objective": 38.86,
+    "nominal": 44.56,
+    "tracked": 27,
+    "eval_id": "9bc280b86d5816a6",
+    "n_dofs": 281583
+   },
+   {
+    "k": 4,
+    "ok": true,
+    "reason": null,
+    "objective": 28.262,
+    "nominal": 31.53,
+    "tracked": 22,
+    "eval_id": "5216ac59b9f1e57f",
+    "n_dofs": 384930
+   },
+   {
+    "k": 5,
+    "ok": true,
+    "reason": null,
+    "objective": 40.943,
+    "nominal": 42.95,
+    "tracked": 27,
+    "eval_id": "c52b793636441066",
+    "n_dofs": 280089
+   },
+   {
+    "k": 6,
+    "ok": true,
+    "reason": null,
+    "objective": 34.046,
+    "nominal": 37.8,
+    "tracked": 25,
+    "eval_id": "5081246fbe426034",
+    "n_dofs": 275442
+   },
+   {
+    "k": 7,
+    "ok": true,
+    "reason": null,
+    "objective": 37.554,
+    "nominal": 38.83,
+    "tracked": 26,
+    "eval_id": "25a3112aa477d0af",
+    "n_dofs": 266502
+   },
+   {
+    "k": 8,
+    "ok": true,
+    "reason": null,
+    "objective": 40.944,
+    "nominal": 42.24,
+    "tracked": 29,
+    "eval_id": "f150de9ef46d91b4",
+    "n_dofs": 280566
+   },
+   {
+    "k": 9,
+    "ok": true,
+    "reason": null,
+    "objective": 37.633,
+    "nominal": 38.79,
+    "tracked": 27,
+    "eval_id": "6570f18cb82eb9e4",
+    "n_dofs": 279048
+   },
+   {
+    "k": 10,
+    "ok": true,
+    "reason": null,
+    "objective": 39.501,
+    "nominal": 43.65,
+    "tracked": 26,
+    "eval_id": "3c2b0af899bdb106",
+    "n_dofs": 371643
+   },
+   {
+    "k": 11,
+    "ok": true,
+    "reason": null,
+    "objective": 34.899,
+    "nominal": 38.64,
+    "tracked": 24,
+    "eval_id": "05bcdc78cf607bc9",
+    "n_dofs": 274593
+   },
+   {
+    "k": 12,
+    "ok": true,
+    "reason": null,
+    "objective": 31.992,
+    "nominal": 36.18,
+    "tracked": 25,
+    "eval_id": "70e8a13e16b33a72",
+    "n_dofs": 278451
+   },
+   {
+    "k": 13,
+    "ok": true,
+    "reason": null,
+    "objective": 42.203,
+    "nominal": 47.16,
+    "tracked": 28,
+    "eval_id": "5f5a01f5e92093f6",
+    "n_dofs": 280152
+   },
+   {
+    "k": 14,
+    "ok": true,
+    "reason": null,
+    "objective": 34.876,
+    "nominal": 40.11,
+    "tracked": 26,
+    "eval_id": "28cc49562135b6dd",
+    "n_dofs": 264636
+   },
+   {
+    "k": 15,
+    "ok": true,
+    "reason": null,
+    "objective": 37.709,
+    "nominal": 43.22,
+    "tracked": 28,
+    "eval_id": "18c770ccd518d65c",
+    "n_dofs": 267504
+   },
+   {
+    "k": 16,
+    "ok": true,
+    "reason": null,
+    "objective": 36.711,
+    "nominal": 44.08,
+    "tracked": 28,
+    "eval_id": "6518e2d3db9bd4a8",
+    "n_dofs": 285414
+   },
+   {
+    "k": 17,
+    "ok": true,
+    "reason": null,
+    "objective": 38.959,
+    "nominal": 44.21,
+    "tracked": 28,
+    "eval_id": "e9f10a2f275b33f2",
+    "n_dofs": 289302
+   },
+   {
+    "k": 18,
+    "ok": true,
+    "reason": null,
+    "objective": 37.777,
+    "nominal": 43.77,
+    "tracked": 26,
+    "eval_id": "cb3fdcaea16cb15a",
+    "n_dofs": 366051
+   },
+   {
+    "k": 19,
+    "ok": true,
+    "reason": null,
+    "objective": 38.752,
+    "nominal": 43.25,
+    "tracked": 26,
+    "eval_id": "f5dd253fef2257b0",
+    "n_dofs": 291442
+   }
+  ],
+  "n_ok": 20,
+  "mean": 36.246,
+  "sd": 4.672,
+  "min": 25.458,
+  "mean_failed_as_zero": 36.246,
+  "run": "F1_finish_rand_s1_e1f68e33_metal_c250",
+  "eval_id": "ce8f6a52ac4b4eb7",
+  "seed": 9001,
+  "tol_mm": 0.15
+ }
+}

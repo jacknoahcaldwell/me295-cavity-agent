@@ -1,0 +1,152 @@
+{
+ "run_id": "D4_bo_posts3_s3_local_box20_c100",
+ "baseline": "D4_bo_posts3_s3",
+ "method": "box",
+ "tag": "box20",
+ "seed": 100,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 36.53,
+ "best_dof": 28.16,
+ "best": {
+  "i": 9,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 22.3128,
+    "r_top": 24.7495
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.8325,
+     "angle_deg": 298.1184,
+     "post_r": 2.2713,
+     "post_len": 56.2837
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.174,
+     "angle_deg": 107.1832,
+     "post_r": 5.1103,
+     "post_len": 15.9803
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.6438,
+     "angle_deg": 133.3356,
+     "post_r": 5.9046,
+     "post_len": 37.2656
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 28.16,
+  "n_resolvable": 16,
+  "n_trackable": 22,
+  "eval_id": "459fe13b558956e3",
+  "seconds": 381.13,
+  "cached": false,
+  "lengthscale": 0.9,
+  "noise": 0.0001,
+  "ei_max": 0.3506210960254831,
+  "mode": "ei"
+ },
+ "best_so_far": [
+  24.58,
+  24.58,
+  24.58,
+  24.58,
+  24.58,
+  24.58,
+  24.58,
+  24.58,
+  28.16,
+  28.16,
+  28.16,
+  28.16
+ ],
+ "n_failed": 0,
+ "wall_s": 2303.9,
+ "width": 0.2,
+ "free": [
+  "r_bot",
+  "r_top",
+  "rf0",
+  "th0",
+  "pr0",
+  "pl0",
+  "rf1",
+  "th1",
+  "pr1",
+  "pl1",
+  "rf2",
+  "th2",
+  "pr2",
+  "pl2"
+ ],
+ "n_free": 14,
+ "n_total": 14,
+ "bounds": {
+  "r_bot": [
+   18.0,
+   22.4
+  ],
+  "r_top": [
+   20.360208,
+   24.760208
+  ],
+  "rf0": [
+   0.659906,
+   0.859906
+  ],
+  "th0": [
+   288.0,
+   360.0
+  ],
+  "pr0": [
+   2.074824,
+   2.974824
+  ],
+  "pl0": [
+   49.0,
+   60.0
+  ],
+  "rf1": [
+   0.0,
+   0.2
+  ],
+  "th1": [
+   51.568067,
+   123.568067
+  ],
+  "pr1": [
+   5.1,
+   6.0
+  ],
+  "pl1": [
+   15.69756,
+   26.69756
+  ],
+  "rf2": [
+   0.497395,
+   0.697395
+  ],
+  "th2": [
+   127.059358,
+   199.059358
+  ],
+  "pr2": [
+   5.090496,
+   5.990496
+  ],
+  "pl2": [
+   28.307678,
+   39.307678
+  ]
+ }
+}

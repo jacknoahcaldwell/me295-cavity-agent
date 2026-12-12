@@ -1,0 +1,134 @@
+{
+ "run_id": "D6_agent_s0_b8",
+ "seed": 0,
+ "budget": 8,
+ "returncode": 0,
+ "wall_s": 7169.2,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "agent_host": "WSAMZN-C0D4EPIR",
+ "cost_usd": 4.1402338,
+ "usage": {
+  "input_tokens": 38,
+  "cache_creation_input_tokens": 287385,
+  "cache_read_input_tokens": 1176409,
+  "output_tokens": 80286,
+  "output_tokens_details": {
+   "thinking_tokens": 66973
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 287385,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2664,
+    "cache_read_input_tokens": 148240,
+    "cache_creation_input_tokens": 5645,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5645
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 21,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "deliver",
+  "diagnosis": "First solve (c523dd72bdbe3764: frustum 28/22, 3 rods, a wall bump and a 20-deg bottom cut) scored 11.219 (nominal 15.0). It had 30 modes in band, 29 windows, 20 tracked, 9 dark and 0 crowded. 6 of the 11 m0 windows were dark (e.g. 5.1587 GHz, beta 0.002/0.0). ambiguous_3d was 0.818 (other twins 0.668, same-height ring 0.129, mirror twins only 0.014/0.007) and precise_3d 0.596. Localizable share by height fifth was [0.062, 0.193, 0.201, 0.157, 0.084], with the 60-120 and 300-360 deg sectors at 0.057 and 0.09. Axial zones 0.00-0.21 and 0.92-1.00 were below 3 sigma. Jitter cost 3.8 points (tracked 18.81 vs 20). The predictor only sees lines separating or crowding and flags rods and cuts as unreliable. Its best reliable pick was a r6 wall bump at [0.85,1,330] (+4.14). Adding that bump plus two rods (hanging at 300 deg, standing at 90 deg) gave 86c635e07d16d896: 23.755 (nominal 24.69), 22 tracked, 7 dark, 1 crowded, ambiguous 0.6985, fifths [0.196, 0.217, 0.242, 0.327, 0.27]. Swapping its 40-deg bump for a floor rod at 330 deg (8646e456acc82075) fell to 18.217: 21 tracked, 9 dark, sectors 0-120 deg down to 0.131/0.14. A 5-call climb of 86c635e07d16d896 reached 27.509 (nominal 30.01) at 4e423cb1bde5ca69 on its first step; the other steps (24.321, 26.242, 15.657, 21.26) were rejected. The climbed design has 23 tracked, 6 dark, 1 crowded, m0 windows down from 12 to 7, ambiguous 0.648, precise 0.633 and fifths [0.227, 0.379, 0.301, 0.262, 0.282].",
+  "proposals": [
+   {
+    "eval_id": "c523dd72bdbe3764",
+    "structure": "Frustum r_bot 28 / r_top 22 with five primitives: a rod standing from the floor (20 to 50 deg, up to t 0.45), a rod hanging from the top (160 to 140 deg, down to t 0.6), a rod from the wall at 270 deg rising inward to t 0.65, a r5 wall bump at t 0.75 / 40 deg, and a 20-deg bottom plane cut toward 200 deg that fills the bottom cone",
+    "targeted_deficiency": "symmetry_twins",
+    "rationale": "Nothing was solved yet. A revolved body has degenerate azimuthal pairs and mirror twins, so the first structure breaks azimuthal, left-right and top-bottom symmetry with off-axis rods at three azimuths, a bump and a tilted floor. The bottom cut also removes the dim bottom cone tip",
+    "outcome": "11.219 (nominal 15.0). Symmetry twins were small (mirror 0.014/0.007, same-height ring 0.129). The real losses were 9 of 29 windows dark (mostly m0), ambiguous_3d 0.818 from other twins, and bottom/top fifths at 0.062/0.084"
+   },
+   {
+    "eval_id": "86c635e07d16d896",
+    "structure": "Structure 1 plus three primitives (8 in total): a rod hanging from the top at 300-310 deg (rho 0.5 to 0.4, down to t 0.7), a rod standing from the floor at 90-110 deg (up to t 0.3), and a r6 wall bump at t 0.85 / 330 deg. The first placement had the hanging rod at rho 0.3, near the top port; it failed meshing (b213fc5fd6c6f9c5, uncharged) and was moved to rho 0.5",
+    "targeted_deficiency": "dark_windows",
+    "rationale": "Structure 1 lost most of its score to ambiguity because only 20 windows were tracked. 9 were dark, 6 of them m0 modes the wall probes barely see, so more off-axis rods were added to mix those modes. The rods went into the weakest regions on the maps: the 60-120 and 300-360 deg sectors and the bottom and top fifths. The bump was the top reliable predictor pick (+4.14)",
+    "outcome": "As proposed: 23.755 (nominal 24.69), 22 tracked, 7 dark, 1 crowded, ambiguous 0.6985, bottom/top fifths 0.196/0.27. Climbed for 5 calls to 27.509 (nominal 30.01) at 4e423cb1bde5ca69: 23 tracked, 6 dark, m0 windows 12 -> 7, ambiguous 0.648, localizable_3d 0.300. Round best"
+   },
+   {
+    "eval_id": "8646e456acc82075",
+    "structure": "Structure 2 with the r5 wall bump at 40 deg replaced by a rod standing from the floor at 330-345 deg, up to t 0.35 (6 rods, 1 cut, 1 bump)",
+    "targeted_deficiency": "blind_sector_or_height",
+    "rationale": "In structure 2 the weakest regions were the 300-360 deg sector (0.153), the 240-300 deg sector (0.182) and the bottom fifth (0.196). The small 40-deg bump was the least targeted primitive. The predictor cannot rank rods, so the swap was tested with one solve",
+    "outcome": "18.217 (nominal 19.2): 21 tracked, 9 dark. The 300-360 deg sector rose to 0.245, but sectors 0-120 deg fell to 0.131/0.14 and bottom/top fifths to 0.146/0.122. The 40-deg bump was pulling its weight, so this structure was dropped"
+   }
+  ],
+  "best_eval_id": "4e423cb1bde5ca69",
+  "final_assessment": "4e423cb1bde5ca69 scores 27.509 (nominal 30.01). Ambiguity is still the main loss: 64.8% of the volume has a twin (other twins 0.52, same-height ring 0.116), because only 23 of 30 windows are tracked at 0.3 MHz noise. 6 windows are dark; 5 of them have one probe at a field node (beta <= 0.002, at 2.6731, 2.9704, 4.5859, 5.5791 and 5.6642 GHz). The strongly coupled 4.8118 GHz line (22.3 MHz wide) is crowded at 1.29 linewidths. 5 tracked lines sit within 1 dB of the -20 dB floor, so jitter costs 2.5 points (tracked 22.62 vs 23). 36.7% of the volume is imprecise, and the top cone tip (axial 0.92-1.00) and the floor wedge stay blind. All 8 primitive slots are used, so further gains need more climbing or a primitive swap. Only 1 of 5 climb steps was accepted; one rejected step reached nominal 31.73 but a lower jitter mean (24.321).",
+  "binding_constraint": null,
+  "proposed_relaxation": null
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "calls_by_agent": 8,
+ "uncharged_failures": 1,
+ "free_cmds": {
+  "status": 2,
+  "check": 6,
+  "maps": 2,
+  "predict": 1,
+  "validate": 1
+ },
+ "calls_by_harness": 0,
+ "best_dof": 27.509,
+ "best_nominal": 30.01,
+ "best_n_prims": 8,
+ "best_kinds": [
+  "rod",
+  "rod",
+  "rod",
+  "bump",
+  "cut",
+  "bump",
+  "rod",
+  "rod"
+ ],
+ "best_eval_id": "4e423cb1bde5ca69",
+ "best_dof_before_harness_fill": 27.509,
+ "structures": [
+  {
+   "structure": "frustum + 3 rod, 1 cut, 1 bump",
+   "calls": 1,
+   "uncharged_failures": 0,
+   "solved": 1,
+   "best_objective": 11.219,
+   "best_eval_id": "c523dd72bdbe3764"
+  },
+  {
+   "structure": "frustum + 5 rod, 1 cut, 2 bump",
+   "calls": 6,
+   "uncharged_failures": 1,
+   "solved": 6,
+   "best_objective": 27.509,
+   "best_eval_id": "4e423cb1bde5ca69"
+  },
+  {
+   "structure": "frustum + 6 rod, 1 cut, 1 bump",
+   "calls": 1,
+   "uncharged_failures": 0,
+   "solved": 1,
+   "best_objective": 18.217,
+   "best_eval_id": "8646e456acc82075"
+  }
+ ]
+}

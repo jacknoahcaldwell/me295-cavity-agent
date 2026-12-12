@@ -1,0 +1,39 @@
+
+==== START 12-01 20:32:02 attempt 1
+   call  1  nominal  25.60  jitter mean  22.19  p10  17.36
+   call  5  nominal  25.27  jitter mean  18.38  p10  11.80
+   call  6  nominal  20.86  jitter mean  14.01  p10   7.49
+   call  7  nominal  11.99  jitter mean   8.02  p10   4.68
+   call  9  nominal   0.80  jitter mean   0.81  p10   0.67
+   call 10  nominal  14.37  jitter mean  10.19  p10   7.65
+   call 13  nominal  26.46  jitter mean  18.09  p10   9.17
+   call 15  nominal  24.08  jitter mean  21.09  p10  17.39
+   call 17  nominal  18.27  jitter mean  12.24  p10   7.54
+   call 18  nominal  21.20  jitter mean  17.10  p10  11.49
+   call 19  nominal  20.81  jitter mean  13.46  p10   9.22
+   call 21  nominal  22.76  jitter mean  18.40  p10  14.75
+   call 24  nominal  24.02  jitter mean  23.03  p10  16.79
+   call 25  nominal  28.63  jitter mean  24.25  p10  15.02
+   call 27  nominal  18.77  jitter mean  14.74  p10   9.93
+   call 28  nominal  28.62  jitter mean  24.52  p10  17.53
+   call 29  nominal  21.69  jitter mean  17.97  p10  12.96
+   call 31  nominal  24.03  jitter mean  20.10  p10  12.73
+   call 32  nominal  22.19  jitter mean  21.32  p10  22.19
+   call 33  nominal  24.99  jitter mean  20.33  p10  17.11
+   call 35  nominal  19.97  jitter mean  14.51  p10   8.87
+   call 36  nominal  26.14  jitter mean  19.44  p10  11.54
+   call 38  nominal  29.53  jitter mean  23.04  p10  17.45
+   call 39  nominal  19.78  jitter mean  14.90  p10   9.63
+   call 40  nominal  20.38  jitter mean  19.92  p10  13.95
+   call 42  nominal  32.01  jitter mean  28.06  p10  22.11
+   call 43  nominal  18.40  jitter mean  14.54  p10  10.69
+   call 44  nominal  31.93  jitter mean  21.16  p10  13.50
+   call 45  nominal  26.87  jitter mean  20.22  p10  13.08
+   call 46  nominal  18.62  jitter mean  19.03  p10  18.53
+   call 47  nominal  24.55  jitter mean  18.59  p10  13.55
+   call 48  nominal  23.26  jitter mean  18.37  p10  10.96
+   tolerance copy 0: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 1: FAILED solver: ValueError('mesh too large for this machine: 331800 unknowns > 330000 (thin or long pins and large volumes refine the mesh; use a thicker/shorter pin or less volume)')
+   tolerance copy 2: 15.58
+   tolerance copy 3: 31.38
+{"run": "D5_randstruct_s4", "nominal": 32.01, "jitter_mean": 28.06, "jitter_p10": 22.108, "robust_pick_i": 42, "robust_pick_mean": 28.06, "tolerance_mean": 23.48, "tolerance_min": 15.58}

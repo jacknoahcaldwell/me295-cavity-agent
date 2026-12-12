@@ -1,0 +1,118 @@
+{
+ "run_id": "F1_finish_s0_afb9f1c8_all_c250",
+ "tol_mm": 0.15,
+ "copies": 10,
+ "designs": {
+  "0348d5d5e11f7dc4": {
+   "objective": 47.362,
+   "structure": "tube (bent x4, radius x4, lobes m3) + 1 rod",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 40.943,
+     "nominal": 49.82,
+     "tracked": 25,
+     "eval_id": "c83ddd40b4eabf7d",
+     "n_dofs": 142980
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 47.414,
+     "nominal": 48.84,
+     "tracked": 25,
+     "eval_id": "9052d8012e906da5",
+     "n_dofs": 148731
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 40.873,
+     "nominal": 49.43,
+     "tracked": 24,
+     "eval_id": "a2aa72fb682a38b1",
+     "n_dofs": 138627
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 40.895,
+     "nominal": 45.51,
+     "tracked": 24,
+     "eval_id": "c58a4bbdde4bbc0b",
+     "n_dofs": 145050
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 39.587,
+     "nominal": 45.48,
+     "tracked": 24,
+     "eval_id": "58435e5440df5c69",
+     "n_dofs": 143991
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 32.754,
+     "nominal": 39.85,
+     "tracked": 23,
+     "eval_id": "671a149cd203c80c",
+     "n_dofs": 146268
+    },
+    {
+     "k": 6,
+     "ok": true,
+     "reason": null,
+     "objective": 41.451,
+     "nominal": 44.58,
+     "tracked": 24,
+     "eval_id": "ec93f58bbb4cc22a",
+     "n_dofs": 143760
+    },
+    {
+     "k": 7,
+     "ok": true,
+     "reason": null,
+     "objective": 43.442,
+     "nominal": 48.48,
+     "tracked": 25,
+     "eval_id": "abff092831aca786",
+     "n_dofs": 194949
+    },
+    {
+     "k": 8,
+     "ok": true,
+     "reason": null,
+     "objective": 42.124,
+     "nominal": 45.31,
+     "tracked": 24,
+     "eval_id": "300266a1975a9574",
+     "n_dofs": 151803
+    },
+    {
+     "k": 9,
+     "ok": true,
+     "reason": null,
+     "objective": 45.34,
+     "nominal": 50.77,
+     "tracked": 25,
+     "eval_id": "3ac6d94ddd74aef2",
+     "n_dofs": 142359
+    }
+   ],
+   "n_ok": 10,
+   "mean": 41.482,
+   "sd": 3.874,
+   "min": 32.754,
+   "mean_failed_as_zero": 41.482
+  }
+ }
+}

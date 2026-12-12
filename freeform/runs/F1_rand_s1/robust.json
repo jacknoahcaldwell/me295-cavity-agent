@@ -1,0 +1,78 @@
+{
+ "run_id": "F1_rand_s1",
+ "tol_mm": 0.15,
+ "copies": 6,
+ "designs": {
+  "e1f68e3369977907": {
+   "objective": 43.319,
+   "structure": "tube (bent x3, radius x3, dimple, lobes m4) + 4 rod, 1 plate, 1 bump, rod x3",
+   "copies": [
+    {
+     "k": 0,
+     "ok": true,
+     "reason": null,
+     "objective": 36.524,
+     "nominal": 42.44,
+     "tracked": 27,
+     "eval_id": "a794c305d5ca0ba8",
+     "n_dofs": 281901
+    },
+    {
+     "k": 1,
+     "ok": true,
+     "reason": null,
+     "objective": 32.473,
+     "nominal": 37.89,
+     "tracked": 26,
+     "eval_id": "9a29589c77bb9984",
+     "n_dofs": 294189
+    },
+    {
+     "k": 2,
+     "ok": true,
+     "reason": null,
+     "objective": 36.273,
+     "nominal": 39.52,
+     "tracked": 24,
+     "eval_id": "6599c22b4c829c07",
+     "n_dofs": 280506
+    },
+    {
+     "k": 3,
+     "ok": true,
+     "reason": null,
+     "objective": 37.736,
+     "nominal": 41.73,
+     "tracked": 26,
+     "eval_id": "7598889595a91ccf",
+     "n_dofs": 288099
+    },
+    {
+     "k": 4,
+     "ok": true,
+     "reason": null,
+     "objective": 33.811,
+     "nominal": 42.44,
+     "tracked": 26,
+     "eval_id": "55ee29a884f97f23",
+     "n_dofs": 385071
+    },
+    {
+     "k": 5,
+     "ok": true,
+     "reason": null,
+     "objective": 40.418,
+     "nominal": 47.39,
+     "tracked": 28,
+     "eval_id": "a014a3e7e087c87e",
+     "n_dofs": 262395
+    }
+   ],
+   "n_ok": 6,
+   "mean": 36.206,
+   "sd": 2.823,
+   "min": 32.473,
+   "mean_failed_as_zero": 36.206
+  }
+ }
+}

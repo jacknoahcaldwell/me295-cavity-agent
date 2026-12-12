@@ -1,0 +1,52 @@
+
+==== START 12-01 15:36:47 attempt 1
+[D5_fixed3_s4]  1/48 explore   pins=3 obj=34.070 best=34.070
+[D5_fixed3_s4]  2/48 explore   pins=3 obj=13.160 best=34.070
+[D5_fixed3_s4]  3/48 explore   pins=3 obj=6.690 best=34.070
+[D5_fixed3_s4]  4/48 explore   pins=3 obj=9.770 best=34.070
+[D5_fixed3_s4]  5/48 explore   pins=3 obj=24.690 best=34.070
+[D5_fixed3_s4]  6/48 explore   pins=3 obj=26.870 best=34.070
+[D5_fixed3_s4]  7/48 explore   pins=3 obj=38.150 best=38.150
+[D5_fixed3_s4]  8/48 explore   pins=3 obj=20.430 best=38.150
+[D5_fixed3_s4]  9/48 explore   pins=3 obj=9.980 best=38.150
+[D5_fixed3_s4] 10/48 explore   pins=3 obj=32.000 best=38.150
+[D5_fixed3_s4] 11/48 explore   pins=3 obj=16.320 best=38.150
+[D5_fixed3_s4] 12/48 explore   pins=3 obj=20.580 best=38.150
+[D5_fixed3_s4] 13/48 explore   pins=3 obj=13.280 best=38.150
+[D5_fixed3_s4] 14/48 explore   pins=3 obj=25.540 best=38.150
+[D5_fixed3_s4] 15/48 explore   pins=3 obj=8.090 best=38.150
+[D5_fixed3_s4] 16/48 explore   pins=3 obj=11.430 best=38.150
+[D5_fixed3_s4] 17/48 climb     pins=3 obj=18.890 best=38.150
+[D5_fixed3_s4] 18/48 climb     pins=3 obj=21.150 best=38.150
+[D5_fixed3_s4] 19/48 climb     pins=3 obj=26.740 best=38.150
+[D5_fixed3_s4] 20/48 climb     pins=3 obj=24.040 best=38.150
+[D5_fixed3_s4] 21/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s4] 22/48 climb     pins=3 obj=26.120 best=38.150
+[D5_fixed3_s4] 23/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s4] 24/48 climb     pins=3 obj=19.080 best=38.150
+   solver process crashed (exit 3221225477)
+[D5_fixed3_s4] 25/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver process crashed (exit 3221225477)
+[D5_fixed3_s4] 26/48 climb     pins=3 obj=31.070 best=38.150
+[D5_fixed3_s4] 27/48 climb     pins=3 obj=37.510 best=38.150
+[D5_fixed3_s4] 28/48 climb     pins=3 obj=30.980 best=38.150
+[D5_fixed3_s4] 29/48 climb     pins=3 obj=30.240 best=38.150
+[D5_fixed3_s4] 30/48 climb     pins=3 obj=33.400 best=38.150
+[D5_fixed3_s4] 31/48 climb     pins=3 obj=29.780 best=38.150
+[D5_fixed3_s4] 32/48 climb     pins=3 obj=25.350 best=38.150
+[D5_fixed3_s4] 33/48 climb     pins=3 obj=27.850 best=38.150
+[D5_fixed3_s4] 34/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s4] 35/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s4] 36/48 climb     pins=3 obj=22.690 best=38.150
+[D5_fixed3_s4] 37/48 climb     pins=3 obj=26.980 best=38.150
+[D5_fixed3_s4] 38/48 climb     pins=3 obj=31.170 best=38.150
+[D5_fixed3_s4] 39/48 climb     pins=3 obj=19.590 best=38.150
+[D5_fixed3_s4] 40/48 climb     pins=3 obj=32.410 best=38.150
+[D5_fixed3_s4] 41/48 climb     pins=3 obj=22.990 best=38.150
+[D5_fixed3_s4] 42/48 climb     pins=3 obj=36.730 best=38.150
+[D5_fixed3_s4] 43/48 climb     pins=3 obj=32.180 best=38.150
+[D5_fixed3_s4] 44/48 climb     pins=3 obj=27.870 best=38.150
+[D5_fixed3_s4] 45/48 climb     pins=3 obj=32.790 best=38.150
+[D5_fixed3_s4] 46/48 climb     pins=3 obj=0.000 best=38.150  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s4] 47/48 climb     pins=3 obj=28.820 best=38.150
+[D5_fixed3_s4] 48/48 climb     pins=3 obj=29.210 best=38.150
+{"run_id": "D5_fixed3_s4", "best_dof": 38.15, "best_n_pins": 3, "n_failed": 6, "wall_s": 6121.2}

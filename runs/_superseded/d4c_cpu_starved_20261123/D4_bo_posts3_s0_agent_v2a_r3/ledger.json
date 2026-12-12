@@ -1,0 +1,73 @@
+{
+ "brief": "D4",
+ "budget": 12,
+ "used": 1,
+ "evals": [
+  {
+   "eval_id": "9af9b66f05fb71e3",
+   "spec": {
+    "family": "harmonic",
+    "params": {
+     "r0": 23.0,
+     "taper": 0.06,
+     "bulge": -0.06,
+     "m1": [
+      0.0,
+      0.0,
+      0.1,
+      0.06
+     ],
+     "m2": [
+      0.14,
+      0.0,
+      0.0,
+      0.1
+     ],
+     "m3": [
+      0.0,
+      0.09,
+      0.05,
+      0.0
+     ]
+    }
+   },
+   "ok": true,
+   "dof": 0.22,
+   "n_resolvable": 10,
+   "via": "evaluate"
+  }
+ ],
+ "base_template": {
+  "family": "frustum",
+  "params": {
+   "r_bot": "$r_bot",
+   "r_top": "$r_top"
+  },
+  "features3d": [
+   {
+    "type": "offaxis_post",
+    "end": "bottom",
+    "r_frac": "$rf0",
+    "angle_deg": "$th0",
+    "post_r": "$pr0",
+    "post_len": "$pl0"
+   },
+   {
+    "type": "offaxis_post",
+    "end": "bottom",
+    "r_frac": "$rf1",
+    "angle_deg": "$th1",
+    "post_r": "$pr1",
+    "post_len": "$pl1"
+   },
+   {
+    "type": "offaxis_post",
+    "end": "top",
+    "r_frac": "$rf2",
+    "angle_deg": "$th2",
+    "post_r": "$pr2",
+    "post_len": "$pl2"
+   }
+  ]
+ }
+}

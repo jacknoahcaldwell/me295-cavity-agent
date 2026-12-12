@@ -1,0 +1,365 @@
+{
+ "run_id": "D1_bo_frustum_s0_local_hill05_c101",
+ "mode": "hill",
+ "brief": "D1",
+ "budget": 12,
+ "seed": 101,
+ "template": {
+  "family": "frustum",
+  "params": {
+   "r_bot": "$r_bot",
+   "r_top": "$r_top"
+  }
+ },
+ "bounds": {
+  "r_bot": [
+   12.0,
+   70.0
+  ],
+  "r_top": [
+   12.0,
+   70.0
+  ]
+ },
+ "best": {
+  "i": 3,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 17.551,
+    "r_top": 14.9274
+   }
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 13.466829909482422,
+  "n_resolvable": 13,
+  "n_trackable": 15,
+  "eval_id": "ff6fe39a19a40a59",
+  "seconds": 11.01,
+  "cached": false,
+  "mode": "hill",
+  "sigma": 0.032,
+  "accepted": true
+ },
+ "best_dof": 13.466829909482422,
+ "best_so_far": [
+  12.995402936313607,
+  12.995402936313607,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422,
+  13.466829909482422
+ ],
+ "history": [
+  {
+   "i": 1,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 16.126,
+     "r_top": 15.1171
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.995402936313607,
+   "n_resolvable": 13,
+   "n_trackable": 14,
+   "eval_id": "1d5c4c866e10b146",
+   "seconds": 20.48,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.05,
+   "accepted": false
+  },
+  {
+   "i": 2,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 13.658,
+     "r_top": 13.8108
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.00515786525714,
+   "n_resolvable": 11,
+   "n_trackable": 13,
+   "eval_id": "8a875a6582b98824",
+   "seconds": 7.38,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.04,
+   "accepted": false
+  },
+  {
+   "i": 3,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 17.551,
+     "r_top": 14.9274
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 13.466829909482422,
+   "n_resolvable": 13,
+   "n_trackable": 15,
+   "eval_id": "ff6fe39a19a40a59",
+   "seconds": 11.01,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.032,
+   "accepted": true
+  },
+  {
+   "i": 4,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 19.521,
+     "r_top": 16.8421
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.509931336615567,
+   "n_resolvable": 11,
+   "n_trackable": 14,
+   "eval_id": "79486236d4588c99",
+   "seconds": 17.67,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.048,
+   "accepted": false
+  },
+  {
+   "i": 5,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 15.6276,
+     "r_top": 17.0745
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.994700185211682,
+   "n_resolvable": 13,
+   "n_trackable": 14,
+   "eval_id": "9efdde62d9da26b4",
+   "seconds": 10.11,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.0384,
+   "accepted": false
+  },
+  {
+   "i": 6,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 14.6138,
+     "r_top": 14.3357
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.993174781625171,
+   "n_resolvable": 11,
+   "n_trackable": 12,
+   "eval_id": "6218ebddb71af4d5",
+   "seconds": 7.41,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.03072,
+   "accepted": false
+  },
+  {
+   "i": 7,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 16.9276,
+     "r_top": 12.4636
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.999020778226756,
+   "n_resolvable": 11,
+   "n_trackable": 12,
+   "eval_id": "0b73a437a8ef844c",
+   "seconds": 13.38,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.02458,
+   "accepted": false
+  },
+  {
+   "i": 8,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 17.4251,
+     "r_top": 16.8015
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.79460545705046,
+   "n_resolvable": 11,
+   "n_trackable": 13,
+   "eval_id": "2cedd9dc302a6430",
+   "seconds": 18.7,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.01966,
+   "accepted": false
+  },
+  {
+   "i": 9,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 17.2407,
+     "r_top": 13.8258
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.998618169306818,
+   "n_resolvable": 11,
+   "n_trackable": 12,
+   "eval_id": "0350eca67779d29b",
+   "seconds": 13.76,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.01573,
+   "accepted": false
+  },
+  {
+   "i": 10,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 17.4845,
+     "r_top": 15.5506
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 9.997991942235076,
+   "n_resolvable": 10,
+   "n_trackable": 11,
+   "eval_id": "21591011a9d645f0",
+   "seconds": 12.05,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.01258,
+   "accepted": false
+  },
+  {
+   "i": 11,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 17.6638,
+     "r_top": 14.9259
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 11.99676874704424,
+   "n_resolvable": 12,
+   "n_trackable": 13,
+   "eval_id": "f7d09baab4e213dc",
+   "seconds": 14.6,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.01007,
+   "accepted": false
+  },
+  {
+   "i": 12,
+   "spec": {
+    "family": "frustum",
+    "params": {
+     "r_bot": 16.8927,
+     "r_top": 15.1615
+    }
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 10.998026180966797,
+   "n_resolvable": 11,
+   "n_trackable": 12,
+   "eval_id": "c83d6d4a12927927",
+   "seconds": 14.11,
+   "cached": false,
+   "mode": "hill",
+   "sigma": 0.00805,
+   "accepted": false
+  }
+ ],
+ "x_unit": [
+  [
+   0.07113861128243293,
+   0.053742362022524685
+  ],
+  [
+   0.02858605194154383,
+   0.031220490446350706
+  ],
+  [
+   0.09570614126347934,
+   0.050473166410635144
+  ],
+  [
+   0.12967281426217098,
+   0.08348513705889651
+  ],
+  [
+   0.06254515103938871,
+   0.08749140890689994
+  ],
+  [
+   0.04506536356594731,
+   0.04027130592238183
+  ],
+  [
+   0.08495920782868259,
+   0.007993090695763566
+  ],
+  [
+   0.09353679047392117,
+   0.08278480798132881
+  ],
+  [
+   0.09035640081581546,
+   0.03147920820889852
+  ],
+  [
+   0.09456042033624008,
+   0.06121802093982723
+  ],
+  [
+   0.09765113850030702,
+   0.050446332430096705
+  ],
+  [
+   0.08435758467724942,
+   0.05450787808931117
+  ]
+ ],
+ "wall_s": 180.8
+}

@@ -1,0 +1,86 @@
+== status
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 0, "post_r": 4, "post_len": 30}, {"type": "offaxis_post", "end": "top", "r_frac": 0.7, "angle_deg": 150, "post_r": 3, "post_len": 20}]}
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18},
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18}, {
+[D5_agent_s3]  1/48 propose   pins=3 obj=13.810 best=13.810
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18},
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18}, {
+[D5_agent_s3]  2/48 propose   pins=4 obj=18.620 best=18.620
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18},
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18}, {
+[D5_agent_s3]  3/48 propose   pins=5 obj=0.000 best=18.620  FAILED: solver: NgException('Meshing failed!')
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18}, {
+[D5_agent_s3]  4/48 propose   pins=5 obj=17.430 best=18.620
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18},
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.55, "angle_deg": 20, "post_r": 3, "post_len": 25}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.75, "angle_deg": 145, "post_r": 2.5, "post_len": 18}, {
+[D5_agent_s3]  5/48 propose   pins=6 obj=0.000 best=18.620  FAILED: solver: NgException('Meshing failed!')
+== status
+== climb --eval-id eff9e22681024564 --calls 6
+[D5_agent_s3]  6/48 climb     pins=4 obj=0.000 best=18.620  FAILED: solver: ValueError('mesh too large for this machine: 334095 unknowns >
+[D5_agent_s3]  7/48 climb     pins=4 obj=9.340 best=18.620
+[D5_agent_s3]  8/48 climb     pins=4 obj=0.000 best=18.620  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3]  9/48 climb     pins=4 obj=11.990 best=18.620
+[D5_agent_s3] 10/48 climb     pins=4 obj=0.000 best=18.620  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 11/48 climb     pins=4 obj=11.410 best=18.620
+== show --eval-id 03291ca447cc9f02
+== show --eval-id 8bd65e2787246c44
+== show --eval-id 749fff1856420452
+== check --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 10, "post_r": 4, "post_len": 26}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.62, "angle_deg": 165, "post_r": 3.5, "post_len": 18}, 
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 10, "post_r": 4, "post_len": 26}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.62, "angle_deg": 165, "post_r": 3.5, "post_len": 18}, {"
+[D5_agent_s3] 12/48 propose   pins=4 obj=20.570 best=20.570
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 0, "post_r": 4, "post_len": 26}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.6, "angle_deg": 110, "post_r": 3.5, "post_len": 18}, {"ty
+[D5_agent_s3] 13/48 propose   pins=4 obj=22.430 best=22.430
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 0, "post_r": 4, "post_len": 26}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.6, "angle_deg": 110, "post_r": 3.5, "post_len": 18}, {"ty
+[D5_agent_s3] 14/48 propose   pins=5 obj=16.180 best=22.430
+== try --spec {"family": "frustum", "params": {"r_bot": 26, "r_top": 22}, "features3d": [{"type": "offaxis_post", "end": "bottom", "r_frac": 0.5, "angle_deg": 0, "post_r": 4, "post_len": 26}, {"type": "offaxis_post", "end": "bottom", "r_frac": 0.6, "angle_deg": 135, "post_r": 3.5, "post_len": 18}, {"ty
+[D5_agent_s3] 15/48 propose   pins=4 obj=12.720 best=22.430
+== climb --eval-id 84608b06fe08483f --calls 4
+[D5_agent_s3] 16/48 climb     pins=4 obj=31.300 best=31.300
+[D5_agent_s3] 17/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 18/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 19/48 climb     pins=4 obj=27.590 best=31.300
+== show --eval-id e28902c20335b55c
+== show --eval-id 3fead4b8df775506
+== show --eval-id 07849880205ab6d9
+== climb --eval-id c49e54c810fadc6e --calls 8
+[D5_agent_s3] 20/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 21/48 climb     pins=4 obj=27.710 best=31.300
+[D5_agent_s3] 22/48 climb     pins=4 obj=28.330 best=31.300
+[D5_agent_s3] 23/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 24/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 25/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 26/48 climb     pins=4 obj=0.000 best=31.300  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 27/48 climb     pins=4 obj=22.750 best=31.300
+== show --eval-id 4a1f53ae4bc133fb
+== show --eval-id c8d880dddc0ee68a
+== show --eval-id 7cbdda1197a7d7b4
+== show --eval-id 06e19acefbc222ca
+== show --eval-id e2b64b01b4b0d7f1
+== climb --eval-id c49e54c810fadc6e --calls 11
+[D5_agent_s3] 28/48 climb     pins=4 obj=20.730 best=31.300
+[D5_agent_s3] 29/48 climb     pins=4 obj=29.280 best=31.300
+[D5_agent_s3] 30/48 climb     pins=4 obj=28.540 best=31.300
+[D5_agent_s3] 31/48 climb     pins=4 obj=35.260 best=35.260
+[D5_agent_s3] 32/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 33/48 climb     pins=4 obj=21.410 best=35.260
+[D5_agent_s3] 34/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 35/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 36/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 37/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 38/48 climb     pins=4 obj=19.130 best=35.260
+== show --eval-id 7ee735a232d80383
+== show --eval-id 5b3c8f3b8228f83f
+== climb --eval-id ee38cfe757c0af69 --calls 10
+[D5_agent_s3] 39/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 40/48 climb     pins=4 obj=26.910 best=35.260
+[D5_agent_s3] 41/48 climb     pins=4 obj=26.580 best=35.260
+[D5_agent_s3] 42/48 climb     pins=4 obj=27.370 best=35.260
+[D5_agent_s3] 43/48 climb     pins=4 obj=35.190 best=35.260
+[D5_agent_s3] 44/48 climb     pins=4 obj=25.810 best=35.260
+   solver process crashed (exit 3221225477)
+[D5_agent_s3] 45/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver process crashed (exit 3221225477)
+[D5_agent_s3] 46/48 climb     pins=4 obj=0.000 best=35.260  FAILED: solver: NgException('Meshing failed!')
+[D5_agent_s3] 47/48 climb     pins=4 obj=20.090 best=35.260
+[D5_agent_s3] 48/48 climb     pins=4 obj=17.710 best=35.260
+== status
+== validate --decision {"decision": "deliver", "diagnosis": "Ambiguity, not precision, was binding throughout. First design (3 pins, 13.81): ambiguous_3d 0.826 (same-height ring twins 0.287, other twins 0.47), 19/28 windows tracked (8 dark, 1 crowded), top fifth 0.041, 180-240 deg sector 0.051. Axial z

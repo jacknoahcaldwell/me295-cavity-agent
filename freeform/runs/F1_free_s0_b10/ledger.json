@@ -1,0 +1,1007 @@
+{
+ "brief": "F1",
+ "budget": 10,
+ "seed": 0,
+ "variant": "full",
+ "n_cmd": 7,
+ "used": 10,
+ "free_fails": 0,
+ "history": [
+  {
+   "i": 1,
+   "call": 1,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": []
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 7.212,
+   "nominal": 11.56,
+   "n_trackable": 22,
+   "eval_id": "e99caf58cbab19b0",
+   "seconds": 18.43,
+   "cached": false,
+   "n_dofs": 63189,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3)",
+   "mode": "free",
+   "cmd": 0,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 2,
+   "call": 2,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 90.0,
+     "radius": [
+      26.0,
+      24.0,
+      26.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       3.0,
+       2.0
+      ],
+      [
+       0.0,
+       4.0
+      ]
+     ],
+     "terms": []
+    },
+    "metal": [
+     {
+      "type": "bump",
+      "c": [
+       0.08,
+       1.0,
+       0.0
+      ],
+      "r": 6.0,
+      "repeat": {
+       "n": 7,
+       "dt": 0.14,
+       "dphi": 77.0
+      }
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 0.641,
+   "nominal": 1.11,
+   "n_trackable": 17,
+   "eval_id": "5f5fe274fcfec1d7",
+   "seconds": 14.83,
+   "cached": false,
+   "n_dofs": 71091,
+   "failed_stage": null,
+   "structure": "tube (bent x3, radius x3) + bump x7",
+   "mode": "free",
+   "cmd": 1,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 3,
+   "call": 3,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 85.0,
+     "stations": [
+      {
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": [
+        24.0,
+        26.0,
+        29.0,
+        27.0,
+        23.0,
+        21.0,
+        22.0,
+        23.0
+       ]
+      },
+      {
+       "c": [
+        3.0,
+        1.0
+       ],
+       "r": [
+        28.0,
+        27.0,
+        24.0,
+        22.0,
+        24.0,
+        28.0,
+        31.0,
+        30.0
+       ]
+      },
+      {
+       "c": [
+        5.0,
+        -2.0
+       ],
+       "r": [
+        22.0,
+        25.0,
+        28.0,
+        30.0,
+        27.0,
+        23.0,
+        20.0,
+        21.0
+       ]
+      },
+      {
+       "c": [
+        2.0,
+        2.0
+       ],
+       "r": [
+        27.0,
+        23.0,
+        21.0,
+        24.0,
+        28.0,
+        30.0,
+        29.0,
+        28.0
+       ]
+      },
+      {
+       "c": [
+        -1.0,
+        0.0
+       ],
+       "r": [
+        23.0,
+        24.0,
+        26.0,
+        25.0,
+        22.0,
+        21.0,
+        23.0,
+        24.0
+       ]
+      }
+     ]
+    },
+    "metal": []
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 2.28,
+   "nominal": 5.01,
+   "n_trackable": 17,
+   "eval_id": "fb05e294429c2080",
+   "seconds": 19.27,
+   "cached": false,
+   "n_dofs": 46287,
+   "failed_stage": null,
+   "structure": "grid 5x8",
+   "mode": "free",
+   "cmd": 2,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 4,
+   "call": 4,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "rod",
+      "a": [
+       0.02,
+       1.0,
+       30.0
+      ],
+      "b": [
+       0.18,
+       0.25,
+       30.0
+      ],
+      "ra": 4.0,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.72,
+       1.0,
+       230.0
+      ],
+      "b": [
+       0.93,
+       0.3,
+       230.0
+      ],
+      "ra": 4.0,
+      "rb": 2.5
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 12.218,
+   "nominal": 16.17,
+   "n_trackable": 22,
+   "eval_id": "ff1ac9f0ba8825cd",
+   "seconds": 46.36,
+   "cached": false,
+   "n_dofs": 110625,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 2 rod",
+   "mode": "free",
+   "cmd": 3,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 5,
+   "call": 5,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.32,
+       1.0,
+       300.0
+      ],
+      "b": [
+       0.6,
+       0.45,
+       300.0
+      ],
+      "width": 12.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.322,
+   "nominal": 21.57,
+   "n_trackable": 21,
+   "eval_id": "f32aede651e3c2d4",
+   "seconds": 42.27,
+   "cached": false,
+   "n_dofs": 61143,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate",
+   "mode": "free",
+   "cmd": 4,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 6,
+   "call": 6,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.32,
+       1.0,
+       300.0
+      ],
+      "b": [
+       0.6,
+       0.45,
+       300.0
+      ],
+      "width": 12.0,
+      "thick": 4.0,
+      "roll_deg": 0.0
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.02,
+       1.0,
+       30.0
+      ],
+      "b": [
+       0.18,
+       0.25,
+       30.0
+      ],
+      "ra": 4.0,
+      "rb": 2.5
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.72,
+       1.0,
+       140.0
+      ],
+      "b": [
+       0.93,
+       0.3,
+       140.0
+      ],
+      "ra": 4.0,
+      "rb": 2.5
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.632,
+   "nominal": 18.81,
+   "n_trackable": 21,
+   "eval_id": "fb99588f9821f18a",
+   "seconds": 48.09,
+   "cached": false,
+   "n_dofs": 109917,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "mode": "free",
+   "cmd": 5,
+   "by": "agent",
+   "phase": "propose"
+  },
+  {
+   "i": 7,
+   "call": 7,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.2905,
+       0.9245,
+       299.8868
+      ],
+      "b": [
+       0.514,
+       0.4402,
+       300.7942
+      ],
+      "width": 14.1949,
+      "thick": 3.1566,
+      "roll_deg": 173.9429
+     },
+     {
+      "type": "rod",
+      "a": [
+       -0.0556,
+       0.9705,
+       52.2171
+      ],
+      "b": [
+       0.3364,
+       0.2024,
+       57.5847
+      ],
+      "ra": 3.4078,
+      "rb": 2.4218
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.5796,
+       1.0546,
+       131.3786
+      ],
+      "b": [
+       0.8251,
+       0.3393,
+       127.9405
+      ],
+      "ra": 3.9701,
+      "rb": 1.9756
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 28.464,
+   "nominal": 38.01,
+   "n_trackable": 26,
+   "eval_id": "b1794fd6ca843c3f",
+   "seconds": 49.18,
+   "cached": false,
+   "n_dofs": 128070,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "mode": "free",
+   "cmd": 6,
+   "by": "agent",
+   "phase": "climb",
+   "sigma": 0.05,
+   "accepted": true
+  },
+  {
+   "i": 8,
+   "call": 8,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.2045,
+       0.939,
+       292.2851
+      ],
+      "b": [
+       0.6722,
+       0.5319,
+       348.5195
+      ],
+      "width": 13.7482,
+      "thick": 3.5869,
+      "roll_deg": 2.2888
+     },
+     {
+      "type": "rod",
+      "a": [
+       -0.1664,
+       0.9412,
+       62.3322
+      ],
+      "b": [
+       0.1982,
+       0.135,
+       31.9039
+      ],
+      "ra": 3.3921,
+      "rb": 2.4185
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.6994,
+       1.2213,
+       138.9581
+      ],
+      "b": [
+       0.96,
+       0.2172,
+       118.9968
+      ],
+      "ra": 4.0315,
+      "rb": 1.8464
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 24.941,
+   "nominal": 32.2,
+   "n_trackable": 25,
+   "eval_id": "9f77cb3058e598ef",
+   "seconds": 49.1,
+   "cached": false,
+   "n_dofs": 123237,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "mode": "free",
+   "cmd": 6,
+   "by": "agent",
+   "phase": "climb",
+   "sigma": 0.075,
+   "accepted": false
+  },
+  {
+   "i": 9,
+   "call": 9,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.3435,
+       0.9207,
+       314.8807
+      ],
+      "b": [
+       0.5771,
+       0.36,
+       295.6478
+      ],
+      "width": 15.6465,
+      "thick": 3.0,
+      "roll_deg": 3.7447
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.0493,
+       0.9485,
+       12.0739
+      ],
+      "b": [
+       0.4629,
+       0.2998,
+       43.4374
+      ],
+      "ra": 3.6827,
+      "rb": 2.8834
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.6307,
+       1.1002,
+       102.1662
+      ],
+      "b": [
+       0.8455,
+       0.2956,
+       119.5307
+      ],
+      "ra": 4.6239,
+      "rb": 1.678
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 15.878,
+   "nominal": 24.06,
+   "n_trackable": 21,
+   "eval_id": "e80161a554c2dcac",
+   "seconds": 49.53,
+   "cached": false,
+   "n_dofs": 132420,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "mode": "free",
+   "cmd": 6,
+   "by": "agent",
+   "phase": "climb",
+   "sigma": 0.06,
+   "accepted": false
+  },
+  {
+   "i": 10,
+   "call": 10,
+   "charged": true,
+   "spec": {
+    "body": {
+     "kind": "tube",
+     "height_mm": 80.0,
+     "radius": [
+      24.0,
+      28.0,
+      26.0,
+      22.0
+     ],
+     "centre": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       5.0,
+       0.0
+      ],
+      [
+       8.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.0
+      ]
+     ],
+     "terms": [
+      {
+       "type": "lobes",
+       "m": 3,
+       "amp": 0.1,
+       "phase_deg": 20.0,
+       "twist_deg": 120.0
+      },
+      {
+       "type": "ribs",
+       "n": 3,
+       "amp": 0.04,
+       "phase_deg": 0.0
+      }
+     ]
+    },
+    "metal": [
+     {
+      "type": "plate",
+      "a": [
+       0.3405,
+       0.9005,
+       287.0215
+      ],
+      "b": [
+       0.4541,
+       0.5827,
+       287.3567
+      ],
+      "width": 12.245,
+      "thick": 3.5344,
+      "roll_deg": 4.1081
+     },
+     {
+      "type": "rod",
+      "a": [
+       -0.1264,
+       0.8748,
+       22.2549
+      ],
+      "b": [
+       0.2579,
+       0.2053,
+       50.092
+      ],
+      "ra": 3.3544,
+      "rb": 2.5238
+     },
+     {
+      "type": "rod",
+      "a": [
+       0.5612,
+       0.9862,
+       130.8856
+      ],
+      "b": [
+       0.772,
+       0.4534,
+       113.9659
+      ],
+      "ra": 4.1237,
+      "rb": 2.1065
+     }
+    ]
+   },
+   "ok": true,
+   "reason": null,
+   "dof": 16.873,
+   "nominal": 22.62,
+   "n_trackable": 23,
+   "eval_id": "132c583c4b7f576c",
+   "seconds": 48.91,
+   "cached": false,
+   "n_dofs": 127380,
+   "failed_stage": null,
+   "structure": "tube (bent x4, radius x4, lobes m3, ribs n3) + 1 plate, 2 rod",
+   "mode": "free",
+   "cmd": 6,
+   "by": "agent",
+   "phase": "climb",
+   "sigma": 0.048,
+   "accepted": false
+  }
+ ],
+ "free_cmds": {
+  "status": 2,
+  "check": 17,
+  "show": 1,
+  "validate": 1
+ }
+}

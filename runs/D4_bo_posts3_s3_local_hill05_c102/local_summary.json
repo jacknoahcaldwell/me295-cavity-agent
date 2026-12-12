@@ -1,0 +1,77 @@
+{
+ "run_id": "D4_bo_posts3_s3_local_hill05_c102",
+ "baseline": "D4_bo_posts3_s3",
+ "method": "hill",
+ "tag": "hill05",
+ "seed": 102,
+ "extra": 12,
+ "brief": "D4",
+ "baseline_best_dof": 36.53,
+ "best_dof": 36.47,
+ "best": {
+  "i": 5,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 18.9775,
+    "r_top": 21.9031
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.7813,
+     "angle_deg": 346.5046,
+     "post_r": 2.5611,
+     "post_len": 56.6811
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.0991,
+     "angle_deg": 87.438,
+     "post_r": 5.5751,
+     "post_len": 22.0905
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.6069,
+     "angle_deg": 170.7596,
+     "post_r": 5.526,
+     "post_len": 33.3495
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 36.47,
+  "n_resolvable": 19,
+  "n_trackable": 26,
+  "eval_id": "67aae84699e9ce9a",
+  "seconds": 96.38,
+  "cached": false,
+  "mode": "hill",
+  "sigma": 0.02048,
+  "accepted": false
+ },
+ "best_so_far": [
+  32.36,
+  32.36,
+  32.36,
+  32.36,
+  36.47,
+  36.47,
+  36.47,
+  36.47,
+  36.47,
+  36.47,
+  36.47,
+  36.47
+ ],
+ "n_failed": 3,
+ "wall_s": 2113.9,
+ "sigma0": 0.05,
+ "n_free": 14,
+ "n_total": 14
+}

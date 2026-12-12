@@ -150,7 +150,11 @@ def build_prompt(brief, base, best, extra, variant="full"):
     ])
 
 
-def run_agent(ws, prompt, max_usd, log_path):
+def run_agent(ws, prompt, max_usd, log_path, schema=None, tool="agent/dk.py", timeout_s=None):
+    """schema / tool / timeout_s: for briefs with their own decision object and tool (D5:
+    agent/run_d5.py); the defaults are the D0-D4 round."""
+    schema = schema or DECISION_SCHEMA
+    timeout_s = timeout_s or AGENT_TIMEOUT_S
     cmd = [shutil.which("claude") or "claude", "-p",
            "--model", MODEL, "--effort", EFFORT,
            "--permission-mode", "dontAsk",
@@ -160,7 +164,7 @@ def run_agent(ws, prompt, max_usd, log_path):
            "--strict-mcp-config",
            "--max-budget-usd", str(max_usd),
            "--output-format", "stream-json", "--verbose",
-           "--json-schema", json.dumps(DECISION_SCHEMA)]
+           "--json-schema", json.dumps(schema)]
     env = dict(os.environ)
     env.pop("ANTHROPIC_API_KEY", None)                   # subscription login (course setup)
     env["ENABLE_CLAUDEAI_MCP_SERVERS"] = "false"
@@ -195,11 +199,11 @@ def run_agent(ws, prompt, max_usd, log_path):
             time.sleep(10)
             if result_seen is None and read_result() is not None:
                 result_seen = time.time()
-            if (result_seen and time.time() - result_seen > 60) or time.time() - t0 > AGENT_TIMEOUT_S:
+            if (result_seen and time.time() - result_seen > 60) or time.time() - t0 > timeout_s:
                 kill_tree(p.pid)
                 break
         rc = p.wait()
-    sweep_dk_processes()
+    sweep_dk_processes(tool)
     return rc, read_result(), round(time.time() - t0, 1)
 
 
@@ -210,11 +214,12 @@ def kill_tree(pid):
     subprocess.run(["taskkill", "/T", "/F", "/PID", str(pid)], capture_output=True)
 
 
-def sweep_dk_processes():
-    """Kill orphaned ./dk solvers (rounds run one at a time, so any dk.py process is ours)."""
+def sweep_dk_processes(tool="agent/dk.py"):
+    """Kill orphaned ./dk solvers (rounds run one at a time, so any dk.py process is ours).
+    Only processes whose command line names `tool` are touched, with their children."""
     ps = ("Get-CimInstance Win32_Process -Filter \"name='python.exe'\" | "
-          "Where-Object { $_.CommandLine -like '*agent/dk.py*' } | "
-          "ForEach-Object { taskkill /T /F /PID $_.ProcessId | Out-Null; $_.ProcessId }")
+          "Where-Object { $_.CommandLine -like '*%s*' } | "
+          "ForEach-Object { taskkill /T /F /PID $_.ProcessId | Out-Null; $_.ProcessId }" % tool)
     out = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True)
     if out.stdout.strip():
         print("swept leftover dk processes:", out.stdout.split())

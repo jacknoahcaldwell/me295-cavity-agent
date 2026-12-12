@@ -1,0 +1,9 @@
+
+==== START 12-01 11:28:08 attempt 1
+[D5_fixed3_s0_b6]  1/6 explore   pins=3 obj=21.880 best=21.880
+[D5_fixed3_s0_b6]  2/6 explore   pins=3 obj=21.260 best=21.880
+[D5_fixed3_s0_b6]  3/6 explore   pins=3 obj=20.200 best=21.880
+[D5_fixed3_s0_b6]  4/6 explore   pins=3 obj=0.000 best=21.880  FAILED: solver: NgException('Meshing failed!')
+[D5_fixed3_s0_b6]  5/6 explore   pins=3 obj=0.000 best=21.880  FAILED: solver: ValueError('mesh too large for this machine: 400311 unknowns >
+[D5_fixed3_s0_b6]  6/6 explore   pins=3 obj=0.000 best=21.880  FAILED: solver: NgException('Meshing failed!')
+{"run_id": "D5_fixed3_s0_b6", "best_dof": 21.88, "best_n_pins": 3, "n_failed": 3, "wall_s": 989.2}

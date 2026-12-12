@@ -1,0 +1,7 @@
+
+==== START 12-03 00:15:59 attempt 1
+   tolerance copy 0: 26.95
+   tolerance copy 1: 31.53
+   tolerance copy 2: FAILED solver: NgException('Meshing failed!')
+   tolerance copy 3: FAILED solver: NgException('OCC-Triangulation could not be built for face 8')
+{"run": "D6_predgreedy_s1", "best": 39.504, "tolerance_mean": 29.24, "tolerance_min": 26.954}

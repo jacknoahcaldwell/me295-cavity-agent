@@ -1,0 +1,94 @@
+== 12-03 10:29:40  status
+== 12-03 10:30:05  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": [{"type": "rod", "a": [0.0, 0.4, 20], "b": [0.45, 0.5, 35], "ra": 3.5, "rb": 2.5}, {"type": "plate", "a": [0.2, 1.1, 200], "b": [0.6, 1.1, 200], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "cut", "end": "bottom",
+== 12-03 10:31:12  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.
+== 12-03 10:31:27  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.
+== 12-03 10:31:43  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.
+== 12-03 10:32:03  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.0,
+[D6_agent_s2]  1/48 propose  prims=4 obj=20.569 best=20.569
+== 12-03 10:34:37  maps --eval-id dca30682812f52b8
+== 12-03 10:36:04  predict --eval-id dca30682812f52b8 --add [{"type":"cut","end":"top","t":1.15,"tilt_deg":50,"toward_deg":60},{"type":"cut","end":"top","t":1.0,"tilt_deg":55,"toward_deg":200},{"type":"rod","a":[1.35,0.0,0],"b":[0.75,0.0,0],"ra":3,"rb":2.5},{"type":"rod","a":[1.2,0.3,100],"b":[0.7,0.6,140],"ra":3,"rb"
+== 12-03 10:36:24  predict --eval-id dca30682812f52b8 --add [{"type":"cut","end":"top","t":1.0,"tilt_deg":50,"toward_deg":60},{"type":"cut","end":"top","t":0.9,"tilt_deg":55,"toward_deg":200},{"type":"rod","a":[1.35,0.0,0],"b":[0.75,0.0,0],"ra":3,"rb":2.5},{"type":"rod","a":[1.2,0.3,100],"b":[0.7,0.6,140],"ra":3,"rb":
+== 12-03 10:38:47  predict --eval-id dca30682812f52b8 --add [{"type":"bump","c":[0.9,1.0,20],"r":5},{"type":"bump","c":[0.9,1.0,140],"r":5},{"type":"bump","c":[0.9,1.0,200],"r":5},{"type":"bump","c":[0.9,1.0,260],"r":5},{"type":"bump","c":[0.9,1.0,320],"r":5},{"type":"bump","c":[0.75,1.0,80],"r":5},{"type":"bump","c":
+== 12-03 10:40:24  check --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.
+== 12-03 10:40:39  try --spec {"family": "frustum", "params": {"r_bot": 32, "r_top": 22}, "metal": [{"type": "rod", "a": [0.15, 1.1, 10], "b": [0.6, 0.35, 35], "ra": 3, "rb": 2.5}, {"type": "plate", "a": [0.1, 1.05, 130], "b": [0.55, 1.05, 130], "width": 16, "thick": 4, "roll_deg": 0}, {"type": "bump", "c": [0.7, 1.0,
+[D6_agent_s2]  2/48 propose  prims=6 obj=15.304 best=20.569
+== 12-03 10:41:55  show --eval-id 118bd460ddf5b40c
+== 12-03 10:43:17  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 35, "toward_deg": 200}, {"type": "plate", "a": [0.2, 1.05, 80], "b": [0.85, 1.05, 80], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "rod", "a": [0.3, 1.1, 32
+== 12-03 10:43:37  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 35, "toward_deg": 200}, {"type": "plate", "a": [-0.05, 1.05, 80], "b": [0.85, 1.05, 80], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "rod", "a": [0.3, 1.1, 
+== 12-03 10:44:02  status
+== 12-03 10:44:18  try --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 35, "toward_deg": 200}, {"type": "plate", "a": [-0.05, 1.05, 80], "b": [0.85, 1.05, 80], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "rod", "a": [0.3, 1.1, 32
+[D6_agent_s2]  3/48 propose  prims=5 obj=24.439 best=24.439
+== 12-03 10:46:16  predict --eval-id bcf3be96e790e732 --add [{"type":"rod","a":[0.55,1.1,30],"b":[0.85,0.45,60],"ra":3,"rb":2.5},{"type":"rod","a":[0.1,1.1,250],"b":[0.45,0.4,230],"ra":3,"rb":2.5},{"type":"rod","a":[1.15,0.5,300],"b":[0.85,0.5,320],"ra":3,"rb":2.5},{"type":"rod","a":[0.05,0.5,120],"b":[0.35,0.4,110],"
+== 12-03 10:48:17  check --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 35, "toward_deg": 200}, {"type": "plate", "a": [-0.05, 1.05, 80], "b": [0.85, 1.05, 80], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "rod", "a": [0.3, 1.1, 
+== 12-03 10:48:37  try --spec {"family": "frustum", "params": {"r_bot": 28, "r_top": 20}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 35, "toward_deg": 200}, {"type": "plate", "a": [-0.05, 1.05, 80], "b": [0.85, 1.05, 80], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "rod", "a": [0.3, 1.1, 32
+[D6_agent_s2]  4/48 propose  prims=6 obj=25.738 best=25.738
+== 12-03 10:55:15  maps --eval-id 73e0434c6c7daea0
+== 12-03 10:55:40  climb --eval-id 73e0434c6c7daea0 --calls 8
+[D6_agent_s2]  5/48 climb    prims=6 obj=14.936 best=25.738
+[D6_agent_s2]  6/48 climb    prims=6 obj=23.117 best=25.738
+[D6_agent_s2]  7/48 climb    prims=6 obj=24.882 best=25.738
+[D6_agent_s2]  8/48 climb    prims=6 obj=20.177 best=25.738
+[D6_agent_s2]  9/48 climb    prims=6 obj=27.295 best=27.295
+[D6_agent_s2] 10/48 climb    prims=6 obj=25.399 best=27.295
+[D6_agent_s2] 11/48 climb    prims=6 obj=29.034 best=29.034
+[D6_agent_s2] 12/48 climb    prims=6 obj=25.074 best=29.034
+== 12-03 11:36:31  predict --eval-id 526a975dc0b79bc3 --add [{"type":"bump","c":[0.9,1.0,30],"r":5},{"type":"bump","c":[0.9,1.0,270],"r":5},{"type":"bump","c":[0.15,1.0,330],"r":5},{"type":"bump","c":[0.15,1.0,120],"r":5},{"type":"bump","c":[0.7,1.0,330],"r":5},{"type":"bump","c":[0.35,1.0,30],"r":5},{"type":"bump","c
+== 12-03 11:38:18  predict --eval-id 526a975dc0b79bc3 --add [{"type":"bump","c":[0.95,1.0,120],"r":5},{"type":"bump","c":[0.95,1.0,160],"r":5},{"type":"bump","c":[0.9,1.0,140],"r":5},{"type":"bump","c":[1.0,1.0,140],"r":5},{"type":"bump","c":[0.95,1.0,140],"r":4},{"type":"bump","c":[0.95,1.0,140],"r":6},{"type":"bump"
+== 12-03 11:39:45  check --spec {"family": "frustum", "params": {"r_bot": 28.6206, "r_top": 20.4776}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 31.9828, "toward_deg": 186.49}, {"type": "plate", "a": [-0.0757, 1.1261, 80.0755], "b": [0.9722, 1.0078, 88.4969], "width": 23.2235, "thick": 3.8926, "r
+== 12-03 11:40:05  try --spec {"family": "frustum", "params": {"r_bot": 28.6206, "r_top": 20.4776}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 31.9828, "toward_deg": 186.49}, {"type": "plate", "a": [-0.0757, 1.1261, 80.0755], "b": [0.9722, 1.0078, 88.4969], "width": 23.2235, "thick": 3.8926, "rol
+[D6_agent_s2] 13/48 propose  prims=7 obj=23.093 best=29.034
+== 12-03 11:44:48  show --eval-id b2e422cf2e3e192a
+== 12-03 11:45:08  climb --eval-id 526a975dc0b79bc3 --calls 12
+[D6_agent_s2] 14/48 climb    prims=6 obj=16.785 best=29.034
+[D6_agent_s2] 15/48 climb    prims=6 obj=26.588 best=29.034
+[D6_agent_s2] 15/48 climb    prims=6 obj=0.000 best=29.034  FAILED, not charged (1 of 20): solver: NgException('Meshing failed!')
+[D6_agent_s2] 16/48 climb    prims=6 obj=19.909 best=29.034
+[D6_agent_s2] 17/48 climb    prims=6 obj=30.843 best=30.843
+[D6_agent_s2] 18/48 climb    prims=6 obj=17.268 best=30.843
+[D6_agent_s2] 19/48 climb    prims=6 obj=23.174 best=30.843
+[D6_agent_s2] 20/48 climb    prims=6 obj=24.932 best=30.843
+[D6_agent_s2] 21/48 climb    prims=6 obj=18.878 best=30.843
+[D6_agent_s2] 21/48 climb    prims=6 obj=0.000 best=30.843  FAILED, not charged (2 of 20): solver: NgException('Meshing failed!')
+[D6_agent_s2] 21/48 climb    prims=6 obj=0.000 best=30.843  FAILED, not charged (3 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_agent_s2] 22/48 climb    prims=6 obj=27.721 best=30.843
+[D6_agent_s2] 23/48 climb    prims=6 obj=27.972 best=30.843
+[D6_agent_s2] 24/48 climb    prims=6 obj=25.926 best=30.843
+[D6_agent_s2] 25/48 climb    prims=6 obj=27.438 best=30.843
+== 12-03 12:58:28  climb --eval-id a016113d819840f2 --calls 7 --free metal[3],metal[4]
+[D6_agent_s2] 26/48 climb    prims=6 obj=28.025 best=30.843
+[D6_agent_s2] 27/48 climb    prims=6 obj=26.167 best=30.843
+[D6_agent_s2] 28/48 climb    prims=6 obj=26.277 best=30.843
+[D6_agent_s2] 29/48 climb    prims=6 obj=30.598 best=30.843
+[D6_agent_s2] 30/48 climb    prims=6 obj=27.815 best=30.843
+   solver process crashed (exit 3221225477)
+[D6_agent_s2] 30/48 climb    prims=6 obj=0.000 best=30.843  FAILED, not charged (4 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s2] 31/48 climb    prims=6 obj=20.486 best=30.843
+[D6_agent_s2] 32/48 climb    prims=6 obj=18.856 best=30.843
+== 12-03 13:36:54  check --spec {"family": "frustum", "params": {"r_bot": 28.8289, "r_top": 21.0527}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 30.56, "toward_deg": 194.6458}, {"type": "plate", "a": [-0.1002, 1.1506, 75.6867], "b": [0.9037, 0.9976, 90.6612], "width": 23.6959, "thick": 3.9529, "r
+== 12-03 13:37:09  try --spec {"family": "frustum", "params": {"r_bot": 28.8289, "r_top": 21.0527}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 30.56, "toward_deg": 194.6458}, {"type": "plate", "a": [-0.1002, 1.1506, 75.6867], "b": [0.9037, 0.9976, 90.6612], "width": 23.6959, "thick": 3.9529, "rol
+[D6_agent_s2] 32/48 propose  prims=7 obj=0.000 best=30.843  FAILED, not charged (5 of 20): solver: NgException('OCC-Triangulation could not be built fo
+== 12-03 13:37:40  check --spec {"family": "frustum", "params": {"r_bot": 28.8289, "r_top": 21.0527}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 30.56, "toward_deg": 194.6458}, {"type": "plate", "a": [-0.1002, 1.1506, 75.6867], "b": [0.9037, 0.9976, 90.6612], "width": 23.6959, "thick": 3.9529, "r
+== 12-03 13:38:00  try --spec {"family": "frustum", "params": {"r_bot": 28.8289, "r_top": 21.0527}, "metal": [{"type": "cut", "end": "bottom", "t": 0.0, "tilt_deg": 30.56, "toward_deg": 194.6458}, {"type": "plate", "a": [-0.1002, 1.1506, 75.6867], "b": [0.9037, 0.9976, 90.6612], "width": 23.6959, "thick": 3.9529, "rol
+[D6_agent_s2] 33/48 propose  prims=7 obj=26.721 best=30.843
+== 12-03 13:39:53  climb --eval-id 59686c389dae04af --calls 6
+[D6_agent_s2] 34/48 climb    prims=7 obj=18.038 best=30.843
+[D6_agent_s2] 35/48 climb    prims=7 obj=22.835 best=30.843
+[D6_agent_s2] 36/48 climb    prims=7 obj=20.268 best=30.843
+[D6_agent_s2] 37/48 climb    prims=7 obj=22.294 best=30.843
+[D6_agent_s2] 38/48 climb    prims=7 obj=21.366 best=30.843
+[D6_agent_s2] 39/48 climb    prims=7 obj=17.408 best=30.843
+== 12-03 13:48:10  climb --eval-id a016113d819840f2 --calls 9
+   solver process crashed (exit 3221225477)
+[D6_agent_s2] 39/48 climb    prims=6 obj=0.000 best=30.843  FAILED, not charged (6 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s2] 40/48 climb    prims=6 obj=20.858 best=30.843
+[D6_agent_s2] 41/48 climb    prims=6 obj=29.055 best=30.843
+[D6_agent_s2] 42/48 climb    prims=6 obj=21.024 best=30.843
+[D6_agent_s2] 43/48 climb    prims=6 obj=32.019 best=32.019
+[D6_agent_s2] 44/48 climb    prims=6 obj=20.304 best=32.019
+[D6_agent_s2] 45/48 climb    prims=6 obj=18.392 best=32.019
+[D6_agent_s2] 46/48 climb    prims=6 obj=14.260 best=32.019
+[D6_agent_s2] 47/48 climb    prims=6 obj=19.575 best=32.019
+[D6_agent_s2] 48/48 climb    prims=6 obj=22.181 best=32.019
+== 12-03 14:01:24  status
+== 12-03 14:01:40  show --eval-id f7959e21c8f595b4
+== 12-03 14:02:57  validate --decision {"decision": "deliver", "diagnosis": "First solve (dca30682812f52b8): 28 modes in band, 21 tracked, 7 dark, 0 crowded; objective 20.569 vs nominal 28.4 (jitter p10 14.27); localizable_3d 0.284, ambiguous_3d 0.694 (twins: other 0.576, same-height ring 0.099), imprecise 0.322; axia

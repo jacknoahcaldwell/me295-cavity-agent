@@ -1,0 +1,61 @@
+{
+ "run_id": "D1_bo_frustum_s0_local_swcoax_post_top_c102",
+ "baseline": "D1_bo_frustum_s0",
+ "method": "switch",
+ "tag": "swcoax_post_top",
+ "seed": 102,
+ "extra": 12,
+ "brief": "D1",
+ "baseline_best_dof": 12.998882564579182,
+ "best_dof": 17.554541493628534,
+ "best": {
+  "i": 10,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 19.3325,
+    "r_top": 16.7635
+   },
+   "features": [
+    {
+     "type": "coax_post",
+     "end": "top",
+     "post_r": 8.9274,
+     "post_len": 100.1318
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 17.554541493628534,
+  "n_resolvable": 18,
+  "n_trackable": 20,
+  "eval_id": "96412718ef79448b",
+  "seconds": 33.74,
+  "cached": false,
+  "lengthscale": 0.18,
+  "noise": 0.01,
+  "ei_max": 0.20302459798481115,
+  "mode": "ei"
+ },
+ "best_so_far": [
+  9.643475016330115,
+  9.656415057010454,
+  11.729570618240068,
+  15.660891020235907,
+  15.660891020235907,
+  15.660891020235907,
+  15.660891020235907,
+  16.907355081848326,
+  16.907355081848326,
+  17.554541493628534,
+  17.554541493628534,
+  17.554541493628534
+ ],
+ "n_failed": 0,
+ "wall_s": 431.2,
+ "family": "coax_post_top",
+ "optimizer_seed": 1020,
+ "n_free": 4,
+ "n_total": 4
+}

@@ -98,9 +98,20 @@ def _occ_post(pg):
     return cyl + tip
 
 
-def audit(spec, volume_mL):
+MAX_POSTS = 3              # default; a brief can raise it through its print rules (D5: 6)
+FACING_GAP_MM = 2.0        # default axial gap between a standing and a hanging pin that overlap in plan
+
+
+def audit(spec, volume_mL, rules=None):
     """Cheap (no OCC, no solver): spec -> (profile, posts, info, issues).  Raises ValueError
-    if the base cannot be built; post problems are returned as issues."""
+    if the base cannot be built; post problems are returned as issues.
+
+    rules: a brief's optional print rules (briefs.print_rules), off-axis pins only:
+      max_posts       how many pins a design may have (default 3)
+      max_aspect      pin length / diameter limit (default: none)
+      facing_gap_mm   axial gap between a standing and a hanging pin that overlap in plan (default 2)
+    With rules=None the audit is exactly what briefs D0-D4 were scored with."""
+    rules = rules or {}
     if spec.get("family") == "loft":
         from . import loft
         return loft.audit(spec, volume_mL)
@@ -108,8 +119,9 @@ def audit(spec, volume_mL):
         from . import harmonic
         return harmonic.audit(spec, volume_mL)
     feats = spec.get("features3d", []) or []
-    if not isinstance(feats, list) or len(feats) > 3:
-        raise ValueError("features3d must be a list of at most 3 features")
+    max_posts = int(rules.get("max_posts", MAX_POSTS))
+    if not isinstance(feats, list) or len(feats) > max_posts:
+        raise ValueError("features3d must be a list of at most %d features" % max_posts)
     base = {k: v for k, v in spec.items() if k != "features3d"}
     prof, info = design.build(base, volume_mL)
     posts, issues = [], []
@@ -129,11 +141,17 @@ def audit(spec, volume_mL):
             pg, iss = _post_geometry(ft, prof)
             posts.append(pg); issues += iss
         info = dict(info, posts_metal_mL=round(removed, 4), volume_mL=round(volume_mL, 4))
+    gap = float(rules.get("facing_gap_mm", FACING_GAP_MM))
     for i, p in enumerate(posts):                                 # posts must not overlap
         for q in posts[i + 1:]:
             if np.hypot(p["cx"] - q["cx"], p["cz"] - q["cz"]) < p["r"] + q["r"] + CLEAR_MM and \
-                    (p["end"] == q["end"] or p["L"] + q["L"] > p["y_top"] - p["y_bot"] - 2.0):
+                    (p["end"] == q["end"] or p["L"] + q["L"] > p["y_top"] - p["y_bot"] - gap):
                 issues.append("offaxis_posts overlap or nearly touch")
+    if rules.get("max_aspect"):
+        for p in posts:
+            if p["L"] / (2.0 * p["r"]) > float(rules["max_aspect"]) + 1e-9:
+                issues.append("offaxis_post too slender: length / diameter = %.1f > %g"
+                              % (p["L"] / (2.0 * p["r"]), rules["max_aspect"]))
     issues = geometry.printability(prof) + issues
     return prof, posts, info, issues
 

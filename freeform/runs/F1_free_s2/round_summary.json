@@ -1,0 +1,187 @@
+{
+ "run_id": "F1_free_s2",
+ "seed": 2,
+ "budget": 120,
+ "returncode": 0,
+ "wall_s": 40006.8,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "agent_host": "WSAMZN-C0D4EPIR",
+ "cost_usd": 20.383636999999993,
+ "usage": {
+  "input_tokens": 108,
+  "cache_creation_input_tokens": 2006955,
+  "cache_read_input_tokens": 7117525,
+  "output_tokens": 145203,
+  "output_tokens_details": {
+   "thinking_tokens": 117506
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2006955,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3815,
+    "cache_read_input_tokens": 363820,
+    "cache_creation_input_tokens": 17714,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 17714
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 56,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "deliver",
+  "summary": "Explored 11 structures with 119 of 120 charged calls. The score is the share of blob positions localizable in 3D (in percent), averaged over 16 jitter draws; ambiguity (far-away twins) was the main limiter. Body-only shapes topped out at 14.943 (twisted m2+m3 lobed tube, 21 tracked lines, ambiguous_3d 0.8044). Tilted metal wall rods were the decisive lever: 3 rods 14.886, 7 rods 21.446, 11 rods on a golden-angle helix 36.909, climbed to 38.663 (nominal 42.49, 30 of 35 lines tracked, ambiguous_3d 0.4947, median 3D error 2.752 mm). The rods add resonances at 2.0434-2.6089 GHz, below the first cavity line, and hot spots along their length. More or different metal did not beat it: 16 rods 25.789 and 30.728 (15 and 13 dark lines), 8 fins 24.648 (all 7 fin resonances dark), round sections 27.574, taller body 29.741, thicker rods 30.844, a tight 32.73 deg spiral 18.83. 64 further climb moves around the best returned 14.869-37.466, none better. The cones leading to the ports stay blind (bottom height fifth at most 0.166 in all returned diagnostics).",
+  "concepts": [
+   {
+    "eval_id": "f6f599c9b0a77377",
+    "name": "Golden-angle helical rod forest",
+    "idea": "Eleven tilted metal rods grow from the wall of the chiral lobed tube, spaced 137.7578 deg and 0.0695 of the height apart on a helix (ra 3.0562, rb 2.4809 mm). Each rod is a quarter-wave post: it adds a line in the empty band below the first cavity mode and concentrates E along its length and tip, so a blob near any rod shifts several lines strongly; the helix spreads these hot spots over all heights and sectors, and the twisted body removes rotation and mirror twins.",
+    "evidence": "objective 38.663, nominal 42.49 (jitter std 3.312, p10 34.88); 35 lines in band, 30 tracked, 4 dark, 1 crowded; 7 rod lines at 2.0434-2.6089 GHz below the first cavity line at 3.3861 GHz; localizable_3d 0.4249, precise 0.6259, ambiguous 0.4947 (twins: other 0.391, same-height ring 0.095, mirror top-bottom 0.003); median 3D error 2.752 mm; by height fifth 0.064/0.441/0.509/0.474/0.253 with axial zones 0-0.08 and 0.92-1.0 below 3 sigma (port cones blind); rod-count trend 3 rods 14.886, 7 rods 21.446, 11 rods 36.909 before climbing."
+   },
+   {
+    "eval_id": "f54c30549b618708",
+    "name": "Two-family rod forest",
+    "idea": "Two interleaved golden-angle helices of 8 long and 8 short wall rods (the 16-primitive limit), so that rod resonances fill the whole gap below the first cavity line and the volume gets more hot spots than the single forest.",
+    "evidence": "objective 30.728, nominal 36.04; 43 lines in band but only 28 tracked: 13 dark, 2 crowded, 8 of the dark lines between 2.3085 and 3.6682 GHz where the rod resonances sit; localizable_3d 0.3604, ambiguous 0.5072; the other samples returned 24.179, 27.485, 21.255; heavy mesh (512043 unknowns, one 40-min solver timeout). An earlier 12+4 variant with rods in the port cones scored 25.789 with 15 of 41 lines dark."
+   },
+   {
+    "eval_id": "936dcd0abd25fdb0",
+    "name": "Rod forest in a round-section tube",
+    "idea": "The same 11-rod golden-angle helix in a bent, radius-varying tube without lobes: rods of nearly equal length were meant to share one resonance and hybridize into collective rod modes spread over many rods, which both wall probes could see.",
+    "evidence": "objective 27.574, nominal 34.94; 35 lines in band, 26 tracked, 6 dark, 3 crowded; only 2 rod lines in band (2.0788 and 2.2019 GHz), both dark; localizable_3d 0.3494, ambiguous 0.5578 (same-height ring twins 0.121); height fifths 0.135/0.528/0.506/0.197/0.016; the other samples returned 22.861 and 22.083."
+   },
+   {
+    "eval_id": "d26b9fdab0772152",
+    "name": "Helical fin forest",
+    "idea": "Eight tilted metal fins (narrow plates) on a golden-angle helix from the wall: fin edges concentrate E like ridges and the large asymmetric scatterers mix the cavity modes; a plate-based alternative to rods with a much cheaper mesh.",
+    "evidence": "objective 24.648, nominal 34.52 (jitter std 6.652, p10 15.455); 34 lines in band, 23 tracked, 11 dark, including all 7 fin resonances at 2.2608-3.3512 GHz; localizable_3d 0.3452, precise 0.5994, ambiguous 0.5856; the other 8 samples returned 15.065-19.667."
+   },
+   {
+    "eval_id": "ca956981405854f4",
+    "name": "Chiral twisted lobed tube (no metal)",
+    "idea": "Body only: a strong m2 ellipse twisted along the height, counter-twisted m3 lobes and a bent centreline, so no rotation or mirror maps the cavity onto itself and the |E|^2 patterns change with both height and angle.",
+    "evidence": "objective 14.943, nominal 18.17; 25 lines in band, 21 tracked, 4 dark, 0 crowded; localizable_3d 0.1817, precise 0.5949, ambiguous 0.8044 (other twins 0.692, same-height ring 0.086); height fifths 0.077/0.159/0.212/0.224/0.073; the same body with a weak m1 lobe instead of m2 scored 3.876 with 13 m0 lines; 8 samples of this structure, best 14.943."
+   },
+   {
+    "eval_id": "ad0eda9e24986b5f",
+    "name": "Random potato grid body (no metal)",
+    "idea": "A free grid body (6 stations x 12 radii) with random radius bumps and a wandering centre, meant to make the cavity chaotic, with no symmetry and level repulsion, without any metal.",
+    "evidence": "objective 0.152, nominal 0.22; 24 lines in band, 18 tracked, 6 dark; precise only 0.3961 and ambiguous 0.9924 (other twins 0.792, same-height ring 0.177); localizable_3d 0.0022 with no height fifth above 0.004; single solve: small random wall bumps gave low-contrast modes instead of useful chaos."
+   }
+  ],
+  "best_eval_id": "f6f599c9b0a77377",
+  "lessons": "What worked: coherent asymmetry plus field-concentrating metal. A twisted m2 ellipse with m3 lobes and a bent axis beat a near-circular m1 body (3.876, 13 m0 lines) and random wall roughness (0.152, precise 0.3961). Tilted wall rods at golden-angle spacing gave the jump, and the score follows the tracked-line count: rod-forest samples with 21-22 tracked lines scored 12.725-19.274, the best has 30. What did not: past about 11 rods the rod resonances localize on single rods and go dark, because a line needs peak S21 >= -20 dB between both wall probes (16 rods: 15 and 13 dark lines); fin resonances were all dark; a tight 32.73 deg spiral left sectors uncovered (one sector 0.127); equal rods in a round body left only 2 rod lines in band. The landscape is rugged: small climb moves scattered the objective between 12.725 and 38.663 and only one move was ever kept on the best structure, so the hill climb acts like random sampling. Next: make rod lines visible to both probes (rods whose tips approach the mid-height wall band, or coupled rod pairs), put a field-carrying feature into the blind port cones, and set rod lengths deliberately so all rod lines land in band with wide spacing."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "calls_by_agent": 119,
+ "uncharged_failures": 4,
+ "charged_failures": 0,
+ "free_cmds": {
+  "status": 2,
+  "check": 26,
+  "show": 2,
+  "validate": 2
+ },
+ "best_dof": 38.663,
+ "best_nominal": 42.49,
+ "best_eval_id": "f6f599c9b0a77377",
+ "best_structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + rod x11",
+ "structures": [
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + rod x11",
+   "calls": 89,
+   "solved": 89,
+   "best_objective": 38.663,
+   "best_eval_id": "f6f599c9b0a77377"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + 2 rod x8",
+   "calls": 4,
+   "solved": 4,
+   "best_objective": 30.728,
+   "best_eval_id": "f54c30549b618708"
+  },
+  {
+   "structure": "tube (bent x4, radius x4) + rod x11",
+   "calls": 3,
+   "solved": 3,
+   "best_objective": 27.574,
+   "best_eval_id": "936dcd0abd25fdb0"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + rod x12",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 27.113,
+   "best_eval_id": "a829f75f9dd7c99f"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + rod x12, 2 rod x2",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 25.789,
+   "best_eval_id": "2cbc4af6c9e6fb88"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + plate x8",
+   "calls": 9,
+   "solved": 9,
+   "best_objective": 24.648,
+   "best_eval_id": "d26b9fdab0772152"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + rod x7",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 21.446,
+   "best_eval_id": "c736f4d078bdac8b"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3)",
+   "calls": 8,
+   "solved": 8,
+   "best_objective": 14.943,
+   "best_eval_id": "ca956981405854f4"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m2, lobes m3) + 3 rod",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 14.886,
+   "best_eval_id": "3246abbc1e105942"
+  },
+  {
+   "structure": "tube (bent x4, radius x4, lobes m1, lobes m3)",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 3.876,
+   "best_eval_id": "0c091ec185f1da45"
+  },
+  {
+   "structure": "grid 6x12",
+   "calls": 1,
+   "solved": 1,
+   "best_objective": 0.152,
+   "best_eval_id": "ad0eda9e24986b5f"
+  }
+ ]
+}

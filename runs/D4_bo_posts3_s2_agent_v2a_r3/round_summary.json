@@ -1,0 +1,244 @@
+{
+ "run_id": "D4_bo_posts3_s2_agent_v2a_r3",
+ "baseline": "D4_bo_posts3_s2",
+ "extra": 12,
+ "returncode": 0,
+ "wall_s": 2438.0,
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "variant": "full",
+ "prompt_version": "v2",
+ "cost_usd": 3.2672154,
+ "usage": {
+  "input_tokens": 32,
+  "cache_creation_input_tokens": 144463,
+  "cache_read_input_tokens": 1288817,
+  "output_tokens": 92681,
+  "output_tokens_details": {
+   "thinking_tokens": 83008
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 144463,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1931,
+    "cache_read_input_tokens": 143506,
+    "cache_creation_input_tokens": 5255,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5255
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "num_turns": 20,
+ "result_subtype": "success",
+ "decision": {
+  "decision": "parameter",
+  "diagnosis": "Baseline best d9ae397469ce1676 (objective 42.34): localizable_3d 0.423 is capped by ambiguity (ambiguous_3d 0.487; twins = other 0.325 + same_height_ring 0.151, mirror shares <= 0.007) and imprecision (imprecise_share_3d 0.338, precise_3d 0.662). Height fifths [0.254, 0.491, 0.544, 0.423, 0.213]: the cone ends are weakest. 33 windows, 26 tracked, 7 dark to the chosen pair (all visible to some other pair), 0 crowded. Only the port zones 0.00-0.04 and 0.96-1.00 fall below 3 sigma. Two of the three pins sat at 95-97 pct of the 60 mm length bound. 6 of 20 baseline calls failed (5 mesh too large, each with a pin < 2 mm radius). Round tests: (1) the same design with pins at 78/72 mm scored 32.7: ambiguous 0.568, imprecise 0.42, same_height_ring 0.166, top fifth 0.088, so more pin metal hurts. (2) A twisted, offset-ellipse loft with no pins scored 1.49: only 25 modes in band, 19 tracked, max first azimuthal harmonic 0.189, ambiguous 0.975 (same_height_ring 0.318), so in this solver the pins supply both the extra in-band modes and the azimuthal information. (3) 10-call BO in a box of about +/-10 pct around the baseline best (pin radius >= 3.5 mm): best 35.95 (08fc085d80d2dc6e), with 27 tracked windows and n_resolvable 19, but ambiguous 0.549 (same_height_ring 0.185, other 0.351) and precise 0.659. 3 of the 10 calls failed, and none of the 7 that solved exceeded 35.95.",
+  "targeted_deficiency": "symmetry_twins",
+  "rationale": "Kept the frustum + 3 off-axis pin template and changed only the bounds, after two single-call probes ruled out the alternatives: longer pins (beyond the old 60 mm bound) lowered localizability, and smooth wall asymmetry without pins collapsed the mode count and the azimuthal information. The remaining 10 calls searched a local box around the baseline best: cavity radii 19.5-21.6 mm, pin lengths <= 63 mm, pin radii >= 3.5 mm to stay clear of the thin-pin mesh failures, angles +/-12 deg, r_frac kept near the wall. The aim was a nearby pin layout with fewer same-height-ring and other twins. Outcome: no improvement on 42.34; the best this round is 35.95. On the scale of a few percent the objective is rugged (mode crossings, plus the probe pair being re-chosen for each geometry), so 42.34 behaves as a narrow peak, not the middle of a smooth basin, and small-budget local BO is unlikely to beat it. Across every pin design evaluated, ambiguity stayed at 0.49-0.57 with 5-7 windows dark to the chosen pair. The next lever is therefore probably on the measurement side (two probes, -20 dB visibility) rather than further pin-layout tuning.",
+  "template": {
+   "family": "frustum",
+   "params": {
+    "r_bot": "$r_bot",
+    "r_top": "$r_top"
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": "$rf0",
+     "angle_deg": "$th0",
+     "post_r": "$pr0",
+     "post_len": "$pl0"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": "$rf1",
+     "angle_deg": "$th1",
+     "post_r": "$pr1",
+     "post_len": "$pl1"
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": "$rf2",
+     "angle_deg": "$th2",
+     "post_r": "$pr2",
+     "post_len": "$pl2"
+    }
+   ]
+  },
+  "bounds": {
+   "r_bot": [
+    19.6,
+    21.6
+   ],
+   "r_top": [
+    19.5,
+    21.5
+   ],
+   "rf0": [
+    0.6,
+    0.8
+   ],
+   "th0": [
+    266,
+    291
+   ],
+   "pr0": [
+    5,
+    6
+   ],
+   "pl0": [
+    51,
+    62
+   ],
+   "rf1": [
+    0.84,
+    1
+   ],
+   "th1": [
+    8,
+    33
+   ],
+   "pr1": [
+    4.1,
+    5.2
+   ],
+   "pl1": [
+    30,
+    39
+   ],
+   "rf2": [
+    0.77,
+    0.95
+   ],
+   "th2": [
+    134,
+    158
+   ],
+   "pr2": [
+    3.5,
+    4.5
+   ],
+   "pl2": [
+    52,
+    63
+   ]
+  },
+  "binding_constraint": null,
+  "proposed_relaxation": null,
+  "best_eval_id": "08fc085d80d2dc6e",
+  "expected_effect": "Intended: twin_share_by_symmetry.same_height_ring (0.151) and ambiguous_3d (0.487) go down, so localizable_3d rises above 0.423. Observed: not achieved. The best this round has localizable_3d 0.3595, ambiguous_3d 0.549 and same_height_ring 0.185; n_trackable_windows rose slightly (26 to 27)."
+ },
+ "validator": {
+  "verdict": "PASS",
+  "errors": []
+ },
+ "solver_calls_used": 12,
+ "agent_best": {
+  "eval_id": "08fc085d80d2dc6e",
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 19.6075,
+    "r_top": 20.8815
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.6101,
+     "angle_deg": 273.9078,
+     "post_r": 5.6842,
+     "post_len": 54.6609
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.8942,
+     "angle_deg": 30.335,
+     "post_r": 4.2771,
+     "post_len": 37.0627
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.791,
+     "angle_deg": 140.632,
+     "post_r": 3.7935,
+     "post_len": 53.8415
+    }
+   ]
+  },
+  "ok": true,
+  "dof": 35.95,
+  "n_resolvable": 19,
+  "via": "optimize"
+ },
+ "baseline_best_dof": 42.34,
+ "control_best_dof": 32.02,
+ "control_best": {
+  "i": 7,
+  "spec": {
+   "family": "frustum",
+   "params": {
+    "r_bot": 32.1249,
+    "r_top": 18.5893
+   },
+   "features3d": [
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.1439,
+     "angle_deg": 353.0278,
+     "post_r": 5.0471,
+     "post_len": 45.1507
+    },
+    {
+     "type": "offaxis_post",
+     "end": "bottom",
+     "r_frac": 0.9695,
+     "angle_deg": 63.9894,
+     "post_r": 4.9923,
+     "post_len": 13.8747
+    },
+    {
+     "type": "offaxis_post",
+     "end": "top",
+     "r_frac": 0.8659,
+     "angle_deg": 86.4807,
+     "post_r": 3.0156,
+     "post_len": 16.0461
+    }
+   ]
+  },
+  "ok": true,
+  "reason": null,
+  "dof": 32.02,
+  "n_resolvable": 15,
+  "n_trackable": 24,
+  "eval_id": "54abee93d1a519cc",
+  "seconds": 64.93,
+  "cached": false,
+  "lengthscale": 0.9,
+  "noise": 0.05,
+  "ei_max": 0.13325141873285073,
+  "mode": "ei"
+ }
+}

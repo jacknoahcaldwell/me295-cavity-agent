@@ -1,0 +1,104 @@
+== 12-03 10:28:08  status
+== 12-03 10:28:49  check --spec {"family": "frustum", "params": {"r_bot": 30, "r_top": 24}, "metal": [{"type": "rod", "a": [0.0, 0.4, 20], "b": [0.45, 0.5, 35], "ra": 3.5, "rb": 2.5}, {"type": "plate", "a": [0.2, 1.1, 200], "b": [0.6, 1.1, 200], "width": 24, "thick": 4, "roll_deg": 0}, {"type": "cut", "end": "bottom",
+== 12-03 10:30:10  check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.1,"tilt_deg":25,"toward_deg":0},{"type":"rod","a":[0.0,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0.35,1.1,230],"b":[0.75,0.55,250],"ra":2.5,"rb":2.0},{"type":"bump",
+== 12-03 10:30:31  check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.1,"tilt_deg":25,"toward_deg":0},{"type":"rod","a":[0.0,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0.35,1.1,230],"b":[0.75,0.55,250],"ra":2.5,"rb":2.0},{"type":"bump",
+== 12-03 10:30:51  try --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.1,"tilt_deg":25,"toward_deg":0},{"type":"rod","a":[0.0,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0.35,1.1,230],"b":[0.75,0.55,250],"ra":2.5,"rb":2.0},{"type":"bump","c
+[D6_agent_s0]  1/48 propose  prims=5 obj=19.381 best=19.381
+== 12-03 10:32:55  maps --eval-id fe412a9b42f59956
+== 12-03 10:33:25  predict --eval-id fe412a9b42f59956 --add [{"type":"cut","end":"top","t":0.9,"tilt_deg":50,"toward_deg":200},{"type":"cut","end":"top","t":0.85,"tilt_deg":60,"toward_deg":120},{"type":"rod","a":[1.2,0.3,300],"b":[0.7,0.4,280],"ra":3,"rb":2},{"type":"rod","a":[0.0,0.8,300],"b":[0.45,0.6,320],"ra":3,"r
+== 12-03 10:35:48  check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"bump","c":[0.5,1.0,0],"r":3}]}
+== 12-03 10:35:58  check --spec {"family":"frustum","params":{"r_bot":24,"r_top":18},"metal":[{"type":"cut","end":"bottom","t":0.05,"tilt_deg":15,"toward_deg":0}]}
+== 12-03 10:37:56  predict --eval-id fe412a9b42f59956 --add [{"type":"rod","a":[1.2,0.3,300],"b":[0.7,0.4,280],"ra":3,"rb":2},{"type":"rod","a":[1.2,0.3,190],"b":[0.7,0.4,170],"ra":3,"rb":2},{"type":"rod","a":[1.2,0.3,80],"b":[0.7,0.45,60],"ra":3,"rb":2},{"type":"rod","a":[1.2,0.4,0],"b":[0.65,0.35,340],"ra":3,"rb":2}
+== 12-03 10:39:48  check --spec {"family":"frustum","params":{"r_bot":28,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":25,"toward_deg":0},{"type":"cut","end":"top","t":1.1,"tilt_deg":50,"toward_deg":160}]}
+== 12-03 10:40:03  check --spec {"family":"frustum","params":{"r_bot":28,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":25,"toward_deg":0},{"type":"cut","end":"top","t":1.0,"tilt_deg":50,"toward_deg":160}]}
+== 12-03 10:40:24  check --spec {"family":"frustum","params":{"r_bot":28,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":25,"toward_deg":0},{"type":"cut","end":"top","t":1.0,"tilt_deg":56,"toward_deg":160}]}
+== 12-03 10:40:49  check --spec {"family":"frustum","params":{"r_bot":28,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":25,"toward_deg":0},{"type":"cut","end":"top","t":1.0,"tilt_deg":56,"toward_deg":160},{"type":"rod","a":[-0.1,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0
+== 12-03 10:41:09  check --spec {"family":"frustum","params":{"r_bot":27,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":22,"toward_deg":0},{"type":"cut","end":"top","t":1.0,"tilt_deg":56,"toward_deg":160},{"type":"rod","a":[-0.1,0.45,110],"b":[0.45,0.25,150],"ra":3.5,"rb":2.5},{"type":"rod","a":[
+== 12-03 10:41:25  try --spec {"family":"frustum","params":{"r_bot":27,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.0,"tilt_deg":22,"toward_deg":0},{"type":"cut","end":"top","t":1.0,"tilt_deg":56,"toward_deg":160},{"type":"rod","a":[-0.1,0.45,110],"b":[0.45,0.25,150],"ra":3.5,"rb":2.5},{"type":"rod","a":[0.
+[D6_agent_s0]  2/48 propose  prims=6 obj=13.486 best=19.381
+== 12-03 10:44:13  check --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.1,"tilt_deg":25,"toward_deg":0},{"type":"rod","a":[0.0,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0.35,1.1,230],"b":[0.75,0.55,250],"ra":2.5,"rb":2.0},{"type":"bump",
+== 12-03 10:44:28  try --spec {"family":"frustum","params":{"r_bot":30,"r_top":24},"metal":[{"type":"cut","end":"bottom","t":0.1,"tilt_deg":25,"toward_deg":0},{"type":"rod","a":[0.0,0.45,110],"b":[0.5,0.25,150],"ra":3.0,"rb":2.0},{"type":"rod","a":[0.35,1.1,230],"b":[0.75,0.55,250],"ra":2.5,"rb":2.0},{"type":"bump","c
+[D6_agent_s0]  3/48 propose  prims=8 obj=18.319 best=19.381
+== 12-03 10:59:50  climb --eval-id fe412a9b42f59956 --calls 6
+[D6_agent_s0]  4/48 climb    prims=5 obj=19.448 best=19.448
+[D6_agent_s0]  5/48 climb    prims=5 obj=19.810 best=19.810
+[D6_agent_s0]  6/48 climb    prims=5 obj=17.854 best=19.810
+[D6_agent_s0]  7/48 climb    prims=5 obj=11.514 best=19.810
+[D6_agent_s0]  8/48 climb    prims=5 obj=12.214 best=19.810
+   solver process crashed (exit 3221225477)
+[D6_agent_s0]  8/48 climb    prims=5 obj=0.000 best=19.810  FAILED, not charged (1 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s0]  9/48 climb    prims=5 obj=16.301 best=19.810
+== 12-03 11:30:28  predict --eval-id 63d40da9d018077a --add [{"type":"bump","c":[0.15,1.0,0],"r":5},{"type":"bump","c":[0.15,1.0,60],"r":5},{"type":"bump","c":[0.15,1.0,120],"r":5},{"type":"bump","c":[0.15,1.0,180],"r":5},{"type":"bump","c":[0.15,1.0,240],"r":5},{"type":"bump","c":[0.15,1.0,300],"r":5},{"type":"bump",
+== 12-03 11:31:59  predict --eval-id 63d40da9d018077a --add [{"type":"bump","c":[0.1,1.0,180],"r":5},{"type":"bump","c":[0.2,1.0,180],"r":5},{"type":"bump","c":[0.25,1.0,180],"r":5},{"type":"bump","c":[0.15,1.0,165],"r":5},{"type":"bump","c":[0.15,1.0,195],"r":5},{"type":"bump","c":[0.15,1.0,210],"r":5},{"type":"bump"
+== 12-03 11:33:42  predict --eval-id 63d40da9d018077a --add [{"type":"bump","c":[0.35,1.0,95],"r":5},{"type":"bump","c":[0.35,1.0,100],"r":5},{"type":"bump","c":[0.35,1.0,110],"r":5},{"type":"bump","c":[0.35,1.0,115],"r":5},{"type":"bump","c":[0.3,1.0,105],"r":5},{"type":"bump","c":[0.4,1.0,105],"r":5},{"type":"bump",
+== 12-03 11:35:04  try --spec {"family":"frustum","params":{"r_bot":29.7944,"r_top":21.546},"metal":[{"type":"cut","end":"bottom","t":0.0455,"tilt_deg":25.5665,"toward_deg":331.6418},{"type":"rod","a":[-0.037,0.2492,169.3077],"b":[0.2434,0.0,140.5151],"ra":3.1694,"rb":2.6259},{"type":"rod","a":[0.4152,0.9439,245.7497]
+[D6_agent_s0] 10/48 propose  prims=6 obj=20.291 best=20.291
+== 12-03 11:38:43  predict --eval-id bcd2dc550e1d133b --add [{"type":"plate","a":[0.05,1.1,180],"b":[0.65,1.1,250],"width":16,"thick":3.7,"roll_deg":30},{"type":"plate","a":[0.05,1.1,160],"b":[0.6,1.1,220],"width":16,"thick":3.7,"roll_deg":30},{"type":"plate","a":[0.1,1.1,200],"b":[0.7,1.1,140],"width":16,"thick":3.7,
+== 12-03 11:40:10  show --eval-id 2f61abe6f1ea16cf
+== 12-03 11:41:07  climb --eval-id bcd2dc550e1d133b --calls 5 --free metal[3],metal[5]
+[D6_agent_s0] 11/48 climb    prims=6 obj=14.224 best=20.291
+[D6_agent_s0] 12/48 climb    prims=6 obj=19.704 best=20.291
+[D6_agent_s0] 13/48 climb    prims=6 obj=24.169 best=24.169
+[D6_agent_s0] 14/48 climb    prims=6 obj=27.192 best=27.192
+[D6_agent_s0] 15/48 climb    prims=6 obj=16.223 best=27.192
+== 12-03 12:11:15  climb --eval-id d8ed12019633970d --calls 5 --free metal[3],metal[5]
+[D6_agent_s0] 16/48 climb    prims=6 obj=17.907 best=27.192
+[D6_agent_s0] 16/48 climb    prims=6 obj=0.000 best=27.192  FAILED, not charged (2 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_agent_s0] 17/48 climb    prims=6 obj=29.526 best=29.526
+[D6_agent_s0] 18/48 climb    prims=6 obj=26.584 best=29.526
+[D6_agent_s0] 19/48 climb    prims=6 obj=21.301 best=29.526
+[D6_agent_s0] 20/48 climb    prims=6 obj=18.271 best=29.526
+== 12-03 12:38:39  predict --eval-id 3fac12409b18898d --add [{"type":"bump","c":[0.25,1.0,0],"r":4.5},{"type":"bump","c":[0.25,1.0,60],"r":4.5},{"type":"bump","c":[0.25,1.0,180],"r":4.5},{"type":"bump","c":[0.25,1.0,240],"r":4.5},{"type":"bump","c":[0.25,1.0,300],"r":4.5},{"type":"bump","c":[0.45,1.0,150],"r":4.5},{"t
+== 12-03 12:40:23  maps --eval-id 3fac12409b18898d
+== 12-03 12:40:48  predict --eval-id 3fac12409b18898d --add {"type":"bump","c":[0.15,1.0,30],"r":4.5}
+== 12-03 12:41:13  predict --eval-id 3fac12409b18898d --add [{"type":"bump","c":[0.25,1.0,20],"r":5},{"type":"bump","c":[0.25,1.0,35],"r":5},{"type":"bump","c":[0.3,1.0,25],"r":5},{"type":"bump","c":[0.3,1.0,45],"r":5},{"type":"bump","c":[0.22,1.0,50],"r":5},{"type":"bump","c":[0.2,1.0,70],"r":5},{"type":"bump","c":[0
+== 12-03 12:42:56  predict --eval-id 3fac12409b18898d --add {"type":"bump","c":[0.75,1.0,215],"r":4.5}
+== 12-03 12:43:37  predict --eval-id 3fac12409b18898d --add [{"type":"bump","c":[0.75,1.0,215],"r":4.0},{"type":"bump","c":[0.75,1.0,215],"r":3.6},{"type":"bump","c":[0.72,1.0,210],"r":4.0},{"type":"bump","c":[0.78,1.0,220],"r":4.0},{"type":"bump","c":[0.75,1.0,205],"r":4.0},{"type":"bump","c":[0.75,1.0,225],"r":4.0}]
+== 12-03 12:44:33  climb --eval-id 3fac12409b18898d --calls 5 --free metal[3],metal[5]
+[D6_agent_s0] 20/48 climb    prims=6 obj=0.000 best=29.526  FAILED, not charged (3 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_agent_s0] 21/48 climb    prims=6 obj=14.057 best=29.526
+[D6_agent_s0] 22/48 climb    prims=6 obj=24.664 best=29.526
+[D6_agent_s0] 22/48 climb    prims=6 obj=0.000 best=29.526  FAILED, not charged (4 of 20): solver: NgException('OCC-Triangulation could not be built fo
+   solver process crashed (exit 3221225477)
+[D6_agent_s0] 22/48 climb    prims=6 obj=0.000 best=29.526  FAILED, not charged (5 of 20): solver process crashed (exit 3221225477)
+[D6_agent_s0] 23/48 climb    prims=6 obj=10.419 best=29.526
+[D6_agent_s0] 24/48 climb    prims=6 obj=21.726 best=29.526
+[D6_agent_s0] 25/48 climb    prims=6 obj=8.586 best=29.526
+== 12-03 13:33:14  try --spec {"family":"frustum","params":{"r_bot":29.7944,"r_top":21.546},"metal":[{"type":"cut","end":"bottom","t":0.0455,"tilt_deg":25.5665,"toward_deg":331.6418},{"type":"rod","a":[-0.037,0.2492,169.3077],"b":[0.2434,0.0,140.5151],"ra":3.1694,"rb":2.6259},{"type":"rod","a":[0.4152,0.9439,245.7497]
+[D6_agent_s0] 26/48 propose  prims=7 obj=22.527 best=29.526
+== 12-03 13:34:41  predict --eval-id 3fac12409b18898d --add {"type":"bump","c":[0.296,0.9824,101.8186],"r":5.0}
+== 12-03 13:35:01  predict --eval-id 3fac12409b18898d --add [{"type":"bump","c":[0.4759,1.0367,37.7987],"r":6.2},{"type":"bump","c":[0.4759,0.95,37.7987],"r":5.433},{"type":"bump","c":[0.43,1.0367,37.7987],"r":5.433},{"type":"bump","c":[0.52,1.0367,37.7987],"r":5.433},{"type":"bump","c":[0.4759,1.0367,30],"r":5.433},{
+== 12-03 13:36:03  climb --eval-id 3fac12409b18898d --calls 4 --free metal[1].ra,metal[1].rb,metal[2].ra,metal[2].rb
+[D6_agent_s0] 27/48 climb    prims=6 obj=17.136 best=29.526
+[D6_agent_s0] 28/48 climb    prims=6 obj=13.049 best=29.526
+[D6_agent_s0] 29/48 climb    prims=6 obj=25.878 best=29.526
+[D6_agent_s0] 30/48 climb    prims=6 obj=21.755 best=29.526
+== 12-03 13:38:51  climb --eval-id a44298a841ce92ab --calls 5 --free metal[6]
+[D6_agent_s0] 31/48 climb    prims=7 obj=16.351 best=29.526
+[D6_agent_s0] 32/48 climb    prims=7 obj=13.042 best=29.526
+[D6_agent_s0] 32/48 climb    prims=7 obj=0.000 best=29.526  FAILED, not charged (6 of 20): solver: NgException('Meshing failed!')
+[D6_agent_s0] 32/48 climb    prims=7 obj=0.000 best=29.526  FAILED, not charged (7 of 20): solver: RuntimeError('Standard_OutOfRange: ')
+[D6_agent_s0] 32/48 climb    prims=7 obj=0.000 best=29.526  FAILED, not charged (8 of 20): solver: NgException('Meshing failed!')
+[D6_agent_s0] 33/48 climb    prims=7 obj=23.852 best=29.526
+[D6_agent_s0] 33/48 climb    prims=7 obj=0.000 best=29.526  FAILED, not charged (9 of 20): solver: NgException('Meshing failed!')
+[D6_agent_s0] 34/48 climb    prims=7 obj=21.607 best=29.526
+[D6_agent_s0] 35/48 climb    prims=7 obj=21.430 best=29.526
+== 12-03 13:43:53  climb --eval-id 3fac12409b18898d --calls 6 --free metal[3]
+[D6_agent_s0] 36/48 climb    prims=6 obj=19.705 best=29.526
+[D6_agent_s0] 37/48 climb    prims=6 obj=10.805 best=29.526
+[D6_agent_s0] 38/48 climb    prims=6 obj=20.763 best=29.526
+[D6_agent_s0] 39/48 climb    prims=6 obj=13.748 best=29.526
+[D6_agent_s0] 39/48 climb    prims=6 obj=0.000 best=29.526  FAILED, not charged (10 of 20): solver: NgException('OCC-Triangulation could not be built fo
+[D6_agent_s0] 40/48 climb    prims=6 obj=11.428 best=29.526
+[D6_agent_s0] 41/48 climb    prims=6 obj=15.325 best=29.526
+== 12-03 13:49:27  climb --eval-id 3fac12409b18898d --calls 4 --free metal[4].width,metal[4].roll_deg
+[D6_agent_s0] 42/48 climb    prims=6 obj=17.996 best=29.526
+[D6_agent_s0] 43/48 climb    prims=6 obj=12.253 best=29.526
+[D6_agent_s0] 44/48 climb    prims=6 obj=10.219 best=29.526
+[D6_agent_s0] 45/48 climb    prims=6 obj=26.628 best=29.526
+== 12-03 13:52:41  climb --eval-id 3fac12409b18898d --calls 3 --free metal[5]
+[D6_agent_s0] 46/48 climb    prims=6 obj=21.014 best=29.526
+[D6_agent_s0] 47/48 climb    prims=6 obj=13.104 best=29.526
+[D6_agent_s0] 48/48 climb    prims=6 obj=23.209 best=29.526
+== 12-03 13:55:30  status
+== 12-03 13:58:04  validate --decision {"decision":"deliver","diagnosis":"First solve fe412a9b42f59956 (frustum 30/24, tilted bottom cut, 2 rods, wall fin, bump): 29 modes in band, 23 tracked, 5 dark, nominal 24.89 but jitter-mean objective 19.381; ambiguous_3d 0.7294 (twins: other 0.532, same_height_ring 0.175), impr

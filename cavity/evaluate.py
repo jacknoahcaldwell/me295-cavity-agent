@@ -24,6 +24,7 @@ from .briefs import BRIEFS, brief_volume
 
 CODE_VERSION = "eval-v3"   # v3: fixed-volume briefs, axial_rel zones, probe placement (D1)
 SOLVER = dict(maxh_mm=5.0, order=2, pitch=2.0, clearance=0.5)
+FIELD_SCALE = 1.0e3
 MAX_DOFS_3D = 260000      # off-axis designs above this exhaust 7.7 GB RAM (largest solved so far: 216k, 513 s)
 REPO = Path(__file__).resolve().parents[1]
 CACHE_DIR = REPO / "cache" / "evals"
@@ -58,14 +59,24 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     t0 = time.time()
     if cpath.exists():
         res = json.loads(cpath.read_text())
+        if brief.get("jitter") and res.get("ok") and "jitter" not in (res.get("score") or {}):
+            from . import robust                  # cached before the brief scored under jitter: no solver needed
+            res = robust.upgrade_cached(res, cache_dir)
+            _save(cpath, res)
         res["cached"] = True
         _log(log_path, run_tag, res, 0.0)
         return res
 
     res = dict(eval_id=key, spec=spec, brief=brief_name, cached=False, solver_called=False)
+    lay = None
     try:
         vol = brief_volume(spec, brief_name)
-        prof, posts, info, issues = solid3d.audit(spec, float(vol))
+        if brief.get("open_vocab"):                                    # free metal primitives (brief D6)
+            from . import open3d
+            lay = open3d.layout(spec, float(vol), rules=brief.get("print_rules"))
+            prof, posts, info, issues = lay.prof, [], lay.info, lay.issues
+        else:
+            prof, posts, info, issues = solid3d.audit(spec, float(vol), rules=brief.get("print_rules"))
     except (ValueError, KeyError, TypeError) as e:
         res.update(ok=False, reason="build: %s" % e, seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
@@ -73,6 +84,8 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
     is_loft = hasattr(prof, "sections")
     res.update(build=info, printable=not issues, print_issues=issues, tier=3 if is_loft else (2 if posts else 1),
                profile=None if is_loft else [[round(float(r), 4), round(float(y), 4)] for r, y in prof])
+    if lay is not None:
+        res.update(tier=4, print_check=lay.stats)
     if brief.get("max_length_mm") and info["length_mm"] > brief["max_length_mm"]:
         issues = issues + ["length %.1f mm exceeds brief limit %.1f mm"
                            % (info["length_mm"], brief["max_length_mm"])]
@@ -93,29 +106,36 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
                    seconds=round(time.time() - t0, 3))
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
+    cap = int(brief.get("max_dofs_3d", MAX_DOFS_3D))                  # the brief name is in the cache key
     try:
         if basis is not None:
             pass
         elif hasattr(prof, "solid"):                                   # loft (tier 3)
             pts, dV = prof.sample_grid(pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(prof.solid(), pts, dV, maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
-                                    max_dofs=MAX_DOFS_3D, **kw)
+                                    max_dofs=cap, **kw)
+        elif lay is not None and lay.prims:
+            basis = _solve_open(spec, vol, brief, lay, cap, kw, res)
         elif posts:
             pts, dV = solid3d.sample_points(prof, posts, pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
             basis = fem.solve_solid(solid3d.solid_from(prof, posts), pts, dV,
                                     maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
-                                    max_dofs=MAX_DOFS_3D, **kw)
+                                    max_dofs=cap, **kw)
         else:
             basis = fem.solve_profile(prof, **SOLVER, **kw)
     except Exception as e:                                  # solver failure is a result, not a crash
         res.update(ok=False, solver_called=True, reason="solver: %r" % e,
                    seconds=round(time.time() - t0, 3))
+        if lay is not None:                       # where it stopped: before the eigen solve, or in it
+            res["failed_stage"] = getattr(e, "stage", None) or ("cap" if "mesh too large" in repr(e) else "solve")
         _save(cpath, res); _log(log_path, run_tag, res, res["seconds"])
         return res
     ymid = prof.ymid if hasattr(prof, "ymid") else 0.5 * (prof[:, 1].min() + prof[:, 1].max())
     reused = basis.pop("_reused_from", None)
     if brief.get("track_model"):
         basis["track_model"] = brief["track_model"]
+    if brief.get("exact_lattice"):
+        basis["exact_lattice"] = True
     if use_probes:
         basis.update(probe_axes=paxes, probe_labels=plabels)
         sc = probes.score_with_probes(basis, ymid, zones=brief["zones"], n_rel=brief.get("n_rel", forecast.N_REL))
@@ -134,25 +154,78 @@ def evaluate(spec, brief_name="D0", log_path=None, run_tag=None, cache_dir=CACHE
         diag["blob"] = bdiag
     if "probes" in sc:
         diag["probes"] = sc.pop("probes")
+    if brief.get("jitter") and brief.get("objective") == "blob3d":      # the objective is the jitter mean
+        from . import robust
+        pair = robust.label_pair(plabels, (diag.get("probes") or {}).get("pair")) if use_probes else None
+        sc.update(robust.jitter_objective(basis, brief, vol, pair, key, sc.get("objective", 0.0)))
     f = np.sort(np.asarray(basis["freq_GHz"], float))
     res.update(ok=True, solver_called=reused is None, reused_from=reused,
                freq_GHz=[round(float(x), 5) for x in f if forecast.F_BAND_GHZ[0] <= x <= forecast.F_BAND_GHZ[1]],
                freq_below_band_GHz=[round(float(x), 5) for x in f if x < forecast.F_BAND_GHZ[0]],
                score=sc, diagnostics=diag,
                solver=dict(SOLVER, n_tets=basis["n_tets"], n_dofs=basis["n_dofs"],
-                           eigen_residual_max=basis["eigen_residual_max"]),
+                           eigen_residual_max=basis["eigen_residual_max"], inverse=basis.get("inverse", "default")),
                seconds=round(time.time() - t0, 2))
     _save(cpath, res)
     if reused:                                    # the basis file already exists under its D2 key
         _log(log_path, run_tag, res, res["seconds"])
         return res
+    fields = {}
+    if basis.get("H") is not None:                # E and H vectors on half of the points (cavity/predict.py)
+        p = np.rint(np.asarray(basis["pts_mm"], float) / SOLVER["pitch"]).astype(int)
+        idx = np.nonzero(p.sum(axis=1) % 2 == 0)[0]
+        fields = dict(fld_idx=idx.astype(np.int32), fld_scale=FIELD_SCALE,       # scaled into float16's good range
+                      fld_E=(basis["E"][:, idx] * FIELD_SCALE).astype(np.float16),
+                      fld_H=(basis["H"][:, idx] * FIELD_SCALE).astype(np.float16),
+                      fld_freq_GHz=np.asarray(basis["freq_GHz"], float),
+                      fld_dV_mm3=float(basis["dV_mm3"]) * len(basis["pts_mm"]) / max(len(idx), 1))
     np.savez_compressed(cache_dir / (key + "_w.npz"), pts_mm=basis["pts_mm"].astype(np.float32),
                         w=np.sum(basis["E"].astype(float) ** 2, axis=2).astype(np.float32),
                         freq_GHz=basis["freq_GHz"], ymid=ymid,
+                        **fields,
                         **({"E_extra": basis["E_extra"], "probe_pts_mm": basis["extra_pts_mm"],
                             "probe_axes": paxes} if use_probes else {}))
     _log(log_path, run_tag, res, res["seconds"])
     return res
+
+
+def _solve_open(spec, vol, brief, lay, cap, kw, res):
+    """Mesh and solve an open design.  After a failure BEFORE the mesh exists (the mesher or the OCC
+    surface triangulation gave up) the primitives are moved by about open3d.NUDGE_MM and meshed again
+    (brief: mesh_retries); res["mesh_nudge"] records which try was solved, and res["build"] then
+    describes that nudged body.  An exception that leaves here carries .stage: "mesh" (no mesh after
+    all retries), "cap" (mesh over the size limit) or "solve" (the mesh existed)."""
+    from . import open3d
+    last, reached = None, []
+
+    def meshed(n_dofs):
+        reached.append(n_dofs)
+        _meshed(n_dofs)
+    for k in range(1 + int(brief.get("mesh_retries", 0))):
+        cur = lay if k == 0 else open3d.layout(spec, float(vol), rules=brief.get("print_rules"), nudge=k, check=False)
+        pts, dV = cur.sample_points(pitch=SOLVER["pitch"], clearance=SOLVER["clearance"])
+        try:
+            basis = fem.solve_solid(cur.solid(), pts, dV, maxh_mm=SOLVER["maxh_mm"], order=SOLVER["order"],
+                                    max_dofs=cap, with_curl=bool(brief.get("cache_fields")),
+                                    on_meshed=meshed, **kw)
+        except Exception as e:
+            if reached or "mesh too large" in repr(e):
+                e.stage = "solve" if reached else "cap"
+                raise
+            last = e
+            continue
+        res["mesh_nudge"] = k
+        if k:
+            res["build"] = cur.info
+        return basis
+    last.stage = "mesh"
+    raise last
+
+
+def _meshed(n_dofs):
+    """Printed when the mesh exists and is within the cap: a caller that runs the evaluation in a
+    child process can tell a crash before the eigen solve from one in it."""
+    print("@@MESHED@@ %d" % n_dofs, flush=True)
 
 
 def _reuse_basis(spec, brief, cache_dir, probe_pts):
